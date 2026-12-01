@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Freeze a coherent 960-person household subset and a compact operating economy."""
+import json,collections,math,copy
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT.parent/'meridian_01_full_production'
+def load(root,path):return json.loads((root/path).read_text())
+def save(path,obj):
+ p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2))
+bs=load(ROOT,'02_WORLD/data/buildings_seed.json');bm={b['id']:b for b in bs}
+rs=load(SOURCE,'06_RESIDENTS/residents.json')['residents'];rm={p['id']:p for p in rs}
+hhs=load(SOURCE,'06_RESIDENTS/households.json')['households']
+housing=load(ROOT,'03_BUILDINGS/housing_index.json')
+targets={'D01':155,'D02':240,'D03':185,'D04':120,'D05':95,'D06':75,'D07':55,'D08':35}
+centers={'D01':'B00102','D02':'B00203','D03':'B00270','D04':'B00396','D05':'B00493','D06':'B00640','D07':'B00703','D08':'B00908'}
+forced={p['household_id'] for p in rs if p['narrative_role']=='present_canonical'}
+chosen=[]
+for district,target in targets.items():
+ source=[h for h in hhs if bm[h['building_id']]['district_id']==district]
+ fixed=[h for h in source if h['id'] in forced];chosen.extend(fixed);remaining=target-sum(h['population'] for h in fixed)
+ center=bm[centers[district]]['entrance_xyz']
+ candidates=sorted((h for h in source if h['id'] not in forced),key=lambda h:(math.dist(center,bm[h['building_id']]['entrance_xyz']),h['building_id'],h['id']))
+ for h in candidates:
+  if h['population']<=remaining:chosen.append(h);remaining-=h['population']
+  if remaining==0:break
+ assert remaining==0,(district,remaining)
+selected_ids={n for h in chosen for n in h['resident_ids']};selected=[copy.deepcopy(p) for p in rs if p['id'] in selected_ids]
+home_ids={p['home']['building_id'] for p in selected};assert len(selected)==960;assert 100<=len(home_ids)<=220,len(home_ids)
+for p in selected:
+ for k in ['work','school','occupation','route_ids','schedule_ids','population_budget','owned_personal_item_ids']:p.pop(k,None)
+ p['population_version']='2.0';p['population_status']='present_resident';p['outdoor_budget_class']='named_resident' if p['narrative_role']=='present_canonical' else 'resident'
+ p['outdoor_spawn_policy']='Acquire one global OutdoorBudget token before crossing an exterior threshold; keep logical location indoors if denied. Never duplicate this NPC ID.'
+ if p['age']<18 or p.get('caregiver_for'):p['weekday_off']=[6,7]
+canonical_work_ids={p['canonical_workplace_building_id'] for p in selected if p.get('canonical_workplace_building_id')}
+# Small service inventory selected nearest the surviving residential enclaves.
+desired={'bakery':5,'small_tavern':4,'metalworker_repair':9,'carpenter_workshop':5,'weaver_workshop':5,'port_warehouse':4,'boarding_house':2,'rope_sail_workshop':4,'laundry_mangle':3,'school':5,'clinic':3,'civic':4,'pump_station':4,'palace':1,'bell_tower':1,'market_hall':3,'bookbinder_shop':4,'residential_courtyard':10}
+service_ids=set(canonical_work_ids)
+for kind,count in desired.items():
+ candidates=[b for b in bs if b['archetype']==kind]
+ candidates.sort(key=lambda b:(0 if b['id'] in canonical_work_ids else 1,0 if b['id'] in home_ids else 1,min(math.dist(b['entrance_xyz'],bm[h]['entrance_xyz']) for h in home_ids),b['id']))
+ if kind=='pump_station':
+  mandatory=['B00138','B00250','B00479','B00908']
+  service_ids.update(mandatory);continue
+ service_ids.update(b['id'] for b in candidates[:count])
+# Schools and clinics distributed by retained population, no dormant school is used.
+quest_ids={b['id'] for b in bs if b.get('landmark_id')}
+all_safe=home_ids|service_ids|quest_ids
+activation=[]
+for b in bs:
+ bid=b['id'];spec=load(ROOT,f'03_BUILDINGS/specs/{bid}.json')
+ row={'building_id':bid,'residential_occupied':bid in home_ids,'resident_ids':[p['id'] for p in selected if p['home']['building_id']==bid],'resident_count':sum(p['home']['building_id']==bid for p in selected),'active_workplace':bid in service_ids,'active_service':bid in service_ids,'active_workplace_room_ids':sorted({rid for w in housing['workplaces'] if w['building_id']==bid and bid in service_ids for rid in w.get('room_ids',[w['room_id']])}),'quest_interior_preserved':bid in quest_ids,'protected_room_ids':[r['id'] for r in spec['rooms']] if bid in all_safe else [],'habitation_status':'inhabited' if bid in home_ids else 'nonresidential_active_service' if bid in service_ids else 'quest_site_uninhabited' if bid in quest_ids else 'abandoned','exterior_rule':'maintained_home' if bid in home_ids else 'pipe_engulfed_preserve_safe_interior' if bid in all_safe else 'ruin_or_pipe_engulfed','worker_ids':[],'school_student_ids':[],'indoor_destinations_frozen':True}
+ activation.append(row)
+seed={'schema_version':'2.0','target_residents':960,'source':'v1 authored households; same selected IDs and appearance; no claim of image registration','district_targets':targets,'enclave_centers':centers,'residents':selected,'households':chosen,'service_building_ids':sorted(service_ids),'home_building_ids':sorted(home_ids),'quest_building_ids':sorted(quest_ids),'removed_resident_ids':sorted(set(rm)-selected_ids)}
+save('06_RESIDENTS/population_seed_v2.json',seed)
+save('06_RESIDENTS/building_activation_v2.json',{'schema_version':'2.0','status':'frozen_home_and_service_sets; worker assignments pending','counts':{'residents':960,'occupied_home_buildings':len(home_ids),'selected_service_buildings':len(service_ids),'protected_quest_buildings':len(quest_ids),'any_protected_buildings':len(all_safe),'buildings':len(bs)},'buildings':activation})
+print(json.dumps({'population':len(selected),'households':len(chosen),'home_buildings':len(home_ids),'service_buildings':len(service_ids),'protected_buildings':len(all_safe),'districts':targets},ensure_ascii=False))

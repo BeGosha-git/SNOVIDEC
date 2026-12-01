@@ -1,0 +1,14 @@
+from pathlib import Path
+import shutil
+src=Path('/workspace/scratch/814a71f47f2f/meridian_01_full_production')
+dst=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+if dst.exists(): raise SystemExit('Target already exists; refusing to overwrite')
+def ignore(path,names):
+ p=Path(path)
+ if p==src/'11_GENERATION_PROMPTS': return [n for n in names if n in {'complete_jobs','jobs'}]
+ if p==src/'09_BLENDER': return [n for n in names if n in {'world_shell','verified_example'}]
+ return [n for n in names if n in {'__pycache__','MANIFEST_SHA256.json'}]
+shutil.copytree(src,dst,ignore=ignore)
+print('Created',dst)
+print('New files',sum(1 for p in dst.rglob('*') if p.is_file()))
+

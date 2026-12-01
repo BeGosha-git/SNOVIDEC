@@ -1,0 +1,8 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'09_BLENDER/build_from_specs.py';s=f.read_text();s=s.replace('def main():\n    sources=',"def main():\n    if (ROOT/'00_START/V2_RULES.json').exists():\n        raise SystemExit('V2: use build_ruined_building.py or build_city_v2_batch.py. Base build() is a structural library; final export requires the destruction/pipe overlay.')\n    sources=");f.write_text(s,encoding='utf8')
+f=p/'09_BLENDER/build_city_shell.py';s=f.read_text();s=s.replace("ROOT=args.project_root.resolve(); OUT=ROOT/'09_BLENDER/world_shell'; OUT.mkdir(parents=True,exist_ok=True)","ROOT=args.project_root.resolve()\nif (ROOT/'00_START/V2_RULES.json').exists():raise SystemExit('V1 intact shell is not a valid V2 city. Use build_city_v2_batch.py; assemble state-aware exports by manifest.')\nOUT=ROOT/'09_BLENDER/world_shell'; OUT.mkdir(parents=True,exist_ok=True)");f.write_text(s,encoding='utf8')
+f=p/'tools/finalize_package.py';f.write_text('#!/usr/bin/env python3\n"""V2 documentation entrypoint."""\nimport runpy\nfrom pathlib import Path\nrunpy.run_path(str(Path(__file__).with_name("finalize_v2.py")),run_name="__main__")\n',encoding='utf8')
+f=p/'13_PRODUCTION/RUIN_CITY_BUDGET_RU.md';s=f.read_text().replace('3/6/10','3/6/8');f.write_text(s,encoding='utf8')
+print('Sequential v2 generation and safeguards ready')
+

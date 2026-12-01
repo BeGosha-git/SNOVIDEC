@@ -1,0 +1,9 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'09_BLENDER/build_city_v2_batch.py';s=f.read_text();s=s.replace("a.output.mkdir(parents=True,exist_ok=True);rows=[];failed=[];generator_hash=sha(ROOT/'09_BLENDER/build_ruined_building.py')","a.output.mkdir(parents=True,exist_ok=True);rows=[];failed=[];generator_hash=sha(ROOT/'09_BLENDER/build_ruined_building.py')\n    shared_inputs={str(q.relative_to(ROOT)):sha(q) for q in [ROOT/'09_BLENDER/build_from_specs.py',ROOT/'04_ASSETS/asset_catalog.json',ROOT/'05_MATERIALS/material_catalog.json',*sorted((ROOT/'05_MATERIALS').rglob('*.png'))]}")
+s=s.replace("'save_blend':a.save_blend};glb=","'save_blend':a.save_blend,'shared_inputs':shared_inputs};glb=")
+f.write_text(s,encoding='utf8')
+f=p/'00_START/RUN_ORDER_RU.md';s=f.read_text().replace('python3 tools/build_ruin_specs.py\n','python3 tools/build_ruin_specs.py\npython3 tools/integrate_building_cards_v2.py\n');f.write_text(s,encoding='utf8')
+print('Incremental exports also track shared geometry/assets/materials/texture bytes')
+

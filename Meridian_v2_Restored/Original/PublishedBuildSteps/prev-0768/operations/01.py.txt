@@ -1,0 +1,20 @@
+from pathlib import Path
+import json, shutil
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'08_GAMEPLAY/save_schema.json';d=json.loads(f.read_text());d['schema_version']=2;d['map_version']='meridian02-provisional-2.0';d['population_version']='v2-960';d['building_state_version']='ruins-pipes-v2';d['outdoor_ledger']={'storage':'serialize through CrowdLedgerV2 official API; no independent counter field is authoritative','hard_cap':500,'resident_pool':440,'special_pool':60,'restore_order':'freeze transitions -> validate census IDs -> validate unique active/pending entities -> restore ledger atomically -> load rendered subset -> unfreeze','on_oversized_or_duplicate_snapshot':'reject as incompatible/corrupt and keep previous coherent world; no silent partial truncation','player_outside_consumes_slot':True};d['migration']='v1 census/saves incompatible without explicit migration: retain only current960 NPC IDs, apply buildingstate changes, remap inside destroyed buildings to safe anchors by authored migration, re-evaluate routes and rebuild global ledger before unfreeze';d['snapshot_loading']='resolve currentv2 IDs and states -> validate whole outdoor ledger -> load safe chunk -> apply water and ruin collisions -> restore interactions -> rebuild navigation if required -> restore schedules/admission delays -> render budget subset -> unfreeze';f.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
+for f in (p/'08_GAMEPLAY/memory_actors').glob('*.json'):
+ d=json.loads(f.read_text());d['v2_outdoor_policy']={'must_request_global_ledger':True,'cap_total':500,'pool':'special','count_as_census_resident':False,'player_counts_even_with_first_person_only_mesh':f.stem=='PLAYER_FIRSTPERSON','same_actor_reflection':'no new resident; measure duplicate drawcost separately','autonomous_duplicate_manifestation':'new actor instance ID and separate slot required'};f.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
+for f in (p/'08_GAMEPLAY/memory_actors').glob('*.md'):
+ s=f.read_text();s+='\n\n## V2 — единый предел наружных персонажей\n\nВыход, появление и телепорт этого персонажа наружу требуют предварительного допуска общего диспетчера500. Используется специальный резерв60; персонаж не добавляется к переписи960. Игрок занимает одно место и в режиме от первого лица. Самостоятельные копии проявления получают отдельные instance ID и места; обычное отражение той же фигуры не является новым жителем. При отсутствии допуска постановка ожидает в безопасном внутреннем состоянии, не удаляя видимых персонажей.\n';f.write_text(s,encoding='utf8')
+mark=Path('/workspace/scratch/814a71f47f2f/upload/01-image-markup-preview-file_00000000dfa081f4aa56c344adf9d5e4.png')
+if mark.exists():shutil.copy2(mark,p/'14_ART/source_regions_requiring_registration.png')
+(p/'14_ART/README_RU.md').write_text('''# Художественные источники и статус v2
+
+`01_meridian_patina_master_concept.png` — выбранное художественное изображение города до нового распределения разрушений, труб и аномалий. Фактическое разрешение1254×1254. `source_regions_requiring_registration.png` — присланные пользователем красные выделения, выявившие отсутствие поштучного соответствия производственного плана картинке.
+
+В v2 сохранены направление01 и сочетание шейдеров01/04/05. Численные правила населения, разрушений и лимитов реализуются на временной параметрической основе. Картинка не была незаметно перерисована для оправдания этой схемы. Для окончательного переноса необходима явная разметка всех видимых корпусов и реестр image_building_id→building_id.
+
+`map_options_reference.png` и `shader_options_reference.png` сохраняют происхождение художественного выбора. Техническая карта состояний и действующих домов находится в02_WORLD/maps. Она показывает данные v2, не является трассировкой пикселей выбранного изображения.
+''',encoding='utf8')
+print('Save schema, historical actor budgets and reference status updated')
+

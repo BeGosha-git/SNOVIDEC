@@ -1,0 +1,6 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+print('EXAMPLES',[(str(q.relative_to(p)),q.stat().st_size) for q in (p/'09_BLENDER/verified_ruin_examples').rglob('*') if q.is_file() and q.suffix in ['.blend','.glb','.png','.json']])
+f=p/'04_ASSETS/ruin_anomaly_catalog.json';d=json.loads(f.read_text());print('ANOMALIES',json.dumps([{'id':a['id'],'name':a['name_ru'],'observable':a.get('observable_ru'),'runtime':a['runtime']} for a in d['anomalies']],ensure_ascii=False))
+

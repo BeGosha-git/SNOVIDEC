@@ -1,0 +1,3 @@
+import json
+p=json.load(open('/mnt/data/meridian_atlas/data/landmarks.json'));print([(a['id'],a.get('height_anchor_m'),a['terrain_z_m']) for a in p if a.get('height_anchor_m') is not None]);
+

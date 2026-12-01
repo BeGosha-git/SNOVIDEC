@@ -1,0 +1,6 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'09_BLENDER/verified_ruin_examples/GLB_VERIFICATION.json';d=json.loads(f.read_text());print({'passed':d['passed'],'checks':[list(e.keys()) for e in d['exports']][:1]})
+print('README_bytes',(p/'README_RU.md').stat().st_size)
+

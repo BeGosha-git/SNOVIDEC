@@ -1,0 +1,9 @@
+from pathlib import Path
+import shutil,time
+src=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+dst=Path('/workspace/scratch/814a71f47f2f/Meridian_Codex_Full_2026-12-01')
+if dst.exists(): raise SystemExit('Target already exists; do not overwrite')
+t=time.time()
+shutil.copytree(src,dst,ignore=shutil.ignore_patterns('__pycache__','.godot','*.pyc','*.blend1'))
+print({'path':str(dst),'seconds':round(time.time()-t,2),'files':sum(f.is_file() for f in dst.rglob('*'))})
+

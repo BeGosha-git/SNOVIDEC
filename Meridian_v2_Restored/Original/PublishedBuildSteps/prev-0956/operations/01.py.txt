@@ -1,0 +1,73 @@
+from pathlib import Path
+import json, shutil
+p=Path('/workspace/scratch/814a71f47f2f/Meridian_Codex_Full_2026-12-01')
+d=p/'00_HANDOFF'
+for name in ['ASTRA_MODELING_WORKFLOW_RU.md','ASTRA_B00002_START_RU.txt']:
+ shutil.copy2(Path('/workspace/scratch/814a71f47f2f/handoff_drafts')/name,d/name)
+f=p/'AGENTS.md'
+s=f.read_text()
+s=s.replace('Сначала прочитать `README_RU.md`,', 'Точка входа передачи: `START_CODEX_RU.txt`, `00_HANDOFF/README_RU.md`, `00_HANDOFF/SNAPSHOT_STATUS.json`, `00_HANDOFF/WORK_QUEUE_RU.md`. Для художественного моделирования дополнительно `00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md`.\n\nСначала прочитать `README_RU.md`,')
+s=s.replace('Повреждения и трубы создавать параметрическим Blender Python по числам и seed.', 'GPT Astra/Codex самостоятельно проектирует и выполняет моделирование в Blender. Для точности повреждений и труб соблюдать числа и seed; Python служит языком исполнения. Готовый генератор даёт техническую основу, после которой обязателен художественный проход и осмотр рендеров. Не ограничиваться автоматической сборкой примитивов.')
+s=s.replace('Оригинальный пакет v1 находится отдельно; не изменять его.', 'Оригинальный v1 не требуется для работы. Не запускать все Python-файлы подряд: генераторы базовой карты меняют геометрию и требуют осознанной миграции зависимостей. Штатная перепись перестраивается через tools/build_population.py из включённого seed.')
+f.write_text(s)
+f=p/'README_RU.md';s=f.read_text();a=s.split('\n',1);s=a[0]+'\n\n> **Комплект передачи Codex/Astra от 1 декабря 2026 года.** Начните с `START_CODEX_RU.txt` и `00_HANDOFF/README_RU.md`. Полная папка самодостаточна; дополнительные старые ZIP не нужны. Художественный проход Astra описан в `00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md`; первое конкретное задание — `ASTRA_B00002_START_RU.txt` в той же папке.\n'+a[1];f.write_text(s)
+f=p/'00_START/data_contract.json';j=json.loads(f.read_text());j['coordinates']='right handed metres; X east Y north Z up; origin southwest. Blender same axes; Godot (X,Z,-Y). Current metric convention; building layout remains PROVISIONAL until source-image registration.';f.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+f=p/'11_GENERATION_PROMPTS/01_MASTER_CODEX_PROMPT_RU.md';s=f.read_text();old='Для здания: footprint совпадает с JSON; все этажи и помещения присутствуют; props на своих координатах';new='Для здания: footprint совпадает с JSON; все сохраняемые состоянием v2 этажи и помещения присутствуют, удалённые части отсутствуют; сохраняемые props на своих координатах';assert old in s;s=s.replace(old,new)
+s=s.replace('## Как создавать модель\n', '## Как создавать модель\n\nGPT Astra/Codex самостоятельно планирует и выполняет Blender-операции. Python — исполнитель, а не отдельная нейросеть. Существующий генератор даёт точную техническую основу; после него выполнить художественный проход: конструктивно объяснимые срезы и соединения, реальные крепления, следы материала и эксплуатации. Сделать и осмотреть контрольные рендеры. Успешный автоматический запуск не равен законченной художественной модели.\n')
+f.write_text(s)
+f=p/'11_GENERATION_PROMPTS/README_RU.md';s=f.read_text();s+='\n\n## Передача GPT Astra\n\nХудожественный порядок работы — `00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md` от корня пакета. Первое конкретное задание — `00_HANDOFF/ASTRA_B00002_START_RU.txt`. Общая точка входа — `START_CODEX_RU.txt`. Полные задания ниже остаются точными техническими источниками, а художественный проход и реальный осмотр выполняет Astra.\n';f.write_text(s)
+f=p/'navigator_qa.js'
+assert f.is_file();f.unlink()
+f=p/'tools/select_population_v2.py';legacy=d/'legacy_notes';legacy.mkdir(exist_ok=True);shutil.copy2(f,legacy/'select_population_v2_original.py.txt')
+f.write_text('''#!/usr/bin/env python3
+"""Historical one-time migration; use the self-contained v2 rebuild instead."""
+if __name__ == "__main__":
+    raise SystemExit(
+        "This historical v1-to-v2 selection tool is disabled in the handoff. "
+        "Run python3 tools/build_population.py for the current census. "
+        "Original source: 00_HANDOFF/legacy_notes/select_population_v2_original.py.txt"
+    )
+''')
+status={
+ 'handoff_version':'2.0-handoff.1','world_data_version':'2.0','date_local':'2026-12-01','timezone':'Europe/Moscow',
+ 'title_ru':'Сновидец / Меридиан — единый комплект передачи Codex / GPT Astra',
+ 'entrypoint':'START_CODEX_RU.txt','navigator':'START_HERE.html',
+ 'decisions':{'map':'01 Каменный склон','shader_layers':{'01':'Патина памяти','04':'Стеклянная минута','05':'Живая инженерия'}},
+ 'counts':{'residents':960,'background_residents':957,'present_named_residents':3,'households':355,'resident_hard_limit':1000,'future_slots_unfilled':40,'outdoor_all_characters_hard_limit':500,'outdoor_resident_pool':440,'outdoor_special_pool':60,'technical_buildings':1111,'inhabited_buildings':165,'structural_ruin':307,'pipe_engulfed':343,'ruin_pipe_hybrid':296,'anomalous_buildings':805,'routes':2317,'complete_jobs':2238,'jobs_by_kind':{'building':1111,'asset':114,'npc':960,'street':53}},
+ 'readiness':{
+  'source_image_house_registration':{'status':'open','reference':'00_START/MAP_REGISTRATION_STATUS_RU.md'},
+  'red_marked_image_houses':{'status':'not_verified','reference':'14_ART/source_regions_requiring_registration.png'},
+  'building_state_specifications':{'status':'verified_data','reference':'12_VALIDATION/integrated_v2_report.json'},
+  'blender_examples':{'status':'executed_technical_prototypes','ids':['B00001','B00002','B00003'],'version':'4.3.2','reference':'09_BLENDER/verified_ruin_examples/GLB_VERIFICATION.json'},
+  'finished_art_for_every_model':{'status':'not_completed'},
+  'weekly_occupancy':{'status':'verified_data','peak_outdoor_residents':190,'reference':'07_ROUTES/outdoor_cap_validation.json'},
+  'outdoor_admission_controller':{'status':'executed_tests','checks':1500,'engine':'Godot 4.3.stable.official.77dcf97d8','reference':'10_GODOT/crowd_v2/godot_engine_test_report.json'},
+  'live_weekly_scheduler_and_world_integration':{'status':'not_completed'},
+  'complete_city_3d_assembly_navmesh_rigs_animation':{'status':'not_completed'},
+  'hardware_fps_vram':{'status':'not_measured'}
+ },
+ 'workflow':'00_HANDOFF/WORK_QUEUE_RU.md',
+ 'astra_modeling':'00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md',
+ 'first_art_example':'00_HANDOFF/ASTRA_B00002_START_RU.txt',
+ 'source_snapshot':{'name':'Meridian_01_Ruins_Pipes_Pop960_v2.zip','sha256':'c624377b321ec634c3a639b344afcf4f10290e80df8df06834b42ab36f22bdaf','required_to_use_this_package':False},
+ 'exclusions':['superseded v1 archive/census','old standalone WorldForge task','unapproved previous image variants','program binaries','external model weights','stale root navigator_qa.js'],
+ 'runtime_dependencies':{'python':'Use Python 3.12 to reproduce the inspected tooling environment; requirements.txt for Python packages','blender':'4.3.2 used for delivered samples','godot':'4.3 used for admission tests','node':'Needed only by delivery validator for JavaScript syntax checks'},
+ 'not_a_finished_game':True
+}
+(d/'SNAPSHOT_STATUS.json').write_text(json.dumps(status,ensure_ascii=False,indent=2)+'\n')
+(d/'CHANGELOG_RU.md').write_text('''# Изменения комплекта передачи 2.0-handoff.1
+
+Данные населения, геометрия, состояния корпусов, канон, материалы, GLB/BLEND и GDScript сохранены из v2.0. Исходная папка v2 не изменялась.
+
+- Добавлены единый стартовый промпт Codex/Astra, статус, очередь работ, художественный workflow и конкретное задание B00002.
+- Уточнены AGENTS, README и мастер-промпт: Astra выполняет художественный проход; Python — исполнитель. Удалённые этажи не должны восстанавливаться.
+- Уточнена формулировка координатного контракта: метры действуют, регистрация по исходному изображению не завершена.
+- Полные задания пересобраны из тех же данных с уточнённым мастер-промптом и контрактом; индекс байтов/хешей обновлён.
+- Исключён неиспользуемый промежуточный navigator_qa.js со старой переписью 4918. Рабочий START_HERE.html сохранён.
+- Одноразовый select_population_v2.py заменён безопасной заглушкой; оригинал сохранён как текст. Самодостаточный build_population.py остаётся действующим.
+- Добавлены проверка контрольных сумм и итоговый отчёт комплектности. Проверенные три BLEND открыты для аудита переносимости без пересохранения.
+
+Новые модели, новые жители и новая геометрия в рамках упаковки не создавались. Открытые задачи карты и художественного производства перечислены явно.
+''')
+print(json.dumps({'handoff_docs_created':True,'data_world_version_unchanged':'2.0','stale_qa_removed':True,'legacy_selector_preserved_as_text':True},ensure_ascii=False))
+

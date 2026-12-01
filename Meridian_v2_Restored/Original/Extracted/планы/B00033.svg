@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="778" viewBox="0 0 1260 778" font-family="Arial,sans-serif">
+<title>улица Нижнего шлюза, 8 · B00033</title>
+<rect x="0.000" y="0.000" width="1260.000" height="778.000" fill="#f7f5ee"/>
+<text x="22.000" y="32.000" font-size="22" fill="#18383c">B00033 · улица Нижнего шлюза, 8</text>
+<text x="22.000" y="55.000" font-size="12" fill="#18383c">Конструктивная основа до повреждений v2. Локальный план в метрах.</text>
+<text x="22.000" y="76.000" font-size="12" fill="#18383c">Двери — охра, окна — синий, лестничный проём — штрих. Название помещения видно при наведении.</text>
+<text x="24.000" y="118.000" font-size="15" fill="#18383c">F00 · пол 16.571 м · высота 3.5 м</text>
+<g><title>Входная галерея · B00033_F00_R01</title>
+<rect x="184.376" y="145.832" width="33.251" height="223.337" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="187.376" y="158.832" font-size="10" fill="#18383c">R01</text>
+</g>
+<g><title>Лестничная клетка · B00033_F00_R02</title>
+<rect x="29.832" y="145.832" width="152.357" height="93.852" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="158.832" font-size="10" fill="#18383c">R02</text>
+</g>
+<g><title>Рабочая комната · B00033_F00_R03</title>
+<rect x="29.832" y="271.940" width="152.357" height="97.229" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="284.940" font-size="10" fill="#18383c">R03</text>
+</g>
+<g><title>Умывальная и уборная · B00033_F00_R04</title>
+<rect x="29.832" y="241.870" width="152.357" height="27.882" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="254.870" font-size="10" fill="#18383c">R04</text>
+</g>
+<g><title>Приёмная / основной зал · B00033_F00_R05</title>
+<rect x="219.814" y="258.593" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="222.814" y="271.593" font-size="10" fill="#18383c">R05</text>
+</g>
+<g><title>Внутренний рабочий зал · B00033_F00_R06</title>
+<rect x="219.814" y="145.832" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="222.814" y="158.832" font-size="10" fill="#18383c">R06</text>
+</g>
+<rect x="128.167" y="153.668" width="52.564" height="65.970" fill="none" stroke="#495356" stroke-dasharray="4 2"/>
+<line x1="184.376" y1="219.696" x2="184.376" y2="239.625" stroke="#b35d20" stroke-width="3"><title>B00033_O0001</title></line>
+<line x1="184.376" y1="310.588" x2="184.376" y2="330.518" stroke="#b35d20" stroke-width="3"><title>B00033_O0002</title></line>
+<line x1="184.376" y1="246.941" x2="184.376" y2="264.682" stroke="#b35d20" stroke-width="3"><title>B00033_O0003</title></line>
+<line x1="217.627" y1="303.848" x2="217.627" y2="323.914" stroke="#b35d20" stroke-width="3"><title>B00033_O0004</title></line>
+<line x1="217.627" y1="191.086" x2="217.627" y2="211.152" stroke="#b35d20" stroke-width="3"><title>B00033_O0005</title></line>
+<line x1="190.037" y1="372.084" x2="211.966" y2="372.084" stroke="#b35d20" stroke-width="3"><title>B00033_O0006</title></line>
+<line x1="186.641" y1="142.916" x2="215.362" y2="142.916" stroke="#b35d20" stroke-width="3"><title>B00033_O0007</title></line>
+<line x1="42.544" y1="372.084" x2="64.457" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0008</title></line>
+<line x1="101.528" y1="372.084" x2="123.471" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0009</title></line>
+<line x1="160.529" y1="372.084" x2="182.472" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0010</title></line>
+<line x1="219.538" y1="372.084" x2="241.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0011</title></line>
+<line x1="278.537" y1="372.084" x2="300.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0012</title></line>
+<line x1="337.530" y1="372.084" x2="359.474" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0013</title></line>
+<line x1="39.138" y1="142.916" x2="67.863" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0014</title></line>
+<line x1="98.138" y1="142.916" x2="126.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0015</title></line>
+<line x1="157.127" y1="142.916" x2="185.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0016</title></line>
+<line x1="216.128" y1="142.916" x2="244.876" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0017</title></line>
+<line x1="275.127" y1="142.916" x2="303.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0018</title></line>
+<line x1="334.142" y1="142.916" x2="362.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0019</title></line>
+<rect x="24.000" y="385.000" width="18.224" height="2.000" fill="#18383c"/>
+<text x="24.000" y="402.000" font-size="11" fill="#18383c">1 м</text>
+<text x="444.000" y="118.000" font-size="15" fill="#18383c">F01 · пол 20.071 м · высота 3.15 м</text>
+<g><title>Поэтажная галерея · B00033_F01_R01</title>
+<rect x="604.376" y="145.832" width="33.251" height="223.337" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="607.376" y="158.832" font-size="10" fill="#18383c">R01</text>
+</g>
+<g><title>Лестничная клетка · B00033_F01_R02</title>
+<rect x="449.832" y="145.832" width="152.357" height="93.852" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="158.832" font-size="10" fill="#18383c">R02</text>
+</g>
+<g><title>Кухня · B00033_F01_R03</title>
+<rect x="449.832" y="271.940" width="152.357" height="97.229" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="284.940" font-size="10" fill="#18383c">R03</text>
+</g>
+<g><title>Умывальная и уборная · B00033_F01_R04</title>
+<rect x="449.832" y="241.870" width="152.357" height="27.882" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="254.870" font-size="10" fill="#18383c">R04</text>
+</g>
+<g><title>Общая комната · B00033_F01_R05</title>
+<rect x="639.814" y="258.593" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="642.814" y="271.593" font-size="10" fill="#18383c">R05</text>
+</g>
+<g><title>Спальная комната · B00033_F01_R06</title>
+<rect x="639.814" y="145.832" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="642.814" y="158.832" font-size="10" fill="#18383c">R06</text>
+</g>
+<rect x="548.167" y="158.770" width="52.564" height="60.867" fill="none" stroke="#495356" stroke-dasharray="4 2"/>
+<line x1="604.376" y1="219.696" x2="604.376" y2="239.625" stroke="#b35d20" stroke-width="3"><title>B00033_O0020</title></line>
+<line x1="604.376" y1="310.588" x2="604.376" y2="330.518" stroke="#b35d20" stroke-width="3"><title>B00033_O0021</title></line>
+<line x1="604.376" y1="246.941" x2="604.376" y2="264.682" stroke="#b35d20" stroke-width="3"><title>B00033_O0022</title></line>
+<line x1="637.627" y1="303.848" x2="637.627" y2="323.914" stroke="#b35d20" stroke-width="3"><title>B00033_O0023</title></line>
+<line x1="637.627" y1="191.086" x2="637.627" y2="211.152" stroke="#b35d20" stroke-width="3"><title>B00033_O0024</title></line>
+<line x1="462.544" y1="372.084" x2="484.457" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0025</title></line>
+<line x1="521.528" y1="372.084" x2="543.471" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0026</title></line>
+<line x1="580.529" y1="372.084" x2="602.472" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0027</title></line>
+<line x1="639.538" y1="372.084" x2="661.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0028</title></line>
+<line x1="698.537" y1="372.084" x2="720.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0029</title></line>
+<line x1="757.530" y1="372.084" x2="779.474" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0030</title></line>
+<line x1="459.138" y1="142.916" x2="487.863" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0031</title></line>
+<line x1="518.138" y1="142.916" x2="546.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0032</title></line>
+<line x1="577.127" y1="142.916" x2="605.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0033</title></line>
+<line x1="636.128" y1="142.916" x2="664.876" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0034</title></line>
+<line x1="695.127" y1="142.916" x2="723.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0035</title></line>
+<line x1="754.142" y1="142.916" x2="782.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0036</title></line>
+<rect x="444.000" y="385.000" width="18.224" height="2.000" fill="#18383c"/>
+<text x="444.000" y="402.000" font-size="11" fill="#18383c">1 м</text>
+<text x="864.000" y="118.000" font-size="15" fill="#18383c">F02 · пол 23.221 м · высота 3.15 м</text>
+<g><title>Поэтажная галерея · B00033_F02_R01</title>
+<rect x="1024.376" y="145.832" width="33.251" height="223.337" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="1027.376" y="158.832" font-size="10" fill="#18383c">R01</text>
+</g>
+<g><title>Лестничная клетка · B00033_F02_R02</title>
+<rect x="869.832" y="145.832" width="152.357" height="93.852" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="872.832" y="158.832" font-size="10" fill="#18383c">R02</text>
+</g>
+<g><title>Кухня · B00033_F02_R03</title>
+<rect x="869.832" y="271.940" width="152.357" height="97.229" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="872.832" y="284.940" font-size="10" fill="#18383c">R03</text>
+</g>
+<g><title>Умывальная и уборная · B00033_F02_R04</title>
+<rect x="869.832" y="241.870" width="152.357" height="27.882" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="872.832" y="254.870" font-size="10" fill="#18383c">R04</text>
+</g>
+<g><title>Общая комната · B00033_F02_R05</title>
+<rect x="1059.814" y="258.593" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="1062.814" y="271.593" font-size="10" fill="#18383c">R05</text>
+</g>
+<g><title>Спальная комната · B00033_F02_R06</title>
+<rect x="1059.814" y="145.832" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="1062.814" y="158.832" font-size="10" fill="#18383c">R06</text>
+</g>
+<rect x="968.167" y="158.770" width="52.564" height="60.867" fill="none" stroke="#495356" stroke-dasharray="4 2"/>
+<line x1="1024.376" y1="219.696" x2="1024.376" y2="239.625" stroke="#b35d20" stroke-width="3"><title>B00033_O0037</title></line>
+<line x1="1024.376" y1="310.588" x2="1024.376" y2="330.518" stroke="#b35d20" stroke-width="3"><title>B00033_O0038</title></line>
+<line x1="1024.376" y1="246.941" x2="1024.376" y2="264.682" stroke="#b35d20" stroke-width="3"><title>B00033_O0039</title></line>
+<line x1="1057.627" y1="303.848" x2="1057.627" y2="323.914" stroke="#b35d20" stroke-width="3"><title>B00033_O0040</title></line>
+<line x1="1057.627" y1="191.086" x2="1057.627" y2="211.152" stroke="#b35d20" stroke-width="3"><title>B00033_O0041</title></line>
+<line x1="882.544" y1="372.084" x2="904.457" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0042</title></line>
+<line x1="941.528" y1="372.084" x2="963.471" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0043</title></line>
+<line x1="1000.529" y1="372.084" x2="1022.472" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0044</title></line>
+<line x1="1059.538" y1="372.084" x2="1081.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0045</title></line>
+<line x1="1118.537" y1="372.084" x2="1140.465" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0046</title></line>
+<line x1="1177.530" y1="372.084" x2="1199.474" y2="372.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0047</title></line>
+<line x1="879.138" y1="142.916" x2="907.863" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0048</title></line>
+<line x1="938.138" y1="142.916" x2="966.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0049</title></line>
+<line x1="997.127" y1="142.916" x2="1025.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0050</title></line>
+<line x1="1056.128" y1="142.916" x2="1084.876" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0051</title></line>
+<line x1="1115.127" y1="142.916" x2="1143.875" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0052</title></line>
+<line x1="1174.142" y1="142.916" x2="1202.862" y2="142.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0053</title></line>
+<rect x="864.000" y="385.000" width="18.224" height="2.000" fill="#18383c"/>
+<text x="864.000" y="402.000" font-size="11" fill="#18383c">1 м</text>
+<text x="24.000" y="448.000" font-size="15" fill="#18383c">F03 · пол 26.371 м · высота 3.15 м</text>
+<g><title>Поэтажная галерея · B00033_F03_R01</title>
+<rect x="184.376" y="475.832" width="33.251" height="223.337" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="187.376" y="488.832" font-size="10" fill="#18383c">R01</text>
+</g>
+<g><title>Лестничная клетка · B00033_F03_R02</title>
+<rect x="29.832" y="475.832" width="152.357" height="93.852" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="488.832" font-size="10" fill="#18383c">R02</text>
+</g>
+<g><title>Кухня · B00033_F03_R03</title>
+<rect x="29.832" y="601.940" width="152.357" height="97.229" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="614.940" font-size="10" fill="#18383c">R03</text>
+</g>
+<g><title>Умывальная и уборная · B00033_F03_R04</title>
+<rect x="29.832" y="571.870" width="152.357" height="27.882" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="32.832" y="584.870" font-size="10" fill="#18383c">R04</text>
+</g>
+<g><title>Общая комната · B00033_F03_R05</title>
+<rect x="219.814" y="588.593" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="222.814" y="601.593" font-size="10" fill="#18383c">R05</text>
+</g>
+<g><title>Спальная комната · B00033_F03_R06</title>
+<rect x="219.814" y="475.832" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="222.814" y="488.832" font-size="10" fill="#18383c">R06</text>
+</g>
+<rect x="128.167" y="488.770" width="52.564" height="60.867" fill="none" stroke="#495356" stroke-dasharray="4 2"/>
+<line x1="184.376" y1="549.696" x2="184.376" y2="569.625" stroke="#b35d20" stroke-width="3"><title>B00033_O0054</title></line>
+<line x1="184.376" y1="640.588" x2="184.376" y2="660.518" stroke="#b35d20" stroke-width="3"><title>B00033_O0055</title></line>
+<line x1="184.376" y1="576.941" x2="184.376" y2="594.682" stroke="#b35d20" stroke-width="3"><title>B00033_O0056</title></line>
+<line x1="217.627" y1="633.848" x2="217.627" y2="653.914" stroke="#b35d20" stroke-width="3"><title>B00033_O0057</title></line>
+<line x1="217.627" y1="521.086" x2="217.627" y2="541.152" stroke="#b35d20" stroke-width="3"><title>B00033_O0058</title></line>
+<line x1="42.544" y1="702.084" x2="64.457" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0059</title></line>
+<line x1="101.528" y1="702.084" x2="123.471" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0060</title></line>
+<line x1="160.529" y1="702.084" x2="182.472" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0061</title></line>
+<line x1="219.538" y1="702.084" x2="241.465" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0062</title></line>
+<line x1="278.537" y1="702.084" x2="300.465" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0063</title></line>
+<line x1="337.530" y1="702.084" x2="359.474" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0064</title></line>
+<line x1="39.138" y1="472.916" x2="67.863" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0065</title></line>
+<line x1="98.138" y1="472.916" x2="126.862" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0066</title></line>
+<line x1="157.127" y1="472.916" x2="185.875" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0067</title></line>
+<line x1="216.128" y1="472.916" x2="244.876" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0068</title></line>
+<line x1="275.127" y1="472.916" x2="303.875" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0069</title></line>
+<line x1="334.142" y1="472.916" x2="362.862" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0070</title></line>
+<rect x="24.000" y="715.000" width="18.224" height="2.000" fill="#18383c"/>
+<text x="24.000" y="732.000" font-size="11" fill="#18383c">1 м</text>
+<text x="444.000" y="448.000" font-size="15" fill="#18383c">A00 · пол 29.521 м · высота 2.32 м</text>
+<g><title>Поэтажная галерея · B00033_A00_R01</title>
+<rect x="604.376" y="475.832" width="33.251" height="223.337" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="607.376" y="488.832" font-size="10" fill="#18383c">R01</text>
+</g>
+<g><title>Лестничная клетка · B00033_A00_R02</title>
+<rect x="449.832" y="475.832" width="152.357" height="93.852" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="488.832" font-size="10" fill="#18383c">R02</text>
+</g>
+<g><title>Сухой запас · B00033_A00_R03</title>
+<rect x="449.832" y="601.940" width="152.357" height="97.229" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="614.940" font-size="10" fill="#18383c">R03</text>
+</g>
+<g><title>Умывальная и уборная · B00033_A00_R04</title>
+<rect x="449.832" y="571.870" width="152.357" height="27.882" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="452.832" y="584.870" font-size="10" fill="#18383c">R04</text>
+</g>
+<g><title>Чердачная кладовая · B00033_A00_R05</title>
+<rect x="639.814" y="588.593" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="642.814" y="601.593" font-size="10" fill="#18383c">R05</text>
+</g>
+<g><title>Подкровельный запас · B00033_A00_R06</title>
+<rect x="639.814" y="475.832" width="152.357" height="110.576" fill="#dbe9df" stroke="#476264" stroke-width="1.3"/>
+<text x="642.814" y="488.832" font-size="10" fill="#18383c">R06</text>
+</g>
+<line x1="604.376" y1="549.696" x2="604.376" y2="569.625" stroke="#b35d20" stroke-width="3"><title>B00033_O0071</title></line>
+<line x1="604.376" y1="640.588" x2="604.376" y2="660.518" stroke="#b35d20" stroke-width="3"><title>B00033_O0072</title></line>
+<line x1="604.376" y1="576.941" x2="604.376" y2="594.682" stroke="#b35d20" stroke-width="3"><title>B00033_O0073</title></line>
+<line x1="637.627" y1="633.848" x2="637.627" y2="653.914" stroke="#b35d20" stroke-width="3"><title>B00033_O0074</title></line>
+<line x1="637.627" y1="521.086" x2="637.627" y2="541.152" stroke="#b35d20" stroke-width="3"><title>B00033_O0075</title></line>
+<line x1="466.653" y1="702.084" x2="480.348" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0076</title></line>
+<line x1="525.643" y1="702.084" x2="539.356" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0077</title></line>
+<line x1="584.644" y1="702.084" x2="598.357" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0078</title></line>
+<line x1="643.650" y1="702.084" x2="657.354" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0079</title></line>
+<line x1="702.649" y1="702.084" x2="716.353" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0080</title></line>
+<line x1="761.645" y1="702.084" x2="775.359" y2="702.084" stroke="#167f9d" stroke-width="3"><title>B00033_O0081</title></line>
+<line x1="464.524" y1="472.916" x2="482.477" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0082</title></line>
+<line x1="523.524" y1="472.916" x2="541.476" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0083</title></line>
+<line x1="582.516" y1="472.916" x2="600.485" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0084</title></line>
+<line x1="641.518" y1="472.916" x2="659.486" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0085</title></line>
+<line x1="700.517" y1="472.916" x2="718.485" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0086</title></line>
+<line x1="759.527" y1="472.916" x2="777.477" y2="472.916" stroke="#167f9d" stroke-width="3"><title>B00033_O0087</title></line>
+<rect x="444.000" y="715.000" width="18.224" height="2.000" fill="#18383c"/>
+<text x="444.000" y="732.000" font-size="11" fill="#18383c">1 м</text>
+</svg>

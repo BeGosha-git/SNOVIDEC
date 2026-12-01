@@ -1,0 +1,16 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/Meridian_Codex_Full_2026-12-01/00_HANDOFF/README_RU.md')
+s=p.read_text()
+for old,new in [
+('`build_ruined_building.py`','`09_BLENDER/build_ruined_building.py`'),
+('`build_from_specs.py`','`09_BLENDER/build_from_specs.py`'),
+('`build_city_v2_batch.py`','`09_BLENDER/build_city_v2_batch.py`'),
+('`V2_RULES.json`','`00_START/V2_RULES.json`'),
+('`weekly_schedules.json`','`07_ROUTES/weekly_schedules.json`'),
+('`organic_density.py`','`tools/organic_density.py`'),
+('`refine_infrastructure.py`','`tools/refine_infrastructure.py`'),
+('`build_interiors.py`','`tools/build_interiors.py`'),
+('`select_population_v2.py`','`tools/select_population_v2.py`'),
+('`TRANSFER_VALIDATION.json`','`00_HANDOFF/TRANSFER_VALIDATION.json`')]:s=s.replace(old,new)
+p.write_text(s)
+

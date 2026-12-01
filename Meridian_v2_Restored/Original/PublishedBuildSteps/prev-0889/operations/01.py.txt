@@ -1,0 +1,11 @@
+from pathlib import Path
+import shutil
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+for q in sorted(p.rglob('__pycache__'),key=lambda q:len(q.parts),reverse=True):
+ if q.is_dir():shutil.rmtree(q)
+q=p/'10_GODOT/.godot'
+if q.is_dir():shutil.rmtree(q)
+for q in p.rglob('*.blend1'):q.unlink()
+shutil.copy2(p/'README_RU.md',p.parent/'Meridian_01_v2_README_RU.md')
+print('Delivery sources cleaned; standalone guide copied')
+

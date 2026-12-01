@@ -1,0 +1,8 @@
+import json
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+d=json.loads((p/'03_BUILDINGS/states_v2/index.json').read_text());print('INDEX',json.dumps({k:v for k,v in d.items() if k!='buildings'},ensure_ascii=False,indent=2)[:12000]);print('INDEXROW',json.dumps(d['buildings'][0],ensure_ascii=False,indent=2)[:3000])
+b=json.loads((p/'03_BUILDINGS/states_v2/B00001.json').read_text());print('STATE_TOPKEYS',list(b));
+for k in ['state','activation','roof_state','floor_states','wall_states','prop_states','pipes','rubble','anomaly','protected_volumes','textures','export']:
+ v=b.get(k);print(k, json.dumps(v[:1] if isinstance(v,list) else v,ensure_ascii=False)[:1600])
+

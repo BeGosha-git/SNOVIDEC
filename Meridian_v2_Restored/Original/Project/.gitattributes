@@ -1,0 +1,13 @@
+# Preserve exact snapshot bytes, including line endings, on every platform.
+# Text files still use Git's normal content detection for diffs.
+* -text
+
+# Binary authoring/source assets. No LFS filter is configured.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.blend binary
+*.glb binary
+*.npy binary
+*.ttf binary

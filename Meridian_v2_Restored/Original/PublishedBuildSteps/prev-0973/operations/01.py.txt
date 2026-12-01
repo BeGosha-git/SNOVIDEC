@@ -1,0 +1,75 @@
+from pathlib import Path
+import json,hashlib,ast,collections
+p=Path('/workspace/scratch/814a71f47f2f/Meridian_Codex_Full_2026-12-01')
+src=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+def sha(path):
+ h=hashlib.sha256()
+ with path.open('rb') as s:
+  for b in iter(lambda:s.read(1024*1024),b''):h.update(b)
+ return h.hexdigest()
+base=json.loads((src/'MANIFEST_SHA256.json').read_text())['files']
+allowed={'AGENTS.md','README_RU.md','00_START/data_contract.json','11_GENERATION_PROMPTS/README_RU.md','11_GENERATION_PROMPTS/01_MASTER_CODEX_PROMPT_RU.md','11_GENERATION_PROMPTS/complete_jobs/index.json','tools/select_population_v2.py','12_VALIDATION/delivery_report.json'}
+removed={'navigator_qa.js'}
+changed=[];bad=[];unchanged=0
+for row in base:
+ rel=row['path'];f=p/rel
+ if not f.exists():
+  if rel not in removed:bad.append({'path':rel,'reason':'unexpected_missing'})
+  continue
+ if sha(f)==row['sha256']:
+  unchanged+=1
+ else:
+  changed.append(rel)
+  if rel not in allowed and not rel.startswith('11_GENERATION_PROMPTS/complete_jobs/'):
+   bad.append({'path':rel,'reason':'unexpected_change'})
+assert not bad,bad
+j=json.loads((p/'11_GENERATION_PROMPTS/complete_jobs/index.json').read_text())
+assert j['counts_by_kind']=={'building':1111,'asset':114,'npc':960,'street':53}
+assert j['count']==len(j['jobs'])==2238
+old_phrase='все этажи и помещения присутствуют'
+for r in j['jobs']:
+ f=p/r['path'];assert f.stat().st_size==r['bytes'];assert old_phrase not in f.read_text()[:20000]
+required=['START_CODEX_RU.txt','AGENTS.md','00_HANDOFF/README_RU.md','00_HANDOFF/WORK_QUEUE_RU.md','00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md','00_HANDOFF/ASTRA_B00002_START_RU.txt','00_HANDOFF/SNAPSHOT_STATUS.json','00_HANDOFF/verify_package.py']
+assert all((p/x).is_file() for x in required)
+assert all(not f.is_symlink() for f in p.rglob('*'))
+for f in p.rglob('*.py'):ast.parse(f.read_text())
+report={
+ 'passed':True,'handoff_version':'2.0-handoff.1','date_local':'2026-12-01','source_snapshot':'Meridian_01_Ruins_Pipes_Pop960_v2.zip',
+ 'checks':{
+  'delivery_validator_passed':json.loads((p/'12_VALIDATION/delivery_report.json').read_text())['passed'],
+  'all_required_handoff_files_exist':True,
+  'no_unexpected_source_data_changes':True,
+  'unchanged_source_files':unchanged,
+  'intentionally_changed_source_files':len(changed),
+  'removed_obsolete_file':['navigator_qa.js'],
+  'all_complete_jobs_exist_and_sizes_match':True,
+  'complete_job_counts':j['counts_by_kind'],
+  'master_conflict_fixed_in_all_jobs':True,
+  'all_python_sources_parse':True,
+  'all_files_local_regular_no_symlinks':True,
+  'legacy_selector_source_preserved_as_text':True,
+  'source_image_registration_still_explicitly_open':True,
+  'astra_prompts_independently_reviewed_against_B00002_data':True
+ },
+ 'blend_portability':{
+  'source':'agent read-only Blender 4.3.2 portability audit; files opened without saving',
+  'exit_code':0,
+  'files':[{'path':f'09_BLENDER/verified_ruin_examples/B0000{i}_v2.blend','file_images':n,'not_packed':[],'linked_libraries':[],'sha256':sha(p/f'09_BLENDER/verified_ruin_examples/B0000{i}_v2.blend')} for i,n in [(1,33),(2,33),(3,39)]]
+ },
+ 'validation_scope':'Transfer integrity and documented prior/runtime sample evidence. No new whole-city build, game playtest, map registration, finished artistic models or performance benchmark.',
+ 'integrity_verifier':'00_HANDOFF/verify_package.py',
+ 'manifest':'MANIFEST_SHA256.json',
+ 'intentional_changed_source_paths':changed
+}
+(p/'00_HANDOFF/TRANSFER_VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps({'passed':True,'unchanged_source_files':unchanged,'intentional_changed_files':len(changed),'jobs':j['count'],'new_handoff_files':len(list((p/'00_HANDOFF').rglob('*')))},ensure_ascii=False))
+entries=[]
+for f in sorted(p.rglob('*')):
+ if not f.is_file() or f.name=='MANIFEST_SHA256.json':continue
+ rel=str(f.relative_to(p))
+ assert not any(part in ('__pycache__','.godot') for part in f.parts),rel
+ entries.append({'path':rel,'bytes':f.stat().st_size,'sha256':sha(f)})
+m={'package_version':'2.0','handoff_version':'2.0-handoff.1','snapshot_date':'2026-12-01','files':entries}
+(p/'MANIFEST_SHA256.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps({'manifest_files':len(entries),'manifest_bytes':(p/'MANIFEST_SHA256.json').stat().st_size,'payload_bytes':sum(r['bytes'] for r in entries)},ensure_ascii=False))
+

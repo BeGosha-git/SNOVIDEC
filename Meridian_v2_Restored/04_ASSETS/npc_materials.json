@@ -1,0 +1,38 @@
+{
+ "linen": {
+  "surface": "MAT_LINEN",
+  "role_ru": "сырая льняная рубаха",
+  "wear_ru": "окантовка ворота и манжет",
+  "maps": "05_MATERIALS/MAT_LINEN"
+ },
+ "wool": {
+  "surface": "MAT_LINEN",
+  "role_ru": "плотное шерстяное сукно",
+  "wear_ru": "направленный ворс и мягкий край",
+  "maps": "05_MATERIALS/MAT_LINEN"
+ },
+ "leather": {
+  "surface": "MAT_LEATHER",
+  "role_ru": "промасленная кожа",
+  "wear_ru": "вытертый носок и шов подошвы",
+  "maps": "05_MATERIALS/MAT_LEATHER"
+ },
+ "canvas": {
+  "surface": "MAT_LINEN",
+  "role_ru": "промасленный холст",
+  "wear_ru": "заломы у локтя и пояса",
+  "maps": "05_MATERIALS/MAT_LINEN"
+ },
+ "brass": {
+  "surface": "MAT_BRASS",
+  "role_ru": "фурнитура",
+  "wear_ru": "потёртость в месте захвата",
+  "maps": "05_MATERIALS/MAT_BRASS"
+ },
+ "iron": {
+  "surface": "MAT_IRON",
+  "role_ru": "тёмный стальной крюк",
+  "wear_ru": "окисление у заклёпки",
+  "maps": "05_MATERIALS/MAT_IRON"
+ }
+}

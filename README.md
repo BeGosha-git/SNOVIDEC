@@ -1,5 +1,11 @@
 # SNOVIDEC — Сновидец
 
+## Производственный комплект Меридиана v2
+
+[Открыть README комплекта](Meridian_v2_Restored/README.md) · [Карта города](Meridian_v2_Restored/02_WORLD/index.html) · [Атлас сюжета, выборов и снов](Meridian_v2_Restored/START_HERE.html) · [Источники и реконструкции](Meridian_v2_Restored/00_HANDOFF/PROVENANCE.md).
+
+Скачайте ZIP этой ветки, распакуйте его и откройте `Meridian_v2_Restored/START_HERE.html` в браузере. Для прогулки в движке откройте `Meridian_v2_Restored/10_GODOT/project.godot`. Ниже сохранена исходная запись на момент инициализации репозитория.
+
 3D-игра в городе Меридиан. Движок — Godot; моделирование — Blender.
 
 ## Зафиксированные решения
