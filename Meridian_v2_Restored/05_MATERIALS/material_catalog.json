@@ -1,0 +1,423 @@
+{
+  "materials": [
+    {
+      "id": "MAT_STONE_LIMESTONE",
+      "family": "masonry",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_STONE_LIMESTONE/basecolor.png",
+        "normal": "05_MATERIALS/MAT_STONE_LIMESTONE/normal.png",
+        "orm": "05_MATERIALS/MAT_STONE_LIMESTONE/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_STONE_WET",
+      "family": "masonry",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_STONE_WET/basecolor.png",
+        "normal": "05_MATERIALS/MAT_STONE_WET/normal.png",
+        "orm": "05_MATERIALS/MAT_STONE_WET/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_BRICK_RED",
+      "family": "brick",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_BRICK_RED/basecolor.png",
+        "normal": "05_MATERIALS/MAT_BRICK_RED/normal.png",
+        "orm": "05_MATERIALS/MAT_BRICK_RED/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_COBBLE",
+      "family": "cobble",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_COBBLE/basecolor.png",
+        "normal": "05_MATERIALS/MAT_COBBLE/normal.png",
+        "orm": "05_MATERIALS/MAT_COBBLE/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_PLASTER_DAMP",
+      "family": "render",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_PLASTER_DAMP/basecolor.png",
+        "normal": "05_MATERIALS/MAT_PLASTER_DAMP/normal.png",
+        "orm": "05_MATERIALS/MAT_PLASTER_DAMP/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_PLASTER_WARM",
+      "family": "render",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_PLASTER_WARM/basecolor.png",
+        "normal": "05_MATERIALS/MAT_PLASTER_WARM/normal.png",
+        "orm": "05_MATERIALS/MAT_PLASTER_WARM/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_WOOD_DARK",
+      "family": "wood",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_WOOD_DARK/basecolor.png",
+        "normal": "05_MATERIALS/MAT_WOOD_DARK/normal.png",
+        "orm": "05_MATERIALS/MAT_WOOD_DARK/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_WOOD_PAINTED",
+      "family": "wood",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_WOOD_PAINTED/basecolor.png",
+        "normal": "05_MATERIALS/MAT_WOOD_PAINTED/normal.png",
+        "orm": "05_MATERIALS/MAT_WOOD_PAINTED/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_WOOD_FLOOR",
+      "family": "wood",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_WOOD_FLOOR/basecolor.png",
+        "normal": "05_MATERIALS/MAT_WOOD_FLOOR/normal.png",
+        "orm": "05_MATERIALS/MAT_WOOD_FLOOR/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_SLATE",
+      "family": "slate",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_SLATE/basecolor.png",
+        "normal": "05_MATERIALS/MAT_SLATE/normal.png",
+        "orm": "05_MATERIALS/MAT_SLATE/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_TERRACOTTA",
+      "family": "tile",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_TERRACOTTA/basecolor.png",
+        "normal": "05_MATERIALS/MAT_TERRACOTTA/normal.png",
+        "orm": "05_MATERIALS/MAT_TERRACOTTA/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_COPPER",
+      "family": "copper",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_COPPER/basecolor.png",
+        "normal": "05_MATERIALS/MAT_COPPER/normal.png",
+        "orm": "05_MATERIALS/MAT_COPPER/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_BRASS",
+      "family": "brass",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_BRASS/basecolor.png",
+        "normal": "05_MATERIALS/MAT_BRASS/normal.png",
+        "orm": "05_MATERIALS/MAT_BRASS/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_IRON",
+      "family": "iron",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_IRON/basecolor.png",
+        "normal": "05_MATERIALS/MAT_IRON/normal.png",
+        "orm": "05_MATERIALS/MAT_IRON/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_GLASS",
+      "family": "glass",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_GLASS/basecolor.png",
+        "normal": "05_MATERIALS/MAT_GLASS/normal.png",
+        "orm": "05_MATERIALS/MAT_GLASS/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_LINEN",
+      "family": "fabric",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_LINEN/basecolor.png",
+        "normal": "05_MATERIALS/MAT_LINEN/normal.png",
+        "orm": "05_MATERIALS/MAT_LINEN/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_PAPER",
+      "family": "paper",
+      "id_source": "passport",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_PAPER/basecolor.png",
+        "normal": "05_MATERIALS/MAT_PAPER/normal.png",
+        "orm": "05_MATERIALS/MAT_PAPER/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_RUBBER",
+      "family": "rubber",
+      "id_source": "reconstruction",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_RUBBER/basecolor.png",
+        "normal": "05_MATERIALS/MAT_RUBBER/normal.png",
+        "orm": "05_MATERIALS/MAT_RUBBER/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_LEATHER",
+      "family": "leather",
+      "id_source": "reconstruction",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_LEATHER/basecolor.png",
+        "normal": "05_MATERIALS/MAT_LEATHER/normal.png",
+        "orm": "05_MATERIALS/MAT_LEATHER/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_ROPE",
+      "family": "rope",
+      "id_source": "reconstruction",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_ROPE/basecolor.png",
+        "normal": "05_MATERIALS/MAT_ROPE/normal.png",
+        "orm": "05_MATERIALS/MAT_ROPE/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_CERAMIC",
+      "family": "ceramic",
+      "id_source": "reconstruction",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_CERAMIC/basecolor.png",
+        "normal": "05_MATERIALS/MAT_CERAMIC/normal.png",
+        "orm": "05_MATERIALS/MAT_CERAMIC/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "MAT_SOOT",
+      "family": "deposits",
+      "id_source": "reconstruction",
+      "repeat_m": 2,
+      "pixels": 512,
+      "maps": {
+        "basecolor": "05_MATERIALS/MAT_SOOT/basecolor.png",
+        "normal": "05_MATERIALS/MAT_SOOT/normal.png",
+        "orm": "05_MATERIALS/MAT_SOOT/orm.png"
+      },
+      "basecolor_srgb": true,
+      "normal_convention": "OpenGL",
+      "orm_channels": [
+        "ambient_occlusion",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "origin": "reconstructed procedural maps; 17 IDs attested, 5 authored replacements"
+}

@@ -1,0 +1,7 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'12_VALIDATION/validate_project.py';s=f.read_text();s=s.replace("'Godot engine compile/runtime'","'full Godot gameplay/NPC integration; admission controller tested separately'");s=s.replace("'interpretation':'Data coherence and selected geometric invariants; not a claim of a shipped game.'","'interpretation':'BASE STRUCTURE coherence only: room/floor/prop/bed counts describe pre-damage construction. Current habitable capacity is active_housing_v2; current destruction and actor limits are integrated_v2_report. Not a shipped game.'");f.write_text(s,encoding='utf8')
+f=p/'12_VALIDATION/integrated_report.json';d=json.loads(f.read_text());d['interpretation']='BASE STRUCTURE only: room/floor/prop/bed/vacancy counts describe pre-damage construction, not current habitable world. See active_housing_v2 and integrated_v2_report for current state.';d['not_verified']=[x.replace('Godot engine compile/runtime','full Godot gameplay/NPC integration; admission controller tested separately') for x in d['not_verified']];f.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
+print('Base structural report scope clarified')
+

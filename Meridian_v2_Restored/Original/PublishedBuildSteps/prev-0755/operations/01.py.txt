@@ -1,0 +1,9 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+for f in ['03_BUILDINGS/states_v2/index.json','03_BUILDINGS/states_v2/B00001.json','06_RESIDENTS/census_summary.json','07_ROUTES/outdoor_cap_validation.json','06_RESIDENTS/validation_report.json']:
+ q=p/f
+ if not q.exists(): print(f,'PENDING');continue
+ d=json.loads(q.read_text());print(f, list(d)[:30]);
+ if f.endswith('census_summary.json'): print(json.dumps({k:v for k,v in d.items() if k in ['total_residents','district_population','age_groups','occupations','households','unique_routes','snapshots']},ensure_ascii=False))
+

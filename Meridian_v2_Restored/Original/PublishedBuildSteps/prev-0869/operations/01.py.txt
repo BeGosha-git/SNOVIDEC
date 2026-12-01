@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+f=p/'13_PRODUCTION/SOURCES.md';s=f.read_text().replace('В этом пакете Godotruntime не был доступен; у исходников явно сохранён этот статус.','В v2 контроллер уличного допуска и gateway реально выполнены в Godot4.3: 1500 проверок PASS. Полная городская сцена, исполнение маршрутов960NPC, визуальная проверка всех шейдеров и измерениеFPS не выполнены.');f.write_text(s,encoding='utf8')
+(p/'03_BUILDINGS/README_RU.md').write_text('''# Здания Меридианаv2
+
+1111технических корпусов:165жилых,307руин,343втрубах,296смешанных.805корпусов имеют конкретную аномалию. Координаты временные; поштучное соответствие выбранной картинке не выполнено.
+
+`specs/Bxxxxx.json` — конструктивная основа до повреждений. `plans/Bxxxxx.svg` — её исходные поэтажные планы. **Текущее состояние обязательно задаётся `states_v2/Bxxxxx.json`; актуальные повреждённые этажи — `states_v2/plans/Bxxxxx.svg`, подробноеописание — `states_v2/cards/Bxxxxx.md`.**
+
+`occupancy/Bxxxxx.json` содержит только нынешних жителей и работников. `housing_index.json` описывает исходный фонд, а пригодные квартиры/кровати v2 перечислены в `06_RESIDENTS/active_housing_v2.json`. Разрушенная квартира не считается свободным жильём.
+
+Генерация: полное задание в `11_GENERATION_PROMPTS/complete_jobs/building`, затем `09_BLENDER/build_ruined_building.py`. Не накладывать целую базовую модель поверх повреждённой. Все публичные проходы, действующие помещения и сюжетные места защищаются явно указанными объёмами.
+''',encoding='utf8')
+print('Remaining introductory metadata aligned')
+

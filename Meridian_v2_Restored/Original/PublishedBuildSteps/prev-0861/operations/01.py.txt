@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city/tools/finalize_v2.py')
+s=p.read_text();s=s.replace('import collections, html, json','import collections, html, json, re')
+s=s.replace("def write(p,s):q=ROOT/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_text(s,encoding='utf8')", "def write(p,s):\n    if p.endswith(('.md','.html')):\n        s=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])',' ',s);s=re.sub(r'(?<=[А-Яа-яЁё])(?=[0-9])',' ',s)\n    q=ROOT/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_text(s,encoding='utf8')")
+s=s.replace("crowd=read('10_GODOT/crowd_v2/validation_report.json');rules=", "crowd=read('10_GODOT/crowd_v2/validation_report.json');engine=read('10_GODOT/crowd_v2/godot_engine_test_report.json');rules=")
+s=s.replace("Точный статус запускаGodotдиспетчера приведён", "Диспетчер и gateway реально выполнены вGodot4.3: **{engine['checks']} проверок PASS**, включая семейный выход, сохранение/восстановление, двойной спавн и границы499/500/501. Это проверка модуля допуска; живой планировщик движения960NPC ещё не интегрирован. Точный статус запускаGodotдиспетчера приведён")
+s=s.replace("Жители на улице: пик{max(counts)}","Жители на улице: пик {max(counts)}").replace('Дополнительно до60 специальных мест','Дополнительно до 60 специальных мест').replace('Предел пула жителей440','Предел пула жителей 440').replace('Общий предел500','Общий предел 500')
+p.write_text(s,encoding='utf8')
+print('Reader formatting and actual engine evidence updated')
+

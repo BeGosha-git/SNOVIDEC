@@ -1,0 +1,19 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city/tools/render_atlas.py')
+s=p.read_text()
+s=s.replace('"""Deterministic exact cartography; no generated image is used as metric authority."""','"""V2 state cartography on explicitly provisional metric footprints."""')
+needle="colors={'D01':'#607c80','D02':'#987461','D03':'#a08c70','D04':'#9a694b','D05':'#8a8f7b','D06':'#a59876','D07':'#718766','D08':'#708f8d'}"
+s=s.replace(needle,needle+"\nstates={p.stem:json.loads(p.read_text()) for p in (ROOT/'03_BUILDINGS/states_v2').glob('B*.json')}\nif set(states)!={b['id'] for b in bs}:raise SystemExit('Complete v2 states required')\nstate_colors={'maintained':'#d8c38a','structural_ruin':'#655952','pipe_engulfed':'#598f8e','ruin_pipe_hybrid':'#a66c48'}")
+s=s.replace('margin=90;footer=175;','margin=90;footer=220;')
+s=s.replace("else:col=colors[b['district_id']]","else:col=state_colors[states[b['id']]['state']]")
+s=s.replace("if mode in ['master','district']:\n            mid1=","if mode in ['master','district'] and states[b['id']]['state'] in ['maintained','pipe_engulfed']:\n            mid1=")
+s=s.replace("        if ids:\n            cx=","        if mode in ['master','district'] and states[b['id']].get('anomaly'):\n            acx=sum(x for x,y in pts)/4;acy=sum(y for x,y in pts)/4;rad=max(1.1,scale*.65)\n            d.ellipse((acx-rad,acy-rad,acx+rad,acy+rad),fill='#e8b4d5',outline='#613650')\n        if ids:\n            cx=")
+s=s.replace("'Рабочая карта v1.0 · координаты в метрах · X восток / Y север · контуры домов точные'","'V2 · временная геометрия: соответствие домам исходной картинки НЕ ПРОВЕРЕНО'")
+s=s.replace("f'{len(bs)} зданий · 8 районов · дворец на северо-востоке · порт на юго-западе'","f'{len(bs)} корпусов · 960 жителей · наружный предел500 · точка: аномалия'")
+s=s.replace("'Подписи: номер Bxxxxx; адрес, этажи, входы и модели — в паспорте здания.'","'ID корпуса; поэтажные повреждения:03_BUILDINGS/states_v2/plans'")
+s=s.replace("    bar_m=100 if xmax-xmin>1000 else 50;","    if mode in ['master','district']:\n        d.text((margin,size+margin+100),'Светлый: жилой · серый: руина · бирюзовый: трубы · охра: руина+трубы',font=font(21),fill='#304946')\n    bar_m=100 if xmax-xmin>1000 else 50;")
+s=s.replace('bp=(margin,size+margin+115)','bp=(margin,size+margin+157)')
+s=s.replace("{colors[b['district_id']]}","{state_colors[states[b['id']]['state']]}")
+p.write_text(s,encoding='utf8')
+print('Atlas renderer will show v2 states and explicit registration status')
+

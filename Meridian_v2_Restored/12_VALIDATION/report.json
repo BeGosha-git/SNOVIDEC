@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "original_git_blobs": 207,
+  "original_image_blob": "fd4d98ee26e26b5d2b2df9889dc7375d08cc81e5",
+  "buildings": 1111,
+  "building_counts": {
+    "rooms": 29454,
+    "props": 81662,
+    "openings": 81099,
+    "floors": 4909,
+    "pipe_routes": 7025,
+    "pipe_supports": 143466,
+    "wall_fragments": 278419,
+    "rubble_pieces": 21182,
+    "destroyed_roofs": 603,
+    "anomalies": 805,
+    "structural_ruin": 307,
+    "ruin_pipe_hybrid": 296,
+    "pipe_engulfed": 343,
+    "maintained": 165
+  },
+  "streets": 53,
+  "population": 960,
+  "households": 355,
+  "week_intervals": 35870,
+  "outdoor_peak": 63,
+  "reference_routes": 2317,
+  "jobs": {
+    "asset": 114,
+    "building": 1111,
+    "npc": 960,
+    "street": 53
+  },
+  "dreams": 100,
+  "reachable_campaign_events": 36,
+  "reachable_endings": [
+    "EndHold",
+    "EndRelease",
+    "EndSeal"
+  ],
+  "browser_checks": [
+    "address B00002",
+    "all dreams and witness filter",
+    "Печать",
+    "Размыкание",
+    "Удержание",
+    "production"
+  ],
+  "technical_layers": 5,
+  "reconstructed_master_pixels": [
+    3072,
+    3072
+  ],
+  "texture_sets": 22,
+  "texture_files": 66,
+  "blender": "5.3.0",
+  "blender_checks": 116,
+  "godot_4_3_checks": {
+    "admission": 986,
+    "world": 68
+  }
+}

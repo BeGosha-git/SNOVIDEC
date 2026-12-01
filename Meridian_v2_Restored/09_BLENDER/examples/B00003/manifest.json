@@ -1,0 +1,53 @@
+{
+  "id": "B00003",
+  "state": "pipe_engulfed",
+  "anchor_xyz": [
+    629.1790771484375,
+    190.18099975585938,
+    9.831100463867188
+  ],
+  "source_card_sha256": "341e2e8d146a7577804e619a0fa814295ca955a56a7b9682c71fb86046c884ca",
+  "source_handoff_sha256": "9fe84daf0e54408190b46c29c7730aaa0d2cc3f3961651cb36ccde72cea3d195",
+  "footprints_world_xy": [
+    [
+      629.1791,
+      190.181
+    ],
+    [
+      637.3457,
+      207.5138
+    ],
+    [
+      629.0738,
+      217.9079
+    ],
+    [
+      622.5129,
+      204.0876
+    ]
+  ],
+  "source_unit": "metre; identity local root",
+  "lod_triangles": {
+    "LOD0": 146080,
+    "LOD1": 56878,
+    "LOD2": 22570
+  },
+  "surfaces": [
+    "MAT_BRASS",
+    "MAT_BRICK_RED",
+    "MAT_COPPER",
+    "MAT_IRON",
+    "MAT_PLASTER_DAMP",
+    "MAT_SLATE",
+    "MAT_STONE_LIMESTONE",
+    "MAT_STONE_WET",
+    "MAT_WOOD_DARK",
+    "MAT_WOOD_PAINTED"
+  ],
+  "packed_images": 30,
+  "rubble": 7,
+  "collision": "foundation and 24 wall proxies; no per-fragment rigid bodies",
+  "profiles_and_floor_fragment_bounds": "new deterministic construction inside confirmed footprint",
+  "circuit_centerlines_and_rubble_poses": "new synthesis; original v2 operation coordinates unavailable",
+  "authored_shader_effect_AN10": "static two physical staples only; dynamic third reflection not implemented"
+}

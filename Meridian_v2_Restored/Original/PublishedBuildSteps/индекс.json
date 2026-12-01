@@ -1,0 +1,463 @@
+[
+  {
+    "source": "prev",
+    "message": 228,
+    "path": "prev-0228/files/build_meridian.py",
+    "type": "file_from_write_command",
+    "sha256": "083b2500ab48da9b25b9dea5e31fa11c3e73280bcd0ac85dba8233aba226987f",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 234,
+    "path": "prev-0234/files/atlas.py",
+    "type": "file_from_write_command",
+    "sha256": "16df051b76a2d4a1134aec3779cf614f4460e41274b4868441f76e46624a870a",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 238,
+    "path": "prev-0238/files/render_atlas.py",
+    "type": "file_from_write_command",
+    "sha256": "1337c247909ccd19c5bf26fe3132985e1498e9dd7fbdc45bf1fac52b66bbfe3a",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 246,
+    "path": "prev-0246/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "ecb16a4a8642a40348847cbc97ec8706bd157eb0b420e76da5955d6c23daf2ca",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 246,
+    "path": "prev-0246/files/chunk_atlas.py",
+    "type": "file_from_write_command",
+    "sha256": "e6207b00e33f30894d69816faf210339471c94aa786f9ca59ad574e58ebddea7",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 253,
+    "path": "prev-0253/files/final_atlas.py",
+    "type": "file_from_write_command",
+    "sha256": "de0e1273241d5a306d3eb3673998183ee6d6eecb8f7deec746d1a3585d365b9c",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 253,
+    "path": "prev-0253/literal/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "021e4e6802bad0f91c9c30a4b805a8c32d5873e68fde076970c44b413d4f75dc"
+  },
+  {
+    "source": "prev",
+    "message": 401,
+    "path": "prev-0401/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "a605faa73cd3103fd759c4c0346304a575042de9352a3398c72a1ec0cde09f09",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 715,
+    "path": "prev-0715/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "857203f537500e8a62b18d00a43db0b495bade52ed21690c85e13a2c766d5bf8",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 745,
+    "path": "prev-0745/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "9dbf8d6eb8f95110022bfc994a9a3f26076c99ce3ea67184aaf60fe60a5fbeac",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 745,
+    "path": "prev-0745/literal/00_START/ACCURACY_CONTRACT_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "e28755a345a303936bb2a08bdf0d0866c9dd15f9004338eddb61ad69b491eefc"
+  },
+  {
+    "source": "prev",
+    "message": 745,
+    "path": "prev-0745/literal/AGENTS.md",
+    "type": "literal_in_python_write",
+    "sha256": "6c25c8ae27a4f3bf9d5a8ed1eab028682ce145eada59abcd40530c8333985442"
+  },
+  {
+    "source": "prev",
+    "message": 745,
+    "path": "prev-0745/literal/00_START/MAP_REGISTRATION_STATUS_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "c7d8ef2ce55546e673227623ef190abd371eba367adb3b481336ab6e396f0849"
+  },
+  {
+    "source": "prev",
+    "message": 751,
+    "path": "prev-0751/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "99a964d8d278406aad00a24c4594ffeacbd53ec4b86ee0a11a4647af66eaa0ea",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 755,
+    "path": "prev-0755/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "5e275531cd60e7da331df19ab6c184445fe6a4ba577bd989fc1c6dcc27ad0436",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 765,
+    "path": "prev-0765/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "994f78cc0d498fe315ddc305e2918deefeebe0c39a422b7179d32056863362fd",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 768,
+    "path": "prev-0768/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "0b381d75cc33dc7c45d46b9cbbcc7e335e30b7da3d275aa932d4be9030fca1a5",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 768,
+    "path": "prev-0768/literal/14_ART/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "abf0767ce2f9159af1ec5d83036eb1cddf85e9619e6d5c995c497d2403dd4f8f"
+  },
+  {
+    "source": "prev",
+    "message": 773,
+    "path": "prev-0773/files/tools/build_complete_jobs.py",
+    "type": "file_from_write_command",
+    "sha256": "4129d81dc4b89af23d17c9dbc862d629deab5d4989aa1af68fd285ed968e03dd",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 775,
+    "path": "prev-0775/files/11_GENERATION_PROMPTS/prepare_job.py",
+    "type": "file_from_write_command",
+    "sha256": "5fed5618a94f973ce3254a850089073076d40dd5ff834b52ec157273907c1bc6",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 777,
+    "path": "prev-0777/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "eab5f9a1f257375e46b4dd0c5f6bee6b7144c2993b6b4c3b70cbec1c456e9002",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 780,
+    "path": "prev-0780/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "9b9065a441392bed4b241cf15137bf18c7e9cd0ec9e902445dcf9eb48d8c9409",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 782,
+    "path": "prev-0782/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "20e2c380bf89ea63f44e6c3976e3927001991ee46b8c8a212c825954d802056f",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 807,
+    "path": "prev-0807/files/tools/finalize_v2.py",
+    "type": "file_from_write_command",
+    "sha256": "f20696f65fdfca10e7f7e8c59ec1be8843834fcb44baaca6058054ea90861d78",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 812,
+    "path": "prev-0812/files/09_BLENDER/build_city_v2_batch.py",
+    "type": "file_from_write_command",
+    "sha256": "6f0db555141a9ab360563cc1093310caebd3ad0359c28c2c369edd323cdf012e",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 812,
+    "path": "prev-0812/operations/02.py.txt",
+    "type": "historical_operation",
+    "sha256": "b69a7f15419717b65f03a66fdabd600c49611c345a794cdb7cfacd3441a9d819",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 815,
+    "path": "prev-0815/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "8dea4ba32f63c96c044e998c525705e4b5454bd316d015fad63d1c50c06660a0",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 815,
+    "path": "prev-0815/literal/00_START/RUN_ORDER_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "84b0586686dfdfbd8cb11ff0f29227cbbe8a50f02d24e126d198ad46758b31e8"
+  },
+  {
+    "source": "prev",
+    "message": 815,
+    "path": "prev-0815/literal/09_BLENDER/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "c65faa2e9f17b6a84bfa4b162a2dc8e37e4d0778cd0a1f79b018fbedeff42096"
+  },
+  {
+    "source": "prev",
+    "message": 815,
+    "path": "prev-0815/literal/11_GENERATION_PROMPTS/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "00c42681b581d2d5a71d15ea18f04a6d3d959b441dd845db34f9a8989bb15ca1"
+  },
+  {
+    "source": "prev",
+    "message": 815,
+    "path": "prev-0815/literal/02_WORLD/maps/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "e3bf5a6d96ae0192294bc47d5a948e0611654ffa49b33cc485e16bbcbbdfb3ed"
+  },
+  {
+    "source": "prev",
+    "message": 818,
+    "path": "prev-0818/files/12_VALIDATION/validate_v2.py",
+    "type": "file_from_write_command",
+    "sha256": "b61757ae7aac7a3221ffd43a15f450f59c81eb783a70fa474914a587818b17d3",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 821,
+    "path": "prev-0821/files/tools/integrate_building_cards_v2.py",
+    "type": "file_from_write_command",
+    "sha256": "12718b89a50c4c511115aeeabbecc03891e4e7e0201473a76b22306a2644ffcf",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 841,
+    "path": "prev-0841/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "d093972f279bcc17d024954fa3a7f8f35e09e44a1ed50205925bc0e04781c9e8",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 845,
+    "path": "prev-0845/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "5b0ad9a6841e2f43d7ab11e3cb271164de931215be753ffdc83de5744da320bc",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 851,
+    "path": "prev-0851/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "353737ba22fcd4f94701de867dbdb1172d2b15db6df3a067efc3c48e229bc37b",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 855,
+    "path": "prev-0855/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "ee3155ebc1d73634b37176b1e513db2b90e3d2d6e570be8d88fd5c829cefd162",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 861,
+    "path": "prev-0861/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "d619713c009bad909661cf84f21cf821471eb610003015a593b2f290481f591f",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 869,
+    "path": "prev-0869/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "9aedecc5ade85d1f9d6a53cf264236dbd5f704fab1439b0b5126a21e71d35e2f",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 869,
+    "path": "prev-0869/literal/03_BUILDINGS/README_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "addcfb89e8045e42baf1ba70b817ccee5175e4f79e8ca7e447499480b6761d9a"
+  },
+  {
+    "source": "prev",
+    "message": 871,
+    "path": "prev-0871/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "c952aa191d0a28c064a479c40916f48c0dad2dbf875fe49f80bad468130b9525",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 874,
+    "path": "prev-0874/files/12_VALIDATION/validate_delivery_v2.py",
+    "type": "file_from_write_command",
+    "sha256": "64d3328c985480e248e172d4355e6aa9610eeaf0193c1a21fe76dd83a3167297",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 876,
+    "path": "prev-0876/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "dce26176af1b03de96fb923d70212a363e242e3ac7ba9d16214426b52e496c7b",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 879,
+    "path": "prev-0879/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "1ca54fc8a65480800787e6e88200edb0d792a5b52afc0d0b93b79fdeea5a8788",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 882,
+    "path": "prev-0882/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "51df0c9b5d5a35a7040d416fbc95b9757eb5fe485d959c371897b9d86c166b31",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 889,
+    "path": "prev-0889/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "7dbb1ad76968a7fea73e9a91100f1190e91e02c436a4b16151cf5f0f5809827b",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 891,
+    "path": "prev-0891/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "b05dcd4f86fcb865deca0ae3dfafe3903ec3405ef27f05d42d5155ed2fb618c7",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 908,
+    "path": "prev-0908/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "5e4882777b0c8a6a339dfd0667fed037aeb69cf778369817dd91105c436679eb",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 936,
+    "path": "prev-0936/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "442be01599cbf7f87e949fc409238fef7dcfbcbfe657c03152ee3af8014934e3",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 943,
+    "path": "prev-0943/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "6265c3f70a3a7e6dc069e5f54e1940e8379bacd01be5473766141d25917fd2e3",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 956,
+    "path": "prev-0956/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "3bd5e397658bedfb3664716d590f87fd48809e7735e828c63e4ea9933fd0703a",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 956,
+    "path": "prev-0956/literal/CHANGELOG_RU.md",
+    "type": "literal_in_python_write",
+    "sha256": "5c241e5403fc804e24527786dc3f727518c9593922a356a1e979137d20d61ae7"
+  },
+  {
+    "source": "prev",
+    "message": 961,
+    "path": "prev-0961/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "a05985f8bab3659c3857d06c262b6b9e31cc4897926bbd7c5fc441b077e3b29a",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 968,
+    "path": "prev-0968/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "de1609058ff377fe74ee4b78164ad8359bff646566df2ef2fff1e634b41a2b68",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 973,
+    "path": "prev-0973/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "1c0b8f23618e9f3896f34e99e276c1cb67e6b64341b0f6cd4182af696b39088e",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 976,
+    "path": "prev-0976/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "94cdc63a27688994aace7251bd3b6631fc96bef0cd10bac36930891c66448dff",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 1353,
+    "path": "prev-1353/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "26a5fc0bbaccdc12632f6c80e652fe5046c487b087a1687c762305cc72e9bb27",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "prev",
+    "message": 1356,
+    "path": "prev-1356/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "d72422eda444dd1760f11374fae41961fb5281cc719155ba9d20f0e1c047de8c",
+    "python_syntax_checked": true
+  },
+  {
+    "source": "last",
+    "message": 111,
+    "path": "last-0111/operations/01.py.txt",
+    "type": "historical_operation",
+    "sha256": "0aaab00a14048b77d464fdc0ff4b5aa695771ba4768850793c1eb7b0644d31cc",
+    "python_syntax_checked": true
+  }
+]

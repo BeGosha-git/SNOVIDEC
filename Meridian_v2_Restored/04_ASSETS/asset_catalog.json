@@ -1,0 +1,1977 @@
+{
+  "assets": [
+    {
+      "id": "AS_ANVIL",
+      "name_ru": "наковальня",
+      "model_brief_ru": "Вытянутый конический рог, плоская закалённая площадка и отверстие в пятке.",
+      "observations_in_81_cards": 24,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.65,
+        0.4,
+        0.82
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00002_P00005",
+      "example_building": "B00002",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_AWNING",
+      "name_ru": "навес",
+      "model_brief_ru": "Натянутое полотно провисает между кронштейнами, кромка перехвачена шнуром.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        2.4,
+        1.25,
+        0.7
+      ],
+      "materials": [
+        "MAT_LINEN",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BARREL",
+      "name_ru": "бочка",
+      "model_brief_ru": "Выпуклые клёпки скреплены обручами, втопленная крышка с пробкой.",
+      "observations_in_81_cards": 24,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.58,
+        0.58,
+        0.86
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00016_P00005",
+      "example_building": "B00016",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BASKET",
+      "name_ru": "корзина",
+      "model_brief_ru": "Плетёный рант, две петельные ручки, плотное плетение у основания.",
+      "observations_in_81_cards": 30,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.48,
+        0.35,
+        0.35
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00004_P00005",
+      "example_building": "B00004",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BED_DOUBLE",
+      "name_ru": "двуспальная кровать",
+      "model_brief_ru": "Две продольные рамы под матрас, изголовье с опорами по углам.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.55,
+        2.05,
+        1.05
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BED_SINGLE",
+      "name_ru": "односпальная кровать",
+      "model_brief_ru": "Узкая рама, поперечные планки под один матрас, невысокое изножье.",
+      "observations_in_81_cards": 512,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.9,
+        2.05,
+        0.7
+      ],
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00032",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BELL_FRAME",
+      "name_ru": "рама колокола",
+      "model_brief_ru": "Две стойки соединены верхним ригелем с проушинами оси и раскосами.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.75,
+        1.65
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BELL",
+      "name_ru": "колокол",
+      "model_brief_ru": "Расширяющийся полый раструб, утолщённый край, подвес и отдельный язык.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.58,
+        0.58,
+        0.65
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BENCH",
+      "name_ru": "скамья",
+      "model_brief_ru": "Две боковины с раскосами, доски сиденья сглажены у переднего края.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.65,
+        0.54,
+        0.84
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BINDING_PRESS",
+      "name_ru": "переплётный пресс",
+      "model_brief_ru": "Нажимная доска, винт с воротком и неподвижная П-образная рама.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.55,
+        0.4,
+        0.64
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BLACKBOARD",
+      "name_ru": "классная доска",
+      "model_brief_ru": "Матовая плита в раме, в нижнем жёлобе меловая пыль.",
+      "observations_in_81_cards": 9,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.8,
+        0.08,
+        1.1
+      ],
+      "materials": [
+        "MAT_SLATE"
+      ],
+      "example_instance": "B00043_P00004",
+      "example_building": "B00043",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BLANKET",
+      "name_ru": "одеяло",
+      "model_brief_ru": "Одна мягкая поверхность с прострочкой, завернувшимся углом и кромкой.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.35,
+        1.9,
+        0.045
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BOILER",
+      "name_ru": "котёл",
+      "model_brief_ru": "Цилиндрическая обечайка с днищем, люк на фланце и отвод у основания.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.5,
+        2.35,
+        2.05
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_COPPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BOLLARD",
+      "name_ru": "тумба причала",
+      "model_brief_ru": "Литая оголовка с утолщённой шейкой и анкерными болтами.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.48,
+        0.4,
+        0.56
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BOOKCASE",
+      "name_ru": "книжный шкаф",
+      "model_brief_ru": "Стойки, полки на шипах, утопленная спинка, ножки выше мокрого пола.",
+      "observations_in_81_cards": 183,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.0,
+        0.32,
+        1.9
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00030",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BOOK",
+      "name_ru": "книга",
+      "model_brief_ru": "Блок листов, закруглённый корешок и выступающие углы переплёта.",
+      "observations_in_81_cards": 174,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.16,
+        0.23,
+        0.035
+      ],
+      "materials": [
+        "MAT_PAPER"
+      ],
+      "example_instance": "B00001_P00029",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_BOOTS",
+      "name_ru": "сапоги",
+      "model_brief_ru": "Раздельные левый и правый, загнутый нос, наборный каблук, заломы голенища.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.3,
+        0.28,
+        0.37
+      ],
+      "materials": [
+        "MAT_LEATHER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BOTTLE",
+      "name_ru": "бутылка",
+      "model_brief_ru": "Полое стеклянное тело, плечики, горло меньшего диаметра и венчик.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.26
+      ],
+      "materials": [
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BOWL",
+      "name_ru": "миска",
+      "model_brief_ru": "Глубокая чаша на кольцевой опоре с округлым венчиком.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.23,
+        0.23,
+        0.09
+      ],
+      "materials": [
+        "MAT_CERAMIC"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_BREAD_TRAY",
+      "name_ru": "лоток для хлеба",
+      "model_brief_ru": "Мелкий лоток с выемками для рук и потемневшим мучным дном.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.6,
+        0.38,
+        0.07
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_CASHBOX",
+      "name_ru": "денежная касса",
+      "model_brief_ru": "Откидная крышка на петле, врезная скважина, ячейки под монеты.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.32,
+        0.22,
+        0.16
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_BRASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_CEILING_LAMP",
+      "name_ru": "потолочная лампа",
+      "model_brief_ru": "Потолочная розетка, подвес и раструб плафона вокруг светящегося ядра.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.38,
+        0.38,
+        0.52
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_CHAIR",
+      "name_ru": "стул",
+      "model_brief_ru": "Четыре ножки с проножками, спинка на шипах, покатый передок сиденья.",
+      "observations_in_81_cards": 348,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.42,
+        0.46,
+        0.86
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00026",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_CHEST",
+      "name_ru": "сундук",
+      "model_brief_ru": "Крышка на петлях, металлические полосы и петля под замок.",
+      "observations_in_81_cards": 522,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.8,
+        0.45,
+        0.48
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00031",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_CHIMNEY",
+      "name_ru": "дымовая труба",
+      "model_brief_ru": "Кладка с уступом, открытое устье и лист примыкания к крыше.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.76,
+        0.58,
+        1.8
+      ],
+      "materials": [
+        "MAT_BRICK_RED",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_CLOTHESPIN",
+      "name_ru": "прищепка",
+      "model_brief_ru": "Два скошенных рычага со встречным пазом и пружинным кольцом.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.08,
+        0.018,
+        0.023
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_COAT",
+      "name_ru": "пальто",
+      "model_brief_ru": "Полы, воротник и рукава свисают от отдельной точки подвеса.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.54,
+        0.18,
+        1.05
+      ],
+      "materials": [
+        "MAT_LINEN",
+        "MAT_BRASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_CRATE",
+      "name_ru": "ящик",
+      "model_brief_ru": "Стенки из досок, угловые стойки и открытые зазоры между планками.",
+      "observations_in_81_cards": 299,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.65,
+        0.45,
+        0.42
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00077",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_CUPBOARD",
+      "name_ru": "буфет",
+      "model_brief_ru": "Столешница, полки над ней, две створки и латунные ручки.",
+      "observations_in_81_cards": 291,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.1,
+        0.48,
+        1.75
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_PAINTED"
+      ],
+      "example_instance": "B00001_P00021",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_CUP",
+      "name_ru": "кружка",
+      "model_brief_ru": "Полый цилиндр с ручкой, выщербленный ободок и маленькое донце.",
+      "observations_in_81_cards": 174,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "materials": [
+        "MAT_PLASTER_WARM"
+      ],
+      "example_instance": "B00001_P00024",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_CURTAIN",
+      "name_ru": "занавеска",
+      "model_brief_ru": "Вертикальные складки тянутся от отдельных петель к нижнему подгибу.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.25,
+        0.13,
+        1.7
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DESK",
+      "name_ru": "письменный стол",
+      "model_brief_ru": "Столешница с притуплённым кантом, ниша ног и выдвижной ящик.",
+      "observations_in_81_cards": 125,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.65,
+        0.76
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00005_P00003",
+      "example_building": "B00005",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_DOOR_INTERIOR",
+      "name_ru": "межкомнатная дверь",
+      "model_brief_ru": "Филёнки, накладные петли, нажимная ручка и зазор у пола.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.9,
+        0.045,
+        2.05
+      ],
+      "materials": [
+        "MAT_WOOD_PAINTED",
+        "MAT_BRASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DOOR_IRON",
+      "name_ru": "железная дверь",
+      "model_brief_ru": "Сварная коробка, рёбра с тыльной стороны, тяга и упор.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.02,
+        0.075,
+        2.1
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DOOR_MAIN",
+      "name_ru": "входная дверь",
+      "model_brief_ru": "Наружное полотно с водоотбойником, порогом и усиленной ответной планкой.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.06,
+        0.07,
+        2.16
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DOWNPIPE",
+      "name_ru": "водосточная труба",
+      "model_brief_ru": "Звенья в раструб, стеновые хомуты и отогнутый нижний слив.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.14,
+        0.14,
+        2.0
+      ],
+      "materials": [
+        "MAT_COPPER",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DRAIN_GRATE",
+      "name_ru": "решётка стока",
+      "model_brief_ru": "Прорезанные щели закреплены в раме с утопленными анкерами.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.58,
+        0.36,
+        0.06
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_DRAWING_ROLL",
+      "name_ru": "свёрток чертежей",
+      "model_brief_ru": "Бумажные цилиндры с различимой спиралью торца и перевязью.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.7,
+        0.14,
+        0.14
+      ],
+      "materials": [
+        "MAT_PAPER",
+        "MAT_ROPE"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_FINIAL",
+      "name_ru": "навершие",
+      "model_brief_ru": "Основание, точёная шейка, каплевидная вершина со швом.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.28,
+        0.28,
+        0.67
+      ],
+      "materials": [
+        "MAT_COPPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_FISH_TRAY",
+      "name_ru": "рыбный лоток",
+      "model_brief_ru": "Открытый неглубокий короб, сливной угол и мокрые поперечные планки.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.62,
+        0.38,
+        0.11
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_FLOUR_SACK",
+      "name_ru": "мешок муки",
+      "model_brief_ru": "Складки расходятся от зашитой горловины, низ расплющен на опоре.",
+      "observations_in_81_cards": 18,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.45,
+        0.35,
+        0.7
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "example_instance": "B00001_P00006",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_GUTTER",
+      "name_ru": "желоб",
+      "model_brief_ru": "Открытая полукруглая секция с загнутым кантом, выпуск и подвесы.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        2.0,
+        0.18,
+        0.12
+      ],
+      "materials": [
+        "MAT_COPPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_HANDCART",
+      "name_ru": "ручная тележка",
+      "model_brief_ru": "Ось двух колёс, наклонный кузов, рукояти и откидной упор.",
+      "observations_in_81_cards": 4,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.85,
+        1.8,
+        0.95
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00027_P00010",
+      "example_building": "B00027",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_HAT",
+      "name_ru": "шляпа",
+      "model_brief_ru": "Тулья с замятием, поля с тонкой кромкой и пришитая лента.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.35,
+        0.3,
+        0.16
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_HOOK_RAIL",
+      "name_ru": "планка с крючками",
+      "model_brief_ru": "Шурупы утоплены у краёв, крючки имеют округлённые загибы.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.75,
+        0.13,
+        0.17
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_INKPOT",
+      "name_ru": "чернильница",
+      "model_brief_ru": "Толстое устойчивое основание, короткая горловина, пятно на венчике.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.075,
+        0.075,
+        0.09
+      ],
+      "materials": [
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_JAR",
+      "name_ru": "банка",
+      "model_brief_ru": "Прямые стенки, плечики, резьба или проволочный затвор, след уровня.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.13,
+        0.13,
+        0.2
+      ],
+      "materials": [
+        "MAT_GLASS",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_KETTLE",
+      "name_ru": "чайник",
+      "model_brief_ru": "Тело с швом, полый носик, дуга ручки, отдельная крышка.",
+      "observations_in_81_cards": 174,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "materials": [
+        "MAT_COPPER"
+      ],
+      "example_instance": "B00001_P00023",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_LATRINE",
+      "name_ru": "унитаз",
+      "model_brief_ru": "Открытая чаша, сиденье, выпуск в пол и доступный подвод.",
+      "observations_in_81_cards": 341,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.5,
+        0.6,
+        0.48
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_PAINTED"
+      ],
+      "example_instance": "B00001_P00001",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_LAUNDRY_LINE",
+      "name_ru": "бельевая верёвка",
+      "model_brief_ru": "Провисание между точками натяжения, концевые узлы и несколько зажимов.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        3.4,
+        0.035,
+        0.18
+      ],
+      "materials": [
+        "MAT_ROPE"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_LAUNDRY_MANGLE",
+      "name_ru": "бельевые вальцы",
+      "model_brief_ru": "Два параллельных вала, прижимные винты и ручной привод сбоку.",
+      "observations_in_81_cards": 12,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.9,
+        0.65,
+        1.2
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00024_P00003",
+      "example_building": "B00024",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_LEDGER",
+      "name_ru": "учётная книга",
+      "model_brief_ru": "Толстый корешок, прошитые тетради и тканевая закладка.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.26,
+        0.34,
+        0.055
+      ],
+      "materials": [
+        "MAT_PAPER",
+        "MAT_LEATHER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_LINEN_BUNDLE",
+      "name_ru": "связка белья",
+      "model_brief_ru": "Слои ткани с разной толщиной кромок, стянутые двумя тесьмами.",
+      "observations_in_81_cards": 258,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.46,
+        0.34,
+        0.18
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "example_instance": "B00001_P00079",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_LOCK_GATE",
+      "name_ru": "створка шлюза",
+      "model_brief_ru": "Силовая рама, осевые шарниры, прижимной уплотнитель и тяга.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        3.4,
+        0.48,
+        2.65
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_LOOM",
+      "name_ru": "ткацкий станок",
+      "model_brief_ru": "Стойки, навой, ряды основы, ремизная рама и место челнока.",
+      "observations_in_81_cards": 17,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.55,
+        1.3,
+        1.55
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00004_P00003",
+      "example_building": "B00004",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_MARKET_STALL",
+      "name_ru": "рыночный прилавок",
+      "model_brief_ru": "Козлы с рабочим щитом, опоры тента, задний ящик хранения.",
+      "observations_in_81_cards": 6,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        2.4,
+        1.6,
+        2.5
+      ],
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00050_P00003",
+      "example_building": "B00050",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_MATCHBOX",
+      "name_ru": "коробок спичек",
+      "model_brief_ru": "Две вложенные оболочки с тёркой и край выдвижного лотка.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.057,
+        0.036,
+        0.015
+      ],
+      "materials": [
+        "MAT_PAPER",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_MATTRESS",
+      "name_ru": "матрас",
+      "model_brief_ru": "Стёганое поле, кант и небольшая осадка между пружинами.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.85,
+        1.91,
+        0.17
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_MEDICAL_BED",
+      "name_ru": "больничная койка",
+      "model_brief_ru": "Металлическая рама с дугой у головы и легко моющиеся опоры.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.9,
+        2.03,
+        0.98
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_MEDICINE_CABINET",
+      "name_ru": "шкаф лекарств",
+      "model_brief_ru": "Запираемая стеклянная дверца, полки с бортиками и ярлыки.",
+      "observations_in_81_cards": 9,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.9,
+        0.4,
+        1.8
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_PAINTED"
+      ],
+      "example_instance": "B00009_P00003",
+      "example_building": "B00009",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_MOORING_RING",
+      "name_ru": "швартовное кольцо",
+      "model_brief_ru": "Цельное кольцо проходит через проушину анкера в кладке.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.28
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_NOTICEBOARD",
+      "name_ru": "доска объявлений",
+      "model_brief_ru": "Верхний козырёк, доски с проколами и уголки объявлений.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.08,
+        0.14,
+        0.8
+      ],
+      "materials": [
+        "MAT_WOOD_PAINTED",
+        "MAT_PAPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_OIL_LAMP",
+      "name_ru": "масляная лампа",
+      "model_brief_ru": "Резервуар, горелка с регулировкой, стеклянная колба и ручка.",
+      "observations_in_81_cards": 174,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.38
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00001_P00028",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_PAPER_STACK",
+      "name_ru": "стопка бумаг",
+      "model_brief_ru": "Несколько пачек с открытыми волокнистыми кромками и загнутым листом.",
+      "observations_in_81_cards": 197,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.21,
+        0.3,
+        0.025
+      ],
+      "materials": [
+        "MAT_PAPER"
+      ],
+      "example_instance": "B00001_P00004",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_PARCEL",
+      "name_ru": "посылка",
+      "model_brief_ru": "Крафтовые сгибы на торцах, двойная бечёвка и отдельная бирка.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.14
+      ],
+      "materials": [
+        "MAT_PAPER",
+        "MAT_ROPE"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PICTURE",
+      "name_ru": "картина",
+      "model_brief_ru": "Профильная рама, холст в углублении и задний подвес.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.43,
+        0.055,
+        0.58
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PILLOW",
+      "name_ru": "подушка",
+      "model_brief_ru": "Набивка выпирает между мягким кантом, край наволочки подвёрнут.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.57,
+        0.38,
+        0.13
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PIPE_ELBOW",
+      "name_ru": "колено трубы",
+      "model_brief_ru": "Изогнутая секция круглого сечения, соосные фланцы на обоих торцах.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.42,
+        0.42,
+        0.24
+      ],
+      "materials": [
+        "MAT_COPPER",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PIPE_STRAIGHT",
+      "name_ru": "звено трубы",
+      "model_brief_ru": "Труба с толщиной стенки, торцевые фланцы и отверстия крепежа.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.5,
+        0.24,
+        0.24
+      ],
+      "materials": [
+        "MAT_COPPER",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PLANK_STACK",
+      "name_ru": "штабель досок",
+      "model_brief_ru": "Доски уложены на прокладки, торцы отличаются рисунком волокон.",
+      "observations_in_81_cards": 18,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.8,
+        0.6,
+        0.5
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00003_P00005",
+      "example_building": "B00003",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_PLATE",
+      "name_ru": "тарелка",
+      "model_brief_ru": "Низкое кольцо снизу, плоское зеркало и поднятый край.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.25,
+        0.25,
+        0.035
+      ],
+      "materials": [
+        "MAT_CERAMIC"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_PRESSURE_GAUGE",
+      "name_ru": "манометр",
+      "model_brief_ru": "Круглый корпус, стекло, отдельная стрелка, резьбовой штуцер снизу.",
+      "observations_in_81_cards": 1,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.18,
+        0.08,
+        0.23
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00008_P00009",
+      "example_building": "B00008",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_PUMP",
+      "name_ru": "насос",
+      "model_brief_ru": "Улитка с входом и напором, приводной вал и лапы на станине.",
+      "observations_in_81_cards": 1,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.6,
+        0.85,
+        1.5
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00008_P00007",
+      "example_building": "B00008",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_QUAY_CRANE",
+      "name_ru": "причальный кран",
+      "model_brief_ru": "Поворотная колонна, стрела с расчалкой, шкив, трос и грузовой крюк.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        5.5,
+        2.1,
+        5.8
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_QUILL",
+      "name_ru": "перо",
+      "model_brief_ru": "Расщеп пера, полая трубка и прореженные бородки у хвата.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.24,
+        0.035,
+        0.035
+      ],
+      "materials": [
+        "MAT_PAPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence",
+      "surface_override_ru": "Карта бумаги служит основой кератинового опахала. Сделать маску раздельных бородок."
+    },
+    {
+      "id": "AS_RAILING",
+      "name_ru": "перило",
+      "model_brief_ru": "Стойки с пятами, поручень с гладким хватом и поперечина.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.8,
+        0.12,
+        1.05
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_RELAY_PANEL",
+      "name_ru": "релейный щит",
+      "model_brief_ru": "Рама панели, сервисная дверца, клеммники и раздельные индикаторы.",
+      "observations_in_81_cards": 2,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.8,
+        0.25,
+        1.2
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "example_instance": "B00008_P00022",
+      "example_building": "B00008",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_ROOF_HATCH",
+      "name_ru": "кровельный люк",
+      "model_brief_ru": "Оклад по скату, верхняя петля, ручка и упор открывания.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.86,
+        0.78,
+        0.15
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_ROOF_RIDGE",
+      "name_ru": "конёк крыши",
+      "model_brief_ru": "Нахлёст коньковых секций, отгибы и крепёж на спинке.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.32,
+        0.16
+      ],
+      "materials": [
+        "MAT_COPPER"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_ROPE_COIL",
+      "name_ru": "бухта каната",
+      "model_brief_ru": "Витки с различимым шагом прядей, свободный конец уложен поверх.",
+      "observations_in_81_cards": 15,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.16
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "example_instance": "B00029_P00005",
+      "example_building": "B00029",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_RUG",
+      "name_ru": "ковёр",
+      "model_brief_ru": "Плоская тканая основа, бордюр и бахрома на коротких краях.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.82,
+        1.58,
+        0.018
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SAW",
+      "name_ru": "пила",
+      "model_brief_ru": "Тонкое полотно с зубьями по кромке, посадочные заклёпки и рукоять.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.58,
+        0.035,
+        0.19
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SCALES",
+      "name_ru": "весы",
+      "model_brief_ru": "Опора, коромысло, две подвешенные чаши, различимая ось и стрелка.",
+      "observations_in_81_cards": 15,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.55,
+        0.25,
+        0.5
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00009_P00007",
+      "example_building": "B00009",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_SCHOOL_BENCH",
+      "name_ru": "парта",
+      "model_brief_ru": "Наклонная столешница с канавкой, скамья связана с основанием.",
+      "observations_in_81_cards": 45,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.55,
+        0.7
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00043_P00003",
+      "example_building": "B00043",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_SEWING_MACHINE",
+      "name_ru": "швейная машина",
+      "model_brief_ru": "Чугунная станина, рукав, маховик, игловодитель и лапка.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.46,
+        0.23,
+        0.34
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SHEARS",
+      "name_ru": "ножницы",
+      "model_brief_ru": "Два перекрещённых лезвия на оси с кольцевыми ручками.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.24,
+        0.09,
+        0.02
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SHELF",
+      "name_ru": "полка",
+      "model_brief_ru": "Доска с передней кромкой и два видимых несущих кронштейна.",
+      "observations_in_81_cards": 472,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.38,
+        1.8
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00007",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_SHOE_LAST",
+      "name_ru": "сапожная колодка",
+      "model_brief_ru": "Асимметричная стопа с носком, разъёмной пяткой и посадочным отверстием.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.27,
+        0.1,
+        0.12
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SHUTTER",
+      "name_ru": "ставня",
+      "model_brief_ru": "Рама с жалюзи, внешние навесы и крючок для фиксации.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.48,
+        0.055,
+        1.3
+      ],
+      "materials": [
+        "MAT_WOOD_PAINTED",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SIGNAL_FLAG",
+      "name_ru": "сигнальный флаг",
+      "model_brief_ru": "Древко с фалом, усиленные углы, ткань натянута у люверсов.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.76,
+        0.045,
+        0.52
+      ],
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SIGNBOARD",
+      "name_ru": "вывеска",
+      "model_brief_ru": "Подвесные кольца на выносном кронштейне, вытертая сторона у стены.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.84,
+        0.075,
+        0.38
+      ],
+      "materials": [
+        "MAT_WOOD_PAINTED",
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_SINK",
+      "name_ru": "раковина",
+      "model_brief_ru": "Полая выемка с кантом, сливное отверстие и след воды у выпуска.",
+      "observations_in_81_cards": 341,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.7,
+        0.5,
+        0.85
+      ],
+      "materials": [
+        "MAT_STONE_LIMESTONE"
+      ],
+      "example_instance": "B00001_P00002",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_SOAP",
+      "name_ru": "мыло",
+      "model_brief_ru": "Скруглённый истёртый брусок со следом формы на сухом боку.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.095,
+        0.056,
+        0.034
+      ],
+      "materials": [],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence",
+      "surface_override_ru": "Светлый матовый воск. Создать однотонный материал мыла с влажной кромкой."
+    },
+    {
+      "id": "AS_STONE_STEP",
+      "name_ru": "ступень",
+      "model_brief_ru": "Скошенный носик, тёмный шов подступенка и затёртый ход ноги.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.25,
+        0.33,
+        0.16
+      ],
+      "materials": [
+        "MAT_STONE_LIMESTONE"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_STOOL",
+      "name_ru": "табурет",
+      "model_brief_ru": "Круглое сиденье на расходящихся ножках со связями.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.38,
+        0.38,
+        0.46
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_STOVE",
+      "name_ru": "печь",
+      "model_brief_ru": "Топочная дверца с петлёй, поддувало и выход дымохода.",
+      "observations_in_81_cards": 204,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.65,
+        0.55,
+        0.9
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00001_P00005",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_STREET_LAMP",
+      "name_ru": "уличный фонарь",
+      "model_brief_ru": "Опорная пята, стойка с сервисным лючком, кронштейн и стеклянная камера.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.69,
+        0.48,
+        3.3
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_TABLE_DINING",
+      "name_ru": "обеденный стол",
+      "model_brief_ru": "Широкая составная крышка, царги и большой свободный просвет ног.",
+      "observations_in_81_cards": 186,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.35,
+        0.8,
+        0.76
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00025",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_TABLE_KITCHEN",
+      "name_ru": "кухонный стол",
+      "model_brief_ru": "Рабочая поверхность, нижняя полка и бортик у мокрой стены.",
+      "observations_in_81_cards": 174,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.2,
+        0.75,
+        0.76
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00022",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_TANK",
+      "name_ru": "бак",
+      "model_brief_ru": "Обечайка, ревизионная крышка, опоры и нижний отвод с фланцем.",
+      "observations_in_81_cards": 1,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        2.0,
+        2.0,
+        2.8
+      ],
+      "materials": [
+        "MAT_COPPER",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00008_P00010",
+      "example_building": "B00008",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_TOWEL",
+      "name_ru": "полотенце",
+      "model_brief_ru": "Петля подвеса, мягкие складки и простроченный подгиб.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.47,
+        0.04,
+        0.73
+      ],
+      "materials": [
+        "MAT_LINEN"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_TREE",
+      "name_ru": "дерево двора",
+      "model_brief_ru": "Расширение корневой шейки, несколько ярусов ветвей и неровная крона.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        3.6,
+        3.3,
+        5.8
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence",
+      "surface_override_ru": "Древесная карта служит стволу. Для листа нужен отдельный двусторонний материал с альфа-маской."
+    },
+    {
+      "id": "AS_UMBRELLA_STAND",
+      "name_ru": "стойка зонтов",
+      "model_brief_ru": "Кольцо держателя, поддон для воды и открытые вертикальные стойки.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.31,
+        0.31,
+        0.62
+      ],
+      "materials": [
+        "MAT_IRON"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_VALVE",
+      "name_ru": "вентиль",
+      "model_brief_ru": "Фланцевый корпус, набивной сальник, шток и маховик со спицами.",
+      "observations_in_81_cards": 2,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.46,
+        0.34,
+        0.6
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00008_P00008",
+      "example_building": "B00008",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_VISE",
+      "name_ru": "тиски",
+      "model_brief_ru": "Неподвижная губка и салазки подвижной, винт с воротком, пята крепления.",
+      "observations_in_81_cards": 24,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.32,
+        0.18,
+        0.2
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ],
+      "example_instance": "B00002_P00004",
+      "example_building": "B00002",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_WALL_CLOCK",
+      "name_ru": "настенные часы",
+      "model_brief_ru": "Корпус, циферблат с двумя стрелками, дверца и задний подвес.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.34,
+        0.11,
+        0.42
+      ],
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WALL_LAMP",
+      "name_ru": "бра",
+      "model_brief_ru": "Стеновая розетка, изогнутый кронштейн, отражатель и колба.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.24,
+        0.39,
+        0.47
+      ],
+      "materials": [
+        "MAT_IRON",
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WALL_MIRROR",
+      "name_ru": "зеркало",
+      "model_brief_ru": "Тонкая фаска, влажные пятна серебрения у края и настенный крепёж.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.49,
+        0.055,
+        0.69
+      ],
+      "materials": [
+        "MAT_GLASS",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WARDROBE",
+      "name_ru": "гардероб",
+      "model_brief_ru": "Высокий корпус с цоколем, две дверцы, перекладина и верхняя полка.",
+      "observations_in_81_cards": 171,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.3,
+        0.55,
+        1.95
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_PAINTED"
+      ],
+      "example_instance": "B00001_P00036",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_WASHBASIN",
+      "name_ru": "таз",
+      "model_brief_ru": "Выбортованный край, глубокая ёмкость и плоское устойчивое дно.",
+      "observations_in_81_cards": 12,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.45,
+        0.45,
+        0.18
+      ],
+      "materials": [
+        "MAT_COPPER"
+      ],
+      "example_instance": "B00024_P00004",
+      "example_building": "B00024",
+      "dimensions_source": "recorded instance"
+    },
+    {
+      "id": "AS_WATER_SPOUT",
+      "name_ru": "водоразбор",
+      "model_brief_ru": "Кран с рычагом, выпуск над решёткой и ниша в камне.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.22,
+        0.37,
+        0.28
+      ],
+      "materials": [
+        "MAT_BRASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WAX_RECORDER",
+      "name_ru": "восковой регистратор",
+      "model_brief_ru": "Валик на оси, каретка иглы, привод, ручка и защитный кожух.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        0.49,
+        0.27,
+        0.25
+      ],
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_DARK"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WINDOW_FRAME",
+      "name_ru": "оконная рама",
+      "model_brief_ru": "Четверти остекления, переплёт и отлив отдельными деталями.",
+      "observations_in_81_cards": 0,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.03,
+        0.13,
+        1.41
+      ],
+      "materials": [
+        "MAT_WOOD_PAINTED",
+        "MAT_GLASS"
+      ],
+      "dimensions_source": "authored nominal size; instance and opening dimensions take precedence"
+    },
+    {
+      "id": "AS_WORKBENCH",
+      "name_ru": "верстак",
+      "model_brief_ru": "Толстая рабочая плита, отверстия под упоры, тяжёлые ноги с распорками.",
+      "observations_in_81_cards": 96,
+      "origin_brief": "authored reconstruction",
+      "dimensions_m": [
+        1.8,
+        0.75,
+        0.88
+      ],
+      "materials": [
+        "MAT_WOOD_DARK"
+      ],
+      "example_instance": "B00001_P00003",
+      "example_building": "B00001",
+      "dimensions_source": "recorded instance"
+    }
+  ]
+}

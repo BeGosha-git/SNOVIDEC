@@ -1,0 +1,16 @@
+from pathlib import Path
+import gzip,hashlib,json
+root=Path('/workspace/scratch/814a71f47f2f/SNOVIDEC')
+paths=['07_ROUTES/weekly_schedules.json','09_BLENDER/verified_ruin_examples/B00003_v2.blend','09_BLENDER/verified_ruin_examples/B00003_v2.glb']
+rows=[]
+for rel in paths:
+ b=(root/rel).read_bytes(); dest='00_HANDOFF/packed_files/'+Path(rel).name+'.gz'; p=root/dest;p.parent.mkdir(parents=True,exist_ok=True)
+ packed=gzip.compress(b,compresslevel=9,mtime=0);p.write_bytes(packed)
+ rows.append({'original_path':rel,'original_bytes':len(b),'original_sha256':hashlib.sha256(b).hexdigest(),'original_git_sha':hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest(),'packed_path':dest,'packed_bytes':len(packed),'packed_sha256':hashlib.sha256(packed).hexdigest(),'packed_git_sha':hashlib.sha1(b'blob '+str(len(packed)).encode()+b'\0'+packed).hexdigest()})
+(root/'00_HANDOFF/packed_files.json').write_text(json.dumps({'format_version':1,'compression':'gzip','source_archive_sha256':'e14bd7e461e2561db8d773bc1f3aea68c8023c1e6bdfd3a792eb31f0ad5a5336','files':rows},ensure_ascii=False,indent=2)+'\n')
+readme=root/'README.md';s=readme.read_text(); head,rest=s.split('\n',1)
+s=head+'\n\n## Подготовка после клонирования\n\nТри крупных файла переданы в gzip без потерь. Перед работой выполнить из корня:\n\n```bash\npython3 00_HANDOFF/restore_large_files.py\npython3 00_HANDOFF/verify_package.py\n```\n\nПосле этого доступны все исходные файлы комплекта. Затем читать `AGENTS.md` и `START_CODEX_RU.txt`. Подробности: [перенос полного комплекта](00_HANDOFF/GIT_TRANSFER_RU.md).\n'+rest
+readme.write_text(s)
+p=root/'.gitignore';s=p.read_text();p.write_text(s+'\n# Restored lossless originals; packed copies are tracked.\n'+'\n'.join('/'+x for x in paths)+'\n')
+print(json.dumps({'packed_files':[{'path':r['original_path'],'original_bytes':r['original_bytes'],'packed_bytes':r['packed_bytes']} for r in rows]},ensure_ascii=False))
+

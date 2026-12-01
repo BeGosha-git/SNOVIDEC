@@ -1,0 +1,47 @@
+{
+  "version": "reconstruction-1.0",
+  "seed": 12012026,
+  "date_local": "2026-12-01",
+  "timezone": "Europe/Moscow",
+  "origin": "new_authored_reconstruction_from_surviving_evidence",
+  "exact_originals_root": "../Meridian_Recovery/Project",
+  "recovered_evidence_root": "../recovery",
+  "original_bytes_recovered": false,
+  "coordinate_system": "X east,Y north,Z up metres; Godot(X,Z,-Y) once",
+  "image_registration_verified": false,
+  "goals": {
+    "technical_buildings": 1111,
+    "streets": 53,
+    "residents": 960,
+    "resident_cap": 1000,
+    "households": 355,
+    "active_home_buildings": 165,
+    "habitable_units": 386,
+    "habitable_beds": 1416,
+    "outdoor_resident_cap": 440,
+    "outdoor_special_cap": 60,
+    "outdoor_total_cap": 500,
+    "building_states": {
+      "maintained": 165,
+      "structural_ruin": 307,
+      "pipe_engulfed": 343,
+      "ruin_pipe_hybrid": 296
+    },
+    "anomalous_buildings": 805,
+    "asset_types": 114,
+    "environment_materials": 22
+  },
+  "source_priority": [
+    "current user request authorizes restoration and regenerated replacements",
+    "literal surviving source observations",
+    "latest v2 constraints from shared chat",
+    "new deterministic authoring explicitly marked generated"
+  ],
+  "unrecovered_original_inputs": [
+    "initial uploaded atlas",
+    "red-marked user image",
+    "original full ZIP",
+    "full original scenario"
+  ],
+  "publication_claim": "Replacement production data is newly generated; this does not assert bit-identical recovery of historical files or a finished game."
+}

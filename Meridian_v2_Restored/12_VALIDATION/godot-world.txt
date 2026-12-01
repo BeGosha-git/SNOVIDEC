@@ -1,0 +1,3 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+WORLD passed=68 failed=0 geometry={ "buildings": 1111, "streets": 53, "segments": 1220, "source_cards": 81, "terrain_points": 1172, "exterior_markers": 4174 }

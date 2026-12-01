@@ -1,0 +1,30 @@
+from pathlib import Path
+import subprocess,sys,zipfile,hashlib,json,time
+root=Path('/workspace/scratch/814a71f47f2f')
+p=root/'Meridian_Codex_Full_2026-12-01'
+subprocess.run([sys.executable,str(p/'00_HANDOFF/verify_package.py')],check=True)
+archive=root/'Meridian_Codex_Full_2026-12-01.zip'
+partial=root/'Meridian_Codex_Full_2026-12-01.zip.partial'
+if archive.exists() or partial.exists():raise SystemExit('Archive target already exists; not overwriting')
+files=sorted(f for f in p.rglob('*') if f.is_file())
+t=time.time();print(json.dumps({'stage':'packing','files':len(files)}),flush=True)
+with zipfile.ZipFile(partial,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6,allowZip64=True,strict_timestamps=False) as z:
+ for i,f in enumerate(files,1):
+  z.write(f,arcname=str(Path(p.name)/f.relative_to(p)))
+  if i%3000==0:print(json.dumps({'packed':i,'total':len(files),'seconds':round(time.time()-t,1)}),flush=True)
+print(json.dumps({'stage':'zip_crc_verification','seconds':round(time.time()-t,1)}),flush=True)
+with zipfile.ZipFile(partial) as z:
+ bad=z.testzip()
+ assert bad is None,bad
+ assert len(z.namelist())==len(files)
+ assert len(z.namelist())==len(set(z.namelist()))
+ assert all(not Path(n).is_absolute() and '..' not in Path(n).parts for n in z.namelist())
+ size_unpacked=sum(i.file_size for i in z.infolist())
+partial.rename(archive)
+h=hashlib.sha256()
+with archive.open('rb') as s:
+ for b in iter(lambda:s.read(1024*1024),b''):h.update(b)
+meta={'archive':archive.name,'local_path':str(archive),'handoff_version':'2.0-handoff.1','world_data_version':'2.0','date_local':'2026-12-01','files':len(files),'archive_bytes':archive.stat().st_size,'archive_mib':round(archive.stat().st_size/(1024**2),2),'uncompressed_bytes':size_unpacked,'uncompressed_gib':round(size_unpacked/(1024**3),3),'sha256':h.hexdigest(),'zip_crc':'PASS','manifest_verification':'PASS','delivery_validation':'PASS','duration_s':round(time.time()-t,1)}
+(root/'meridian_codex_handoff_metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps(meta,ensure_ascii=False),flush=True)
+

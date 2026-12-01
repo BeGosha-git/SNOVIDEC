@@ -1,0 +1,27 @@
+from pathlib import Path
+import tempfile,shutil,json,subprocess,hashlib
+root=Path('/workspace/scratch/814a71f47f2f/SNOVIDEC')
+manifest=json.loads((root/'00_HANDOFF/packed_files.json').read_text())
+checks=[]
+with tempfile.TemporaryDirectory(prefix='restore_qa_',dir=root.parent/'snovidec_transport') as td:
+ test=Path(td)
+ for rel in ['00_HANDOFF/packed_files.json']+[e['packed_path'] for e in manifest['files']]:
+  dest=test/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/rel,dest)
+ command=['python3',str(root/'00_HANDOFF/restore_large_files.py'),'--root',str(test)]
+ r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==0,r.stderr
+ checks.append({'check':'fresh_restore_all_three','pass':True,'output':r.stdout.strip()})
+ for e in manifest['files']:
+  b=(test/e['original_path']).read_bytes();assert len(b)==e['original_bytes'] and hashlib.sha256(b).hexdigest()==e['original_sha256']
+ checks.append({'check':'restored_bytes_identical_to_original','pass':True})
+ r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==0 and r.stdout.count('OK existing:')==3
+ checks.append({'check':'second_run_idempotent','pass':True})
+ p=test/manifest['files'][0]['original_path'];p.write_bytes(b'user-edited-do-not-overwrite')
+ r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==2 and p.read_bytes()==b'user-edited-do-not-overwrite'
+ checks.append({'check':'edited_existing_file_preserved','pass':True})
+ p.unlink();packed=test/manifest['files'][0]['packed_path'];packed.write_bytes(b'corrupted-gzip')
+ r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==2 and not p.exists()
+ checks.append({'check':'corrupt_transport_rejected','pass':True})
+report={'status':'PASS','date':'2026-12-01','checks':checks,'source_archive_sha256':manifest['source_archive_sha256']}
+(root/'00_HANDOFF/GIT_TRANSFER_VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps(report,ensure_ascii=False))
+

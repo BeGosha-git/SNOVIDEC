@@ -1,0 +1,204 @@
+{
+  "blender": "5.3.0",
+  "checks_passed": 116,
+  "checks": [
+    "B00001 root identity",
+    "B00001 packed textures",
+    "B00001 LOD0 triangle count",
+    "B00001 LOD1 triangle count",
+    "B00001 LOD2 triangle count",
+    "B00001 decreasing LOD",
+    "B00001 collision",
+    "B00001 rubble",
+    "B00001 circuit count",
+    "B00001 GLB under 25 MiB",
+    "B00001 images embedded",
+    "B00001 PBR channels",
+    "B00001 no studio or duplicate LOD in payload",
+    "B00001 GLB imported",
+    "B00001 UVs after GLB import",
+    "B00001 import triangles",
+    "B00002 root identity",
+    "B00002 packed textures",
+    "B00002 LOD0 triangle count",
+    "B00002 LOD1 triangle count",
+    "B00002 LOD2 triangle count",
+    "B00002 decreasing LOD",
+    "B00002 collision",
+    "B00002 rubble",
+    "B00002 circuit count",
+    "B00002_Circuit_01 closed surface",
+    "B00002_Circuit_01 closed circuit",
+    "B00002_Circuit_01 pipe radius",
+    "B00002_Circuit_01 sampled route and supports",
+    "B00002_Circuit_02 closed surface",
+    "B00002_Circuit_02 closed circuit",
+    "B00002_Circuit_02 pipe radius",
+    "B00002_Circuit_02 sampled route and supports",
+    "B00002_Circuit_03 closed surface",
+    "B00002_Circuit_03 closed circuit",
+    "B00002_Circuit_03 pipe radius",
+    "B00002_Circuit_03 sampled route and supports",
+    "B00002_Circuit_04 closed surface",
+    "B00002_Circuit_04 closed circuit",
+    "B00002_Circuit_04 pipe radius",
+    "B00002_Circuit_04 sampled route and supports",
+    "B00002_Circuit_05 closed surface",
+    "B00002_Circuit_05 closed circuit",
+    "B00002_Circuit_05 pipe radius",
+    "B00002_Circuit_05 sampled route and supports",
+    "B00002_Circuit_06 closed surface",
+    "B00002_Circuit_06 closed circuit",
+    "B00002_Circuit_06 pipe radius",
+    "B00002_Circuit_06 sampled route and supports",
+    "B00002 correct radii",
+    "B00002 correct alloys",
+    "B00002 28 fragments, three F01 patches",
+    "B00002 no upper storeys, roof or stairs",
+    "B00002 two physical staples",
+    "B00002 basin dimensions",
+    "B00002 five rendered images",
+    "01_overview.png render dimensions",
+    "02_plan.png render dimensions",
+    "03_street.png render dimensions",
+    "04_sink.png render dimensions",
+    "05_frame.png render dimensions",
+    "B00002 GLB under 25 MiB",
+    "B00002 images embedded",
+    "B00002 PBR channels",
+    "B00002 no studio or duplicate LOD in payload",
+    "B00002 GLB imported",
+    "B00002 UVs after GLB import",
+    "B00002 import triangles",
+    "B00003 root identity",
+    "B00003 packed textures",
+    "B00003 LOD0 triangle count",
+    "B00003 LOD1 triangle count",
+    "B00003 LOD2 triangle count",
+    "B00003 decreasing LOD",
+    "B00003 collision",
+    "B00003 rubble",
+    "B00003 circuit count",
+    "B00003_Circuit_01 closed surface",
+    "B00003_Circuit_01 closed circuit",
+    "B00003_Circuit_01 pipe radius",
+    "B00003_Circuit_01 sampled route and supports",
+    "B00003_Circuit_02 closed surface",
+    "B00003_Circuit_02 closed circuit",
+    "B00003_Circuit_02 pipe radius",
+    "B00003_Circuit_02 sampled route and supports",
+    "B00003_Circuit_03 closed surface",
+    "B00003_Circuit_03 closed circuit",
+    "B00003_Circuit_03 pipe radius",
+    "B00003_Circuit_03 sampled route and supports",
+    "B00003_Circuit_04 closed surface",
+    "B00003_Circuit_04 closed circuit",
+    "B00003_Circuit_04 pipe radius",
+    "B00003_Circuit_04 sampled route and supports",
+    "B00003_Circuit_05 closed surface",
+    "B00003_Circuit_05 closed circuit",
+    "B00003_Circuit_05 pipe radius",
+    "B00003_Circuit_05 sampled route and supports",
+    "B00003_Circuit_06 closed surface",
+    "B00003_Circuit_06 closed circuit",
+    "B00003_Circuit_06 pipe radius",
+    "B00003_Circuit_06 sampled route and supports",
+    "B00003_Circuit_07 closed surface",
+    "B00003_Circuit_07 closed circuit",
+    "B00003_Circuit_07 pipe radius",
+    "B00003_Circuit_07 sampled route and supports",
+    "B00003_Circuit_08 closed surface",
+    "B00003_Circuit_08 closed circuit",
+    "B00003_Circuit_08 pipe radius",
+    "B00003_Circuit_08 sampled route and supports",
+    "B00003 GLB under 25 MiB",
+    "B00003 images embedded",
+    "B00003 PBR channels",
+    "B00003 no studio or duplicate LOD in payload",
+    "B00003 GLB imported",
+    "B00003 UVs after GLB import",
+    "B00003 import triangles"
+  ],
+  "examples": {
+    "B00001": {
+      "files": {
+        "B00001.blend": {
+          "bytes": 4520033,
+          "sha256": "f013fac98a2c3a75d33a312eb1ce271364c317a97e129a27c1fcddba4063303e"
+        },
+        "B00001.glb": {
+          "bytes": 7217036,
+          "sha256": "5d4e4a527f939c37ff01ea97b1fe05b31519a1a8411f89ef25657c66493519fd"
+        }
+      },
+      "lod_triangles": {
+        "LOD0": 53424,
+        "LOD1": 14844,
+        "LOD2": 552
+      },
+      "glb_meshes": 39,
+      "glb_materials": 5,
+      "glb_images": 15
+    },
+    "B00002": {
+      "files": {
+        "B00002.blend": {
+          "bytes": 6781086,
+          "sha256": "4b29185c039776abb5dcb6458309624afc36f5ba23fa9a4b1bb4b9ae58dad58f"
+        },
+        "B00002.glb": {
+          "bytes": 10635096,
+          "sha256": "38deb2adebbbdbaef4b73793a8041d7163238c670e5cc37ecdb643b28255da59"
+        },
+        "01_overview.png": {
+          "bytes": 712330,
+          "sha256": "5a9df11dc1d0a97b0ca4d53d3bc56294554efae48f98fb41f8013569daf260f6"
+        },
+        "02_plan.png": {
+          "bytes": 684446,
+          "sha256": "0e0989b83ef26b9843e99066d1ffa7a90cf434def95b33bf1db34a25550bc6d2"
+        },
+        "03_street.png": {
+          "bytes": 844469,
+          "sha256": "0eca93f5d070c681351a08dd63d47f18a66f5eb3900c251afa1e83e1e1104bb7"
+        },
+        "04_sink.png": {
+          "bytes": 791361,
+          "sha256": "6f737ecb931de927358c2e4e4b8a8ac16f8e0c79ec3d443fbb964e84768d3b66"
+        },
+        "05_frame.png": {
+          "bytes": 1035755,
+          "sha256": "13b38a768011e7d077b51f52b872b61beb9a17183a4500dac790d38f9c06480b"
+        }
+      },
+      "lod_triangles": {
+        "LOD0": 72984,
+        "LOD1": 34456,
+        "LOD2": 18172
+      },
+      "glb_meshes": 50,
+      "glb_materials": 8,
+      "glb_images": 24
+    },
+    "B00003": {
+      "files": {
+        "B00003.blend": {
+          "bytes": 10309078,
+          "sha256": "862c3b221b6449eee51963afd5699f1be1d6e7ab4cdf75ab0aa1f6072ec170f9"
+        },
+        "B00003.glb": {
+          "bytes": 17650260,
+          "sha256": "33152c85e6b3cdbc20bac689e450762f31c38b6818678fe29fcc193f2a62de35"
+        }
+      },
+      "lod_triangles": {
+        "LOD0": 146080,
+        "LOD1": 56878,
+        "LOD2": 22570
+      },
+      "glb_meshes": 28,
+      "glb_materials": 10,
+      "glb_images": 30
+    }
+  }
+}

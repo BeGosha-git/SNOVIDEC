@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+config/name="Меридиан · прогулка по метрическому плану"
+run/main_scene="res://city.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06, 0.10, 0.11, 1)

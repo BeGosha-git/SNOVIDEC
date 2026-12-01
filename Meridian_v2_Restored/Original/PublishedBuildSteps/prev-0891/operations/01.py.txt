@@ -1,0 +1,17 @@
+from pathlib import Path
+import hashlib,json,time,zipfile
+root=Path('/workspace/scratch/814a71f47f2f');p=root/'meridian_02_reclaimed_city';archive=root/'Meridian_01_Ruins_Pipes_Pop960_v2.zip'
+files=sorted(q for q in p.rglob('*') if q.is_file() and q.name!='MANIFEST_SHA256.json')
+rows=[]
+for q in files:rows.append({'path':str(q.relative_to(p)),'bytes':q.stat().st_size,'sha256':hashlib.sha256(q.read_bytes()).hexdigest()})
+(p/'MANIFEST_SHA256.json').write_text(json.dumps({'package_version':'2.0','files':rows},ensure_ascii=False,indent=2),encoding='utf8')
+files=sorted(q for q in p.rglob('*') if q.is_file());print('Packing',len(files),'files;',round(sum(q.stat().st_size for q in files)/1024**3,3),'GiB',flush=True)
+with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6,allowZip64=True) as z:
+ for q in files:z.write(q,str(Path(p.name)/q.relative_to(p)))
+print('ZIP written',archive.stat().st_size,'bytes; checking integrity',flush=True)
+with zipfile.ZipFile(archive) as z:
+ bad=z.testzip()
+ if bad:raise SystemExit('CRC failed: '+bad)
+metadata={'archive_path':str(archive),'archive_bytes':archive.stat().st_size,'archive_mib':round(archive.stat().st_size/1024**2,2),'unpacked_bytes':sum(q.stat().st_size for q in files),'file_count':len(files),'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'zip_crc_passed':True,'readme_path':str(root/'Meridian_01_v2_README_RU.md')}
+(root/'meridian_v2_delivery_metadata.json').write_text(json.dumps(metadata,indent=2),encoding='utf8');print(json.dumps(metadata),flush=True)
+

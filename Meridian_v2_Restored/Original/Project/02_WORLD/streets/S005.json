@@ -1,0 +1,1705 @@
+{
+  "id": "S005",
+  "name_ru": "Медная улица",
+  "design": {
+    "id": "S005",
+    "name_ru": "Медная улица",
+    "kind": "contour_street",
+    "carriageway_width_m": 5.8,
+    "sidewalk_width_m": 0.9,
+    "surface": "MAT_COBBLE",
+    "crossfall_pct": 1.5,
+    "lighting_spacing_m": 27,
+    "drainage": "paired side gutters; crossfall to gutter; no flow through doors"
+  },
+  "segments": [
+    {
+      "id": "E00210",
+      "a": "N04_00",
+      "b": "A_B00341",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 12.1456,
+      "polyline_xyz": [
+        [
+          981.4134,
+          584.0651,
+          63.174
+        ],
+        [
+          970.4279,
+          589.2447,
+          63.0976
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.629,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00211",
+      "a": "A_B00341",
+      "b": "A_B00483",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 3.0863,
+      "polyline_xyz": [
+        [
+          970.4279,
+          589.2447,
+          63.0976
+        ],
+        [
+          967.6674,
+          590.6248,
+          63.078
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.635,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00212",
+      "a": "A_B00483",
+      "b": "A_B00342",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 16.6445,
+      "polyline_xyz": [
+        [
+          967.6674,
+          590.6248,
+          63.078
+        ],
+        [
+          953.0717,
+          598.6244,
+          62.9712
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.642,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00213",
+      "a": "A_B00342",
+      "b": "A_B00482",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 6.6519,
+      "polyline_xyz": [
+        [
+          953.0717,
+          598.6244,
+          62.9712
+        ],
+        [
+          947.4132,
+          602.1212,
+          62.9279
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.651,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00214",
+      "a": "A_B00482",
+      "b": "CP_K21",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 12.0634,
+      "polyline_xyz": [
+        [
+          947.4132,
+          602.1212,
+          62.9279
+        ],
+        [
+          937.4776,
+          608.9624,
+          62.8486
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.657,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00215",
+      "a": "CP_K21",
+      "b": "A_B00343",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.1152,
+      "polyline_xyz": [
+        [
+          937.4776,
+          608.9624,
+          62.8486
+        ],
+        [
+          937.3851,
+          609.031,
+          62.8478
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.695,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00216",
+      "a": "A_B00343",
+      "b": "A_B00481",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.8035,
+      "polyline_xyz": [
+        [
+          937.3851,
+          609.031,
+          62.8478
+        ],
+        [
+          928.159,
+          616.3928,
+          62.7694
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.664,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00217",
+      "a": "A_B00481",
+      "b": "A_B00344",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 6.3095,
+      "polyline_xyz": [
+        [
+          928.159,
+          616.3928,
+          62.7694
+        ],
+        [
+          923.4572,
+          620.6001,
+          62.7273
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.667,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00218",
+      "a": "A_B00344",
+      "b": "A_B00480",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 16.1512,
+      "polyline_xyz": [
+        [
+          923.4572,
+          620.6001,
+          62.7273
+        ],
+        [
+          912.2224,
+          632.203,
+          62.6193
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.669,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00219",
+      "a": "A_B00480",
+      "b": "A_B00345",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 2.8889,
+      "polyline_xyz": [
+        [
+          912.2224,
+          632.203,
+          62.6193
+        ],
+        [
+          910.3403,
+          634.3946,
+          62.6
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.668,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00220",
+      "a": "A_B00345",
+      "b": "N04_01",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.5519,
+      "polyline_xyz": [
+        [
+          910.3403,
+          634.3946,
+          62.6
+        ],
+        [
+          903.1958,
+          643.4719,
+          62.5233
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -0.664,
+      "parent_road_id": "R0021"
+    },
+    {
+      "id": "E00221",
+      "a": "N04_01",
+      "b": "A_B00367",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 13.954,
+      "polyline_xyz": [
+        [
+          903.1958,
+          643.4719,
+          62.5233
+        ],
+        [
+          896.7032,
+          655.8234,
+          62.5326
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.067,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00222",
+      "a": "A_B00367",
+      "b": "A_B00508",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.4782,
+      "polyline_xyz": [
+        [
+          896.7032,
+          655.8234,
+          62.5326
+        ],
+        [
+          896.4945,
+          656.2536,
+          62.5329
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.063,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00223",
+      "a": "A_B00508",
+      "b": "A_B00368",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 23.8931,
+      "polyline_xyz": [
+        [
+          896.4945,
+          656.2536,
+          62.5329
+        ],
+        [
+          886.9923,
+          678.1759,
+          62.5484
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.065,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00224",
+      "a": "A_B00368",
+      "b": "A_B00507",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.3088,
+      "polyline_xyz": [
+        [
+          886.9923,
+          678.1759,
+          62.5484
+        ],
+        [
+          886.8794,
+          678.4633,
+          62.5486
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.065,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00225",
+      "a": "A_B00507",
+      "b": "CP_K22",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 13.9729,
+      "polyline_xyz": [
+        [
+          886.8794,
+          678.4633,
+          62.5486
+        ],
+        [
+          881.9509,
+          691.5382,
+          62.5575
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.064,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00226",
+      "a": "CP_K22",
+      "b": "A_B00369",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 10.9776,
+      "polyline_xyz": [
+        [
+          881.9509,
+          691.5382,
+          62.5575
+        ],
+        [
+          878.25,
+          701.8731,
+          62.5645
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.064,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00227",
+      "a": "A_B00369",
+      "b": "A_B00506",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 2.5614,
+      "polyline_xyz": [
+        [
+          878.25,
+          701.8731,
+          62.5645
+        ],
+        [
+          877.398,
+          704.2886,
+          62.5661
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.062,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00228",
+      "a": "A_B00506",
+      "b": "A_B00370",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 23.6057,
+      "polyline_xyz": [
+        [
+          877.398,
+          704.2886,
+          62.5661
+        ],
+        [
+          869.5212,
+          726.5414,
+          62.5809
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.063,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00229",
+      "a": "A_B00370",
+      "b": "A_B00505",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 1.3189,
+      "polyline_xyz": [
+        [
+          869.5212,
+          726.5414,
+          62.5809
+        ],
+        [
+          869.0712,
+          727.7812,
+          62.5818
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.068,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00230",
+      "a": "A_B00505",
+      "b": "N04_02",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 14.973,
+      "polyline_xyz": [
+        [
+          869.0712,
+          727.7812,
+          62.5818
+        ],
+        [
+          863.8045,
+          741.7973,
+          62.5913
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.063,
+      "parent_road_id": "R0022"
+    },
+    {
+      "id": "E00231",
+      "a": "N04_02",
+      "b": "A_B00535",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.9835,
+      "polyline_xyz": [
+        [
+          863.8045,
+          741.7973,
+          62.5913
+        ],
+        [
+          859.014,
+          752.7777,
+          62.8841
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.444,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00232",
+      "a": "A_B00535",
+      "b": "A_B00390",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.9894,
+      "polyline_xyz": [
+        [
+          859.014,
+          752.7777,
+          62.8841
+        ],
+        [
+          858.6048,
+          753.6782,
+          62.9084
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.457,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00233",
+      "a": "A_B00390",
+      "b": "A_B00534",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 16.6349,
+      "polyline_xyz": [
+        [
+          858.6048,
+          753.6782,
+          62.9084
+        ],
+        [
+          851.3692,
+          768.6514,
+          63.3208
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.48,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00234",
+      "a": "A_B00534",
+      "b": "A_B00391",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 4.6183,
+      "polyline_xyz": [
+        [
+          851.3692,
+          768.6514,
+          63.3208
+        ],
+        [
+          849.2328,
+          772.7442,
+          63.4365
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.506,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00235",
+      "a": "A_B00391",
+      "b": "A_B00533",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 12.6404,
+      "polyline_xyz": [
+        [
+          849.2328,
+          772.7442,
+          63.4365
+        ],
+        [
+          843.0847,
+          783.7841,
+          63.7556
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.525,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00236",
+      "a": "A_B00533",
+      "b": "A_B00392",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 9.7207,
+      "polyline_xyz": [
+        [
+          843.0847,
+          783.7841,
+          63.7556
+        ],
+        [
+          838.0588,
+          792.101,
+          64.0033
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.549,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00237",
+      "a": "A_B00392",
+      "b": "CP_K23",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.242,
+      "polyline_xyz": [
+        [
+          838.0588,
+          792.101,
+          64.0033
+        ],
+        [
+          837.9305,
+          792.3061,
+          64.0095
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.563,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00238",
+      "a": "CP_K23",
+      "b": "A_B00532",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 10.0246,
+      "polyline_xyz": [
+        [
+          837.9305,
+          792.3061,
+          64.0095
+        ],
+        [
+          832.4839,
+          800.7181,
+          64.2669
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.569,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00239",
+      "a": "A_B00532",
+      "b": "A_B00393",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.7142,
+      "polyline_xyz": [
+        [
+          832.4839,
+          800.7181,
+          64.2669
+        ],
+        [
+          825.8236,
+          810.3499,
+          64.5694
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.583,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00240",
+      "a": "A_B00393",
+      "b": "A_B00531",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 5.325,
+      "polyline_xyz": [
+        [
+          825.8236,
+          810.3499,
+          64.5694
+        ],
+        [
+          822.7053,
+          814.6642,
+          64.7074
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.592,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00241",
+      "a": "A_B00531",
+      "b": "A_B00394",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 14.8414,
+      "polyline_xyz": [
+        [
+          822.7053,
+          814.6642,
+          64.7074
+        ],
+        [
+          813.7825,
+          826.5176,
+          65.0932
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.6,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00242",
+      "a": "A_B00394",
+      "b": "A_B00530",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 1.8244,
+      "polyline_xyz": [
+        [
+          813.7825,
+          826.5176,
+          65.0932
+        ],
+        [
+          812.6673,
+          827.9607,
+          65.1407
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.604,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00243",
+      "a": "A_B00530",
+      "b": "N04_03",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 10.7505,
+      "polyline_xyz": [
+        [
+          812.6673,
+          827.9607,
+          65.1407
+        ],
+        [
+          806.045,
+          836.4248,
+          65.4208
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 2.606,
+      "parent_road_id": "R0023"
+    },
+    {
+      "id": "E00244",
+      "a": "N04_03",
+      "b": "A_B00413",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.4681,
+      "polyline_xyz": [
+        [
+          806.045,
+          836.4248,
+          65.4208
+        ],
+        [
+          798.2462,
+          844.8318,
+          65.2843
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.19,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00245",
+      "a": "A_B00413",
+      "b": "A_B00561",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.2838,
+      "polyline_xyz": [
+        [
+          798.2462,
+          844.8318,
+          65.2843
+        ],
+        [
+          798.0531,
+          845.0397,
+          65.2809
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.198,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00246",
+      "a": "A_B00561",
+      "b": "A_B00414",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 17.6057,
+      "polyline_xyz": [
+        [
+          798.0531,
+          845.0397,
+          65.2809
+        ],
+        [
+          786.1186,
+          857.9813,
+          65.0713
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.191,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00247",
+      "a": "A_B00414",
+      "b": "A_B00560",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.0466,
+      "polyline_xyz": [
+        [
+          786.1186,
+          857.9813,
+          65.0713
+        ],
+        [
+          786.0872,
+          858.0157,
+          65.0708
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.074,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00248",
+      "a": "A_B00560",
+      "b": "A_B00559",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 17.6004,
+      "polyline_xyz": [
+        [
+          786.0872,
+          858.0157,
+          65.0708
+        ],
+        [
+          774.3662,
+          871.1439,
+          64.8614
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.19,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00249",
+      "a": "A_B00559",
+      "b": "A_B00415",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 1.1937,
+      "polyline_xyz": [
+        [
+          774.3662,
+          871.1439,
+          64.8614
+        ],
+        [
+          773.5824,
+          872.0441,
+          64.8472
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.19,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00250",
+      "a": "A_B00415",
+      "b": "CP_K24",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 9.2755,
+      "polyline_xyz": [
+        [
+          773.5824,
+          872.0441,
+          64.8472
+        ],
+        [
+          767.5472,
+          879.0868,
+          64.737
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.188,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00251",
+      "a": "CP_K24",
+      "b": "A_B00416",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 9.421,
+      "polyline_xyz": [
+        [
+          767.5472,
+          879.0868,
+          64.737
+        ],
+        [
+          761.522,
+          886.3283,
+          64.6253
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.186,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00252",
+      "a": "A_B00416",
+      "b": "A_B00558",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.5965,
+      "polyline_xyz": [
+        [
+          761.522,
+          886.3283,
+          64.6253
+        ],
+        [
+          761.1441,
+          886.7898,
+          64.6182
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.19,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00253",
+      "a": "A_B00558",
+      "b": "A_B00557",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 17.9749,
+      "polyline_xyz": [
+        [
+          761.1441,
+          886.7898,
+          64.6182
+        ],
+        [
+          749.9421,
+          900.8457,
+          64.4054
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.184,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00254",
+      "a": "A_B00557",
+      "b": "A_B00417",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.1085,
+      "polyline_xyz": [
+        [
+          749.9421,
+          900.8457,
+          64.4054
+        ],
+        [
+          749.8755,
+          900.9313,
+          64.4041
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.199,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00255",
+      "a": "A_B00417",
+      "b": "A_B00556",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 18.1485,
+      "polyline_xyz": [
+        [
+          749.8755,
+          900.9313,
+          64.4041
+        ],
+        [
+          738.8451,
+          915.3414,
+          64.1897
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.181,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00256",
+      "a": "A_B00556",
+      "b": "A_B00418",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.4731,
+      "polyline_xyz": [
+        [
+          738.8451,
+          915.3414,
+          64.1897
+        ],
+        [
+          738.5596,
+          915.7186,
+          64.1841
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.184,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00257",
+      "a": "A_B00418",
+      "b": "N04_04",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.1855,
+      "polyline_xyz": [
+        [
+          738.5596,
+          915.7186,
+          64.1841
+        ],
+        [
+          731.8119,
+          924.6386,
+          64.0521
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": -1.18,
+      "parent_road_id": "R0024"
+    },
+    {
+      "id": "E00258",
+      "a": "N04_04",
+      "b": "A_B00587",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 10.8885,
+      "polyline_xyz": [
+        [
+          731.8119,
+          924.6386,
+          64.0521
+        ],
+        [
+          725.7074,
+          933.6549,
+          64.0667
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.134,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00259",
+      "a": "A_B00587",
+      "b": "A_B00440",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.9969,
+      "polyline_xyz": [
+        [
+          725.7074,
+          933.6549,
+          64.0667
+        ],
+        [
+          725.1444,
+          934.4776,
+          64.068
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.13,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00260",
+      "a": "A_B00440",
+      "b": "A_B00586",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 15.4544,
+      "polyline_xyz": [
+        [
+          725.1444,
+          934.4776,
+          64.068
+        ],
+        [
+          716.2605,
+          947.1233,
+          64.0888
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.135,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00261",
+      "a": "A_B00586",
+      "b": "A_B00441",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 3.7465,
+      "polyline_xyz": [
+        [
+          716.2605,
+          947.1233,
+          64.0888
+        ],
+        [
+          714.0481,
+          950.1468,
+          64.0938
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.133,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00262",
+      "a": "A_B00441",
+      "b": "A_B00585",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 11.7267,
+      "polyline_xyz": [
+        [
+          714.0481,
+          950.1468,
+          64.0938
+        ],
+        [
+          706.9192,
+          959.4578,
+          64.1096
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.135,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00263",
+      "a": "A_B00585",
+      "b": "CP_K25",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 8.8731,
+      "polyline_xyz": [
+        [
+          706.9192,
+          959.4578,
+          64.1096
+        ],
+        [
+          701.2792,
+          966.3078,
+          64.1217
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.136,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00264",
+      "a": "CP_K25",
+      "b": "A_B00442",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 0.1821,
+      "polyline_xyz": [
+        [
+          701.2792,
+          966.3078,
+          64.1217
+        ],
+        [
+          701.161,
+          966.4463,
+          64.1219
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.11,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00265",
+      "a": "A_B00442",
+      "b": "A_B00584",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 13.3801,
+      "polyline_xyz": [
+        [
+          701.161,
+          966.4463,
+          64.1219
+        ],
+        [
+          692.1687,
+          976.3541,
+          64.1401
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.136,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00266",
+      "a": "A_B00584",
+      "b": "A_B00443",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 6.8182,
+      "polyline_xyz": [
+        [
+          692.1687,
+          976.3541,
+          64.1401
+        ],
+        [
+          687.3437,
+          981.1715,
+          64.1494
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.136,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00267",
+      "a": "A_B00443",
+      "b": "A_B00583",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 16.9533,
+      "polyline_xyz": [
+        [
+          687.3437,
+          981.1715,
+          64.1494
+        ],
+        [
+          674.6007,
+          992.3531,
+          64.1725
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.136,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00268",
+      "a": "A_B00583",
+      "b": "A_B00444",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 2.0913,
+      "polyline_xyz": [
+        [
+          674.6007,
+          992.3531,
+          64.1725
+        ],
+        [
+          672.9571,
+          993.6462,
+          64.1753
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.134,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E00269",
+      "a": "A_B00444",
+      "b": "N04_05",
+      "street_id": "S005",
+      "type": "street",
+      "width_m": 5.8,
+      "length_m": 12.4069,
+      "polyline_xyz": [
+        [
+          672.9571,
+          993.6462,
+          64.1753
+        ],
+        [
+          662.9,
+          1000.9115,
+          64.192
+        ]
+      ],
+      "walkable": true,
+      "cart_access": true,
+      "grade_pct": 0.135,
+      "parent_road_id": "R0025"
+    },
+    {
+      "id": "E01977",
+      "a": "CP_K21",
+      "b": "CY_K21",
+      "street_id": "S005",
+      "type": "courtyard_passage",
+      "width_m": 2.6,
+      "length_m": 16.0609,
+      "polyline_xyz": [
+        [
+          937.4776,
+          608.9624,
+          62.8486
+        ],
+        [
+          948.7711,
+          620.1879,
+          64.9457
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 13.17,
+      "parent_road_id": "R1027"
+    },
+    {
+      "id": "E01978",
+      "a": "CP_K22",
+      "b": "CY_K22",
+      "street_id": "S005",
+      "type": "courtyard_passage",
+      "width_m": 2.6,
+      "length_m": 16.3053,
+      "polyline_xyz": [
+        [
+          881.9509,
+          691.5382,
+          62.5575
+        ],
+        [
+          893.7761,
+          702.6522,
+          64.1407
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 9.756,
+      "parent_road_id": "R1028"
+    },
+    {
+      "id": "E01979",
+      "a": "CP_K23",
+      "b": "CY_K23",
+      "street_id": "S005",
+      "type": "courtyard_passage",
+      "width_m": 2.6,
+      "length_m": 15.1145,
+      "polyline_xyz": [
+        [
+          837.9305,
+          792.3061,
+          64.0095
+        ],
+        [
+          848.8874,
+          802.5502,
+          65.8675
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 12.387,
+      "parent_road_id": "R1029"
+    },
+    {
+      "id": "E01980",
+      "a": "CP_K24",
+      "b": "CY_K24",
+      "street_id": "S005",
+      "type": "courtyard_passage",
+      "width_m": 2.6,
+      "length_m": 15.7523,
+      "polyline_xyz": [
+        [
+          767.5472,
+          879.0868,
+          64.737
+        ],
+        [
+          778.9435,
+          889.7253,
+          66.9911
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 14.458,
+      "parent_road_id": "R1030"
+    },
+    {
+      "id": "E01981",
+      "a": "CP_K25",
+      "b": "CY_K25",
+      "street_id": "S005",
+      "type": "courtyard_passage",
+      "width_m": 2.6,
+      "length_m": 16.9833,
+      "polyline_xyz": [
+        [
+          701.2792,
+          966.3078,
+          64.1217
+        ],
+        [
+          714.1277,
+          977.2773,
+          65.8589
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 10.283,
+      "parent_road_id": "R1031"
+    }
+  ],
+  "building_ids": [
+    "B00341",
+    "B00342",
+    "B00343",
+    "B00344",
+    "B00345",
+    "B00367",
+    "B00368",
+    "B00369",
+    "B00370",
+    "B00390",
+    "B00391",
+    "B00392",
+    "B00393",
+    "B00394",
+    "B00413",
+    "B00414",
+    "B00415",
+    "B00416",
+    "B00417",
+    "B00418",
+    "B00440",
+    "B00441",
+    "B00442",
+    "B00443",
+    "B00444",
+    "B00480",
+    "B00481",
+    "B00482",
+    "B00483",
+    "B00505",
+    "B00506",
+    "B00507",
+    "B00508",
+    "B00530",
+    "B00531",
+    "B00532",
+    "B00533",
+    "B00534",
+    "B00535",
+    "B00556",
+    "B00557",
+    "B00558",
+    "B00559",
+    "B00560",
+    "B00561",
+    "B00583",
+    "B00584",
+    "B00585",
+    "B00586",
+    "B00587"
+  ],
+  "road_mesh": {
+    "strip": "sweep centreline by width_m/2; each segment endpoint elevation explicit",
+    "paving": "MAT_COBBLE on street/cart; MAT_STONE_WET on stairs/quay",
+    "crossfall_pct": 1.5,
+    "collision": "simple static concave only for walks; continuous navigable slope proxy on stairs",
+    "edge_seam_rule": "shared endpoint coordinates; miter join with bevel at acute corners; no overlap collision at junction",
+    "stair_geometry": "step_count from edge; rise abs(deltaZ)/count; run horizontal_length/count; landings extra only via authored joint endpoints, never shorten passage",
+    "retaining_wall": "ground side where terrain>walk; limestone, thickness0.45m min; cap0.08m; wall follows terrain difference",
+    "navigation": "1.4m core path plus .2m margin each side; props outside clear corridor; barrier on drops>0.6m"
+  },
+  "look_ru": "Каменная историческая улица с последовательными ремонтами: мелкая брусчатка 0.12x0.18м, крупные плиты на ступенях, влажные швы, зелёная медь только на инженерных частях, тёплые фонари. Плотные примыкающие дома сохраняют отдельные карнизы и водостоки."
+}

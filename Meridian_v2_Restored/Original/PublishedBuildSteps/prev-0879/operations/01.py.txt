@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city/12_VALIDATION/validate_v2.py')
+s=p.read_text();s=s.replace("    (ROOT/'12_VALIDATION/integrated_v2_report.json').write_text", "    ep=ROOT/'10_GODOT/crowd_v2/godot_engine_test_report.json'\n    if ep.exists():\n        e=json.loads(ep.read_text());result['godot_admission_engine_test']={'passed':e['passed'],'checks':e['checks'],'version':e['engine_version'],'scope':e['scope']}\n    (ROOT/'12_VALIDATION/integrated_v2_report.json').write_text");p.write_text(s,encoding='utf8')
+print('Integrated validator retains actual engine report metadata')
+

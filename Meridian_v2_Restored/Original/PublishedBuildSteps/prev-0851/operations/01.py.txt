@@ -1,0 +1,6 @@
+from pathlib import Path
+import json
+p=Path('/workspace/scratch/814a71f47f2f/meridian_02_reclaimed_city')
+for f in ['10_GODOT/crowd_v2/validation_report.json','10_GODOT/crowd_v2/godot_engine_test_report.json']:
+ d=json.loads((p/f).read_text());print(f,json.dumps(d,ensure_ascii=False)[:2000])
+

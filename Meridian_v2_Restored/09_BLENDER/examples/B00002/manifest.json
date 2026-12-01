@@ -1,0 +1,51 @@
+{
+  "id": "B00002",
+  "state": "ruin_pipe_hybrid",
+  "anchor_xyz": [
+    621.01220703125,
+    172.154296875,
+    8.32229995727539
+  ],
+  "source_card_sha256": "5038426dfc2087220df203a621cd90aaa2d68b76e8fd143bda076571516a1942",
+  "source_handoff_sha256": "9fe84daf0e54408190b46c29c7730aaa0d2cc3f3961651cb36ccde72cea3d195",
+  "footprints_world_xy": [
+    [
+      621.0122,
+      172.1543
+    ],
+    [
+      629.1791,
+      190.181
+    ],
+    [
+      622.5129,
+      204.0876
+    ],
+    [
+      615.928,
+      189.7248
+    ]
+  ],
+  "source_unit": "metre; identity local root",
+  "lod_triangles": {
+    "LOD0": 72984,
+    "LOD1": 34456,
+    "LOD2": 18172
+  },
+  "surfaces": [
+    "MAT_BRASS",
+    "MAT_BRICK_RED",
+    "MAT_COPPER",
+    "MAT_IRON",
+    "MAT_PLASTER_DAMP",
+    "MAT_STONE_LIMESTONE",
+    "MAT_STONE_WET",
+    "MAT_WOOD_DARK"
+  ],
+  "packed_images": 24,
+  "rubble": 28,
+  "collision": "foundation and 24 wall proxies; no per-fragment rigid bodies",
+  "profiles_and_floor_fragment_bounds": "new deterministic construction inside confirmed footprint",
+  "circuit_centerlines_and_rubble_poses": "new synthesis; original v2 operation coordinates unavailable",
+  "authored_shader_effect_AN10": "static two physical staples only; dynamic third reflection not implemented"
+}
