@@ -1,0 +1,247 @@
+{
+  "version": "2.0",
+  "census": {
+    "status": "authored 960-person census for provisional legacy metric layout; image registration remains unresolved",
+    "seed": 12012026,
+    "total_residents": 960,
+    "background_residents": 957,
+    "present_canonical_residents": 3,
+    "past_memory_characters_in_census": 0,
+    "households": 355,
+    "housing_units": 1990,
+    "occupied_units": 355,
+    "vacant_units": 1635,
+    "physical_bed_capacity": 6922,
+    "occupied_beds": 960,
+    "age_groups": {
+      "40–67": 380,
+      "18–39": 319,
+      "68+": 21,
+      "6–17": 153,
+      "0–5": 87
+    },
+    "district_population": {
+      "D01": 155,
+      "D02": 240,
+      "D03": 185,
+      "D04": 120,
+      "D05": 95,
+      "D06": 75,
+      "D07": 55,
+      "D08": 35
+    },
+    "occupations": {
+      "boarding_house": 4,
+      "metalworker_repair": 52,
+      "weaver_workshop": 31,
+      "carpenter_workshop": 13,
+      "retired": 16,
+      "rope_sail_workshop": 21,
+      "bakery": 19,
+      "school_student": 153,
+      "civic": 80,
+      "school": 34,
+      "laundry_mangle": 14,
+      "home_outwork": 108,
+      "small_tavern": 24,
+      "preschool_care": 87,
+      "port_warehouse": 44,
+      "residential_courtyard": 2,
+      "clinic": 52,
+      "bookbinder_shop": 12,
+      "market_hall": 50,
+      "pump_station": 110,
+      "bell_tower": 10,
+      "palace": 24
+    },
+    "school_students": 153,
+    "school_session_capacity": 1404,
+    "unique_routes": 2317,
+    "route_edges_total": 86326,
+    "snapshots": {
+      "00:00": {
+        "outdoors": 12,
+        "indoors": 948
+      },
+      "06:00": {
+        "outdoors": 3,
+        "indoors": 957
+      },
+      "12:00": {
+        "outdoors": 104,
+        "indoors": 856
+      },
+      "18:00": {
+        "outdoors": 24,
+        "indoors": 936
+      }
+    },
+    "units_vacancy_design_rate": null,
+    "population_hard_cap": 1000,
+    "outdoor_resident_planning_cap": 440,
+    "outdoor_global_hard_cap": 500,
+    "inactive_future_resident_slots": 40,
+    "precision_note": "Population equals assigned unique physical beds; not image-derived people count.",
+    "input_sha256": {
+      "03_BUILDINGS/housing_index.json": "67108fb7852fad0d1c1555238b61b5f62e34e9cb3a078108e8d6a01d179b50ea",
+      "02_WORLD/data/street_graph.json": "e46a5aa6409e43d92e94bd2ecdedecdf303d87d42f7bce1c8ffed788820583c2",
+      "02_WORLD/data/buildings_seed.json": "8f47129b5dd2685e755402528440a3f1a7bedf38eb3ce8f4ce96476a8d29da63"
+    },
+    "generator_sha256": "872467a21b767a74da414b1fbfa7be1a48f4b6c7175091467b346fbf215df74c",
+    "building_specs_aggregate_sha256": "1fc3858dffe230ba26705a0ca4ac7b5301c647bb5a032441dd41e0f78bb8fa6f",
+    "schema_version": "2.0",
+    "active_home_buildings": 165,
+    "operating_service_buildings": 76,
+    "housing_units_reference_geometry": 1990,
+    "habitable_housing_units": 386,
+    "habitable_bed_capacity": 1416,
+    "uninhabitable_buildings": 946,
+    "retired_prior_resident_records": 3958,
+    "outdoor_week_peak": 190,
+    "outdoor_week_peak_time_s": 374094,
+    "outdoor_arbitrary_template_mix_peak": 196,
+    "weekly_schedule_authority": "07_ROUTES/weekly_schedules.json",
+    "population_cap": 1000,
+    "population_future_unused_slots": 40
+  },
+  "building_states": {
+    "buildings": 1111,
+    "inhabited": 165,
+    "nonhome": 946,
+    "structural_ruin": 307,
+    "anomalies": 805,
+    "pipe_routes": 7025,
+    "pipe_supports": 143466,
+    "rubble_pieces": 21182,
+    "wall_fragments": 278419,
+    "destroyed_roofs": 603,
+    "ruin_pipe_hybrid": 296,
+    "pipe_engulfed": 343,
+    "maintained": 165
+  },
+  "active_housing": {
+    "habitable_home_buildings": 165,
+    "habitable_units": 386,
+    "occupied_units": 355,
+    "habitable_unassigned_units": 31,
+    "habitable_beds": 1416,
+    "occupied_beds": 960,
+    "unassigned_beds": 456,
+    "population_hard_cap": 1000
+  },
+  "character_limits": {
+    "version": "2.0",
+    "title_ru": "Меридиан — уцелевшие кварталы и захваченный город",
+    "census_target": 960,
+    "census_hard_limit": 1000,
+    "unfilled_future_census_slots": 40,
+    "current_named_residents_included_in_census": [
+      "Нина",
+      "Даша",
+      "Юр"
+    ],
+    "outdoor_total_hard_cap": 500,
+    "outdoor_resident_pool": 440,
+    "outdoor_special_pool": 60,
+    "outdoor_includes": [
+      "player",
+      "all_census_residents",
+      "named_story_actors",
+      "children",
+      "visitors",
+      "humanoid_anomalies",
+      "animals",
+      "autonomous_automata"
+    ],
+    "outdoor_pending_reservations_count": true,
+    "streaming_unload_releases_logical_outdoor_slot": false,
+    "nonhome_building_states": [
+      "structural_ruin",
+      "pipe_engulfed",
+      "ruin_pipe_hybrid"
+    ],
+    "nonhome_anomaly_fraction_minimum": 0.8,
+    "all_buildings_anomaly_fraction_strictly_above": 0.5,
+    "active_services_in_nonhome_buildings": "pipe_engulfed exterior with explicitly protected working rooms and access",
+    "coordinate_status": "provisional v1 parametric footprints; source-image object registration not completed",
+    "image_coverage_verified": false,
+    "selected_shader_layers": [
+      "01_patina_memory",
+      "04_glass_minute",
+      "05_living_engineering"
+    ],
+    "ordinary_anomalies_are_plot_clues": false,
+    "temporal_policy": "city schedule, 96-second pump cycle and story chapter states remain separate",
+    "safe_route_policy": "preserve registered street corridors and active dwelling/service interior paths"
+  },
+  "continuous_outdoor_validation": {
+    "passed": true,
+    "errors": [],
+    "population": 960,
+    "resident_limit": 1000,
+    "resident_outdoor_planning_cap": 440,
+    "all_outdoor_actors_hard_cap": 500,
+    "reserved_nonresident_capacity": 60,
+    "reserved_capacity_is_not_extra_citizens": true,
+    "peak_week_outdoor_residents": 190,
+    "peak_week_time_s": 374094,
+    "peak_weekday": 5,
+    "peak_local_time": "07:54:54",
+    "arbitrary_work_rest_template_mix_peak": 196,
+    "weekly_event_boundaries_checked": 14296,
+    "daily_peaks": [
+      {
+        "weekday": 1,
+        "peak": 189,
+        "time_s": 28494,
+        "time_hms": "07:54:54"
+      },
+      {
+        "weekday": 2,
+        "peak": 189,
+        "time_s": 28494,
+        "time_hms": "07:54:54"
+      },
+      {
+        "weekday": 3,
+        "peak": 187,
+        "time_s": 28494,
+        "time_hms": "07:54:54"
+      },
+      {
+        "weekday": 4,
+        "peak": 188,
+        "time_s": 28494,
+        "time_hms": "07:54:54"
+      },
+      {
+        "weekday": 5,
+        "peak": 190,
+        "time_s": 28494,
+        "time_hms": "07:54:54"
+      },
+      {
+        "weekday": 6,
+        "peak": 60,
+        "time_s": 65134,
+        "time_hms": "18:05:34"
+      },
+      {
+        "weekday": 7,
+        "peak": 57,
+        "time_s": 61836,
+        "time_hms": "17:10:36"
+      }
+    ],
+    "method": "Exact event sweep of all positive-length outside intervals, end-exclusive. Continuous cyclic weekly schedules include approach before midnight, return after midnight and calendar rest changes. Every current resident including Nina/Dasha/Yur counts. Runtime global tokens additionally cover player, memories and other actors.",
+    "deferred_optional_weekly_episodes": [],
+    "runtime_limitation": "Offline proof covers authored schedules without runtime detours. Delays, quest events, spawned actors and edited schedules still require the global500 resident440 admission controller."
+  },
+  "complete_jobs": {
+    "building": 1111,
+    "asset": 114,
+    "npc": 960,
+    "street": 53
+  },
+  "map_registration_completed": false
+}

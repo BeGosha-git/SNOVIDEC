@@ -1,0 +1,106 @@
+{
+  "id": "S046",
+  "name_ru": "Внутренний проезд K32",
+  "design": {
+    "id": "S046",
+    "name_ru": "Внутренний проезд K32",
+    "kind": "courtyard_lane",
+    "clear_width_m": 3.0,
+    "surface": "MAT_COBBLE",
+    "drainage": "central open channel to main courtyard inlet",
+    "lighting_spacing_m": 18
+  },
+  "segments": [
+    {
+      "id": "E02276",
+      "a": "CY_K32",
+      "b": "CA_K32_0",
+      "street_id": "S046",
+      "type": "courtyard_passage",
+      "width_m": 3.0,
+      "length_m": 29.629,
+      "polyline_xyz": [
+        [
+          1191.606,
+          924.7406,
+          109.8256
+        ],
+        [
+          1208.4791,
+          948.7503,
+          113.9138
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 13.931,
+      "parent_road_id": "COURT_S046"
+    },
+    {
+      "id": "E02277",
+      "a": "CA_K32_0",
+      "b": "CA_K32_1",
+      "street_id": "S046",
+      "type": "courtyard_passage",
+      "width_m": 3.0,
+      "length_m": 55.728,
+      "polyline_xyz": [
+        [
+          1208.4791,
+          948.7503,
+          113.9138
+        ],
+        [
+          1240.3515,
+          993.6704,
+          122.3956
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 15.399,
+      "parent_road_id": "COURT_S046"
+    },
+    {
+      "id": "E02278",
+      "a": "CA_K32_1",
+      "b": "CA_K32_2",
+      "street_id": "S046",
+      "type": "courtyard_passage",
+      "width_m": 3.0,
+      "length_m": 55.6351,
+      "polyline_xyz": [
+        [
+          1240.3515,
+          993.6704,
+          122.3956
+        ],
+        [
+          1272.2238,
+          1038.5906,
+          130.244
+        ]
+      ],
+      "walkable": true,
+      "cart_access": false,
+      "grade_pct": 14.249,
+      "parent_road_id": "COURT_S046"
+    }
+  ],
+  "building_ids": [
+    "B01088",
+    "B01089",
+    "B01090"
+  ],
+  "road_mesh": {
+    "strip": "sweep centreline by width_m/2; each segment endpoint elevation explicit",
+    "paving": "MAT_COBBLE on street/cart; MAT_STONE_WET on stairs/quay",
+    "crossfall_pct": 1.5,
+    "collision": "simple static concave only for walks; continuous navigable slope proxy on stairs",
+    "edge_seam_rule": "shared endpoint coordinates; miter join with bevel at acute corners; no overlap collision at junction",
+    "stair_geometry": "step_count from edge; rise abs(deltaZ)/count; run horizontal_length/count; landings extra only via authored joint endpoints, never shorten passage",
+    "retaining_wall": "ground side where terrain>walk; limestone, thickness0.45m min; cap0.08m; wall follows terrain difference",
+    "navigation": "1.4m core path plus .2m margin each side; props outside clear corridor; barrier on drops>0.6m"
+  },
+  "look_ru": "Каменная историческая улица с последовательными ремонтами: мелкая брусчатка 0.12x0.18м, крупные плиты на ступенях, влажные швы, зелёная медь только на инженерных частях, тёплые фонари. Плотные примыкающие дома сохраняют отдельные карнизы и водостоки."
+}

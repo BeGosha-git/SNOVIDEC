@@ -1,0 +1,112 @@
+{
+  "handoff_version": "2.0-handoff.1",
+  "world_data_version": "2.0",
+  "date_local": "2026-12-01",
+  "timezone": "Europe/Moscow",
+  "title_ru": "Сновидец / Меридиан — единый комплект передачи Codex / GPT Astra",
+  "entrypoint": "START_CODEX_RU.txt",
+  "navigator": "START_HERE.html",
+  "decisions": {
+    "map": "01 Каменный склон",
+    "shader_layers": {
+      "01": "Патина памяти",
+      "04": "Стеклянная минута",
+      "05": "Живая инженерия"
+    }
+  },
+  "counts": {
+    "residents": 960,
+    "background_residents": 957,
+    "present_named_residents": 3,
+    "households": 355,
+    "resident_hard_limit": 1000,
+    "future_slots_unfilled": 40,
+    "outdoor_all_characters_hard_limit": 500,
+    "outdoor_resident_pool": 440,
+    "outdoor_special_pool": 60,
+    "technical_buildings": 1111,
+    "inhabited_buildings": 165,
+    "structural_ruin": 307,
+    "pipe_engulfed": 343,
+    "ruin_pipe_hybrid": 296,
+    "anomalous_buildings": 805,
+    "routes": 2317,
+    "complete_jobs": 2238,
+    "jobs_by_kind": {
+      "building": 1111,
+      "asset": 114,
+      "npc": 960,
+      "street": 53
+    }
+  },
+  "readiness": {
+    "source_image_house_registration": {
+      "status": "open",
+      "reference": "00_START/MAP_REGISTRATION_STATUS_RU.md"
+    },
+    "red_marked_image_houses": {
+      "status": "not_verified",
+      "reference": "14_ART/source_regions_requiring_registration.png"
+    },
+    "building_state_specifications": {
+      "status": "verified_data",
+      "reference": "12_VALIDATION/integrated_v2_report.json"
+    },
+    "blender_examples": {
+      "status": "executed_technical_prototypes",
+      "ids": [
+        "B00001",
+        "B00002",
+        "B00003"
+      ],
+      "version": "4.3.2",
+      "reference": "09_BLENDER/verified_ruin_examples/GLB_VERIFICATION.json"
+    },
+    "finished_art_for_every_model": {
+      "status": "not_completed"
+    },
+    "weekly_occupancy": {
+      "status": "verified_data",
+      "peak_outdoor_residents": 190,
+      "reference": "07_ROUTES/outdoor_cap_validation.json"
+    },
+    "outdoor_admission_controller": {
+      "status": "executed_tests",
+      "checks": 1500,
+      "engine": "Godot 4.3.stable.official.77dcf97d8",
+      "reference": "10_GODOT/crowd_v2/godot_engine_test_report.json"
+    },
+    "live_weekly_scheduler_and_world_integration": {
+      "status": "not_completed"
+    },
+    "complete_city_3d_assembly_navmesh_rigs_animation": {
+      "status": "not_completed"
+    },
+    "hardware_fps_vram": {
+      "status": "not_measured"
+    }
+  },
+  "workflow": "00_HANDOFF/WORK_QUEUE_RU.md",
+  "astra_modeling": "00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md",
+  "first_art_example": "00_HANDOFF/ASTRA_B00002_START_RU.txt",
+  "source_snapshot": {
+    "name": "Meridian_01_Ruins_Pipes_Pop960_v2.zip",
+    "sha256": "c624377b321ec634c3a639b344afcf4f10290e80df8df06834b42ab36f22bdaf",
+    "required_to_use_this_package": false
+  },
+  "exclusions": [
+    "superseded v1 archive/census",
+    "old standalone WorldForge task",
+    "unapproved previous image variants",
+    "program binaries",
+    "external model weights",
+    "stale root navigator_qa.js"
+  ],
+  "runtime_dependencies": {
+    "python": "Use Python 3.12 to reproduce the inspected tooling environment; requirements.txt for Python packages",
+    "blender": "4.3.2 used for delivered samples",
+    "godot": "4.3 used for admission tests",
+    "node": "Needed only by delivery validator for JavaScript syntax checks"
+  },
+  "not_a_finished_game": true
+}

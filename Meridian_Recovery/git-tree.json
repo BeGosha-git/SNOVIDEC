@@ -1,0 +1,164 @@
+{
+  "sha": "7d0ad0abab6f90287e9182ac22fc0d6b62141d9c",
+  "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/trees/7d0ad0abab6f90287e9182ac22fc0d6b62141d9c",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9470d493284423166525e5069ce2825ed1d2668d",
+      "size": 321,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/9470d493284423166525e5069ce2825ed1d2668d"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3bbbcfdb5cc5b33f4d851fde30afe815e802c9b",
+      "size": 484,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/c3bbbcfdb5cc5b33f4d851fde30afe815e802c9b"
+    },
+    {
+      "path": "00_HANDOFF",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5581f3fc20a996114dc25ab4771cd1679e18c152",
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/trees/5581f3fc20a996114dc25ab4771cd1679e18c152"
+    },
+    {
+      "path": "00_HANDOFF/ASTRA_B00002_START_RU.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6df609a9300b230f8313a3159a6afaee5d5a5f4",
+      "size": 15319,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/c6df609a9300b230f8313a3159a6afaee5d5a5f4"
+    },
+    {
+      "path": "00_HANDOFF/ASTRA_MODELING_WORKFLOW_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76958e65a72fc111471112eeebd3f2cf0690c934",
+      "size": 11228,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/76958e65a72fc111471112eeebd3f2cf0690c934"
+    },
+    {
+      "path": "00_HANDOFF/CHANGELOG_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "850f0034ca3818d56cfa9366b382ed1bfbc6bb9a",
+      "size": 2170,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/850f0034ca3818d56cfa9366b382ed1bfbc6bb9a"
+    },
+    {
+      "path": "00_HANDOFF/README_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f11dd99417446e99d5e5e476873d3c1f3adfd2a8",
+      "size": 10615,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/f11dd99417446e99d5e5e476873d3c1f3adfd2a8"
+    },
+    {
+      "path": "00_HANDOFF/SNAPSHOT_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56c0d4e13b88bc8e3a39e8694ab34379bfb69552",
+      "size": 3575,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/56c0d4e13b88bc8e3a39e8694ab34379bfb69552"
+    },
+    {
+      "path": "00_HANDOFF/TRANSFER_VALIDATION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ff4073df4990b684b4256ab73523fc2fab3fa72",
+      "size": 160750,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/1ff4073df4990b684b4256ab73523fc2fab3fa72"
+    },
+    {
+      "path": "00_HANDOFF/WORK_QUEUE_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b7869e25b1b96d46026c1a61ca877bdf42bfd1b",
+      "size": 8754,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/7b7869e25b1b96d46026c1a61ca877bdf42bfd1b"
+    },
+    {
+      "path": "00_HANDOFF/legacy_notes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3d0c6b5e7ca64f806719d82b766273c293cc83b9",
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/trees/3d0c6b5e7ca64f806719d82b766273c293cc83b9"
+    },
+    {
+      "path": "00_HANDOFF/legacy_notes/select_population_v2_original.py.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b6aa44bccfd991c713ec31f1228de9ea16ee815",
+      "size": 5800,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/0b6aa44bccfd991c713ec31f1228de9ea16ee815"
+    },
+    {
+      "path": "00_HANDOFF/verify_package.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e37bfcb33c23c2678fa5229da24085a87bfa0385",
+      "size": 1984,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/e37bfcb33c23c2678fa5229da24085a87bfa0385"
+    },
+    {
+      "path": "00_START",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "505e86735f929123d6fe2cff9730770d2594e3bd",
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/trees/505e86735f929123d6fe2cff9730770d2594e3bd"
+    },
+    {
+      "path": "00_START/ACCURACY_CONTRACT_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a772d56011804f2252f336804cbc7c6fbabe4523",
+      "size": 8154,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/a772d56011804f2252f336804cbc7c6fbabe4523"
+    },
+    {
+      "path": "00_START/MAP_REGISTRATION_STATUS_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18d16e9150a1fc31458a7f356598fc11c59edae0",
+      "size": 2418,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/18d16e9150a1fc31458a7f356598fc11c59edae0"
+    },
+    {
+      "path": "00_START/PROJECT_SUMMARY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e256256b761e11d0be5f0fd410d32dc66878e361",
+      "size": 7645,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/e256256b761e11d0be5f0fd410d32dc66878e361"
+    },
+    {
+      "path": "00_START/RUN_ORDER_RU.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01dd07cae61944a05c24058f3ffe2ba621cb2dba",
+      "size": 5076,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/01dd07cae61944a05c24058f3ffe2ba621cb2dba"
+    },
+    {
+      "path": "00_START/V2_RULES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35cb50a24f84aa4f5a77fa2287c80bf5bb99144b",
+      "size": 1549,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/35cb50a24f84aa4f5a77fa2287c80bf5bb99144b"
+    },
+    {
+      "path": "00_START/data_contract.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26eff9bfaf4405b7cf5d26f71a27adcde4ef6640",
+      "size": 4534,
+      "url": "https://api.github.com/repos/BeGosha-git/SNOVIDEC/git/blobs/26eff9bfaf4405b7cf5d26f71a27adcde4ef6640"
+    }
+  ],
+  "truncated": false
+}

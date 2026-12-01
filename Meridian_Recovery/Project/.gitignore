@@ -1,0 +1,31 @@
+# Local interpreter and tool caches.
+**/__pycache__/
+*.pyc
+*.pyo
+/.venv/
+/venv/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/.cache/
+
+# Godot's regenerable editor import cache.
+**/.godot/
+
+# Future exports/builds; delivered examples remain tracked under 09_BLENDER.
+/output/
+/exports/
+/build/
+/dist/
+/11_GENERATION_PROMPTS/jobs/
+
+# Blender backups and incomplete future outputs.
+*.blend[1-9]
+*.blend[1-9][0-9]
+*.partial
+*.tmp
+
+# OS-generated metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
