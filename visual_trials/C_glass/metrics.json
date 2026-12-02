@@ -1,0 +1,66 @@
+{
+  "objects": 396,
+  "meshes": 396,
+  "triangles": 788863,
+  "materials": 46,
+  "seed": 310701,
+  "camera_height_m": 1.65,
+  "resolution": [
+    1504,
+    940
+  ],
+  "cameras": 2,
+  "native_pbr": true,
+  "external_images": 0,
+  "house_count": 14,
+  "bridges": 2,
+  "cupolas": 3,
+  "nominal_curb_to_curb_m": 6.72,
+  "walk_length_m": 30.3,
+  "sheet_glass_thickness_mm": [
+    10,
+    12,
+    14
+  ],
+  "glass_ior": 1.515,
+  "evaluated_render_triangles": 826864,
+  "mesh_objects": 396,
+  "ray_walk_stations": 59,
+  "walker_clearance_probes": 531,
+  "probe_cross_section_m": 2.0,
+  "head_clearance_min_m": 4.303,
+  "external_libraries": 0,
+  "texture_files": [],
+  "walk_probes_sample": [
+    [
+      -7.0,
+      -0.722,
+      null
+    ],
+    [
+      -2.0,
+      -0.222,
+      null
+    ],
+    [
+      3.0,
+      0.387,
+      null
+    ],
+    [
+      8.0,
+      0.908,
+      null
+    ],
+    [
+      13.0,
+      1.332,
+      4.303
+    ],
+    [
+      18.0,
+      1.732,
+      null
+    ]
+  ]
+}

@@ -1,0 +1,3002 @@
+[
+ {
+  "kind": "event",
+  "id": "Threshold",
+  "title": "Дверь и ключ",
+  "scene": "EVENTS",
+  "collection": "C.Threshold",
+  "actor": "Board.Threshold",
+  "action": "Read.Threshold",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Придержать дверь, услышать второй удар и поднять ключ с мокрой стороны",
+  "proof": "«Это мой ключ. Где вторая половина царапины?»",
+  "cast": "Дом"
+ },
+ {
+  "kind": "event",
+  "id": "Flash",
+  "title": "Первая вспышка",
+  "scene": "EVENTS",
+  "collection": "C.Flash",
+  "actor": "Board.Flash",
+  "action": "Read.Flash",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Поймать прибор у скобы, увидеть скол на ручке, очнуться от рывка Нины",
+  "proof": "Ощупать ручку, на которую смотрел писарь",
+  "cast": "Будка"
+ },
+ {
+  "kind": "event",
+  "id": "Locker07",
+  "title": "Шкаф 07",
+  "scene": "EVENTS",
+  "collection": "C.Locker07",
+  "actor": "Board.Locker07",
+  "action": "Read.Locker07",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Достать полоску и самостоятельно выбрать 07 среди шкафов",
+  "proof": "Внутри колодка с тремя схемами рук",
+  "cast": "Ящик"
+ },
+ {
+  "kind": "event",
+  "id": "AnchorTest",
+  "title": "Опыт с рукой",
+  "scene": "EVENTS",
+  "collection": "C.AnchorTest",
+  "actor": "Board.AnchorTest",
+  "action": "Read.AnchorTest",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Выполнить три опыта, увидеть вторую стрелку только в полной цепи, прочесть бирку",
+  "proof": "«Могу вернуться к тому же листу»",
+  "cast": "Будка"
+ },
+ {
+  "kind": "event",
+  "id": "Deck",
+  "title": "Настил Даши",
+  "scene": "EVENTS",
+  "collection": "C.Deck",
+  "actor": "Board.Deck",
+  "action": "Read.Deck",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Поднять настил вдвоём и пройти до конторского окна",
+  "proof": "За стеклом распоряжение; открыт путь назад",
+  "cast": "Прачечная"
+ },
+ {
+  "kind": "event",
+  "id": "PlateReady",
+  "title": "Пластина Игната",
+  "scene": "EVENTS",
+  "collection": "C.PlateReady",
+  "actor": "Board.PlateReady",
+  "action": "Read.PlateReady",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Защёлкнуть пластину Игната и взвести груз",
+  "proof": "Первый намеренный вход",
+  "cast": "Будка"
+ },
+ {
+  "kind": "event",
+  "id": "CopyWithoutPen",
+  "title": "Подпись без пера",
+  "scene": "EVENTS",
+  "collection": "C.CopyWithoutPen",
+  "actor": "Board.CopyWithoutPen",
+  "action": "Read.CopyWithoutPen",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Удержать в кадре неподвижное перо, затем перенос росчерка",
+  "proof": "Вторая подпись могла возникнуть под нажимом",
+  "cast": "Ignat_07 / Ignat_14"
+ },
+ {
+  "kind": "event",
+  "id": "WorkshopStamp",
+  "title": "Куда ведёт РМ",
+  "scene": "EVENTS",
+  "collection": "C.WorkshopStamp",
+  "actor": "Board.WorkshopStamp",
+  "action": "Read.WorkshopStamp",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Сопоставить буквы РМ с пяткой штампа",
+  "proof": "Искать РМ на воротах",
+  "cast": "Ignat_10 / Ignat_14"
+ },
+ {
+  "kind": "event",
+  "id": "RelayAddress",
+  "title": "Ворота с клеймом",
+  "scene": "EVENTS",
+  "collection": "C.RelayAddress",
+  "actor": "Board.RelayAddress",
+  "action": "Read.RelayAddress",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Сличить буквы с клеймом в журнале",
+  "proof": "Юр разрешает испытать снятый со службы блок",
+  "cast": "Ворота мастерской"
+ },
+ {
+  "kind": "event",
+  "id": "SplitTest",
+  "title": "Одна рука — два сигнала",
+  "scene": "EVENTS",
+  "collection": "C.SplitTest",
+  "actor": "Board.SplitTest",
+  "action": "Read.SplitTest",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Нажать с мостиком и без него, сравнить число поднятых флажков",
+  "proof": "Мостик переносит один сигнал в обе цепи",
+  "cast": "Щит"
+ },
+ {
+  "kind": "event",
+  "id": "Lookout",
+  "title": "Живой ответ снизу",
+  "scene": "EVENTS",
+  "collection": "C.Lookout",
+  "actor": "Board.Lookout",
+  "action": "Read.Lookout",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Позвать помощника, дождаться его взмаха из нижнего окна, проверить отдельный сигнал",
+  "proof": "На посту останется человек",
+  "cast": "Пост"
+ },
+ {
+  "kind": "event",
+  "id": "JumperReady",
+  "title": "Мостик Ады",
+  "scene": "EVENTS",
+  "collection": "C.JumperReady",
+  "actor": "Board.JumperReady",
+  "action": "Read.JumperReady",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Установить снятую перемычку в колодку мастерской",
+  "proof": "Слышен ход старого реле",
+  "cast": "Мастерская"
+ },
+ {
+  "kind": "event",
+  "id": "CoupledFlags",
+  "title": "Второй удар ложный",
+  "scene": "EVENTS",
+  "collection": "C.CoupledFlags",
+  "actor": "Board.CoupledFlags",
+  "action": "Read.CoupledFlags",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Увидеть одно движение тяги и два флажка",
+  "proof": "На старом посту могли принять один нажим за два",
+  "cast": "Ada_07 / Ada_14"
+ },
+ {
+  "kind": "event",
+  "id": "PostCable",
+  "title": "Другой конец провода",
+  "scene": "EVENTS",
+  "collection": "C.PostCable",
+  "actor": "Board.PostCable",
+  "action": "Read.PostCable",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Проследить провод от тяги до ниши под постом",
+  "proof": "Удержать ту же частоту с противоположного конца",
+  "cast": "Ada_10 / Ada_15"
+ },
+ {
+  "kind": "event",
+  "id": "UncheckedGate",
+  "title": "Пустая клетка",
+  "scene": "EVENTS",
+  "collection": "C.UncheckedGate",
+  "actor": "Board.UncheckedGate",
+  "action": "Read.UncheckedGate",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Увидеть последнюю пустую клетку, затем движение ворот",
+  "proof": "Нижний пролёт закрыт до конца обхода",
+  "cast": "Miron_07 / Miron_14"
+ },
+ {
+  "kind": "event",
+  "id": "HomeMatch",
+  "title": "Царапина на ключе",
+  "scene": "EVENTS",
+  "collection": "C.HomeMatch",
+  "actor": "Board.HomeMatch",
+  "action": "Read.HomeMatch",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Сместиться у щели, совместить ключ и две половины царапины",
+  "proof": "Дом и будка держат один и тот же жест",
+  "cast": "Пост Мирона"
+ },
+ {
+  "kind": "event",
+  "id": "BoatAtChain",
+  "title": "Лодка у цепи",
+  "scene": "EVENTS",
+  "collection": "C.BoatAtChain",
+  "actor": "Board.BoatAtChain",
+  "action": "Read.BoatAtChain",
+  "frames": [
+   1537,
+   1555,
+   1569,
+   1589,
+   1608,
+   1632
+  ],
+  "body": "Проследить лодку от бокового стока до цепи",
+  "proof": "Проверить струю на стороне прачечной",
+  "cast": "Miron_11 / Miron_12"
+ },
+ {
+  "kind": "event",
+  "id": "SealReady",
+  "title": "Печатка Лиды",
+  "scene": "EVENTS",
+  "collection": "C.SealReady",
+  "actor": "Board.SealReady",
+  "action": "Read.SealReady",
+  "frames": [
+   1633,
+   1651,
+   1665,
+   1685,
+   1704,
+   1728
+  ],
+  "body": "Отпустить лоскут, поднять корзину, извлечь печатку с лодочкой",
+  "proof": "Проверить детский ритм на скобе",
+  "cast": "Решётка"
+ },
+ {
+  "kind": "event",
+  "id": "ShortBoot",
+  "title": "Короткое голенище",
+  "scene": "EVENTS",
+  "collection": "C.ShortBoot",
+  "actor": "Board.ShortBoot",
+  "action": "Read.ShortBoot",
+  "frames": [
+   1729,
+   1747,
+   1761,
+   1781,
+   1800,
+   1824
+  ],
+  "body": "Увидеть короткое левое голенище и ребёнка у поднятой руки",
+  "proof": "Женщина оставалась за затвором",
+  "cast": "Lida_07 / Lida_14"
+ },
+ {
+  "kind": "event",
+  "id": "CrackedTone",
+  "title": "Лестница отзывается",
+  "scene": "EVENTS",
+  "collection": "C.CrackedTone",
+  "actor": "Board.CrackedTone",
+  "action": "Read.CrackedTone",
+  "frames": [
+   1825,
+   1843,
+   1857,
+   1877,
+   1896,
+   1920
+  ],
+  "body": "Сверить удар и короткое дребезжание, увидеть лестницу",
+  "proof": "Здесь слышен ещё один, другой колокол",
+  "cast": "Lida_13 / Lida_15"
+ },
+ {
+  "kind": "event",
+  "id": "ThirdBell",
+  "title": "Третий удар",
+  "scene": "EVENTS",
+  "collection": "C.ThirdBell",
+  "actor": "Board.ThirdBell",
+  "action": "Read.ThirdBell",
+  "frames": [
+   1921,
+   1939,
+   1953,
+   1973,
+   1992,
+   2016
+  ],
+  "body": "Сопоставить движение языка колокола с шагами детей",
+  "proof": "Савва позвал детей, когда ворота уже шли вниз",
+  "cast": "Savva_07 / Savva_14"
+ },
+ {
+  "kind": "event",
+  "id": "CaseAtHatch",
+  "title": "Футляр под ступенью",
+  "scene": "EVENTS",
+  "collection": "C.CaseAtHatch",
+  "actor": "Board.CaseAtHatch",
+  "action": "Read.CaseAtHatch",
+  "frames": [
+   2017,
+   2035,
+   2049,
+   2069,
+   2088,
+   2112
+  ],
+  "body": "Проследить футляр до люка под лестницей",
+  "proof": "Проверить сухую нишу снаружи",
+  "cast": "Savva_11 / Savva_12"
+ },
+ {
+  "kind": "event",
+  "id": "SideExit",
+  "title": "Открыть обход семьям",
+  "scene": "EVENTS",
+  "collection": "C.SideExit",
+  "actor": "Board.SideExit",
+  "action": "Read.SideExit",
+  "frames": [
+   2113,
+   2131,
+   2145,
+   2165,
+   2184,
+   2208
+  ],
+  "body": "Узнать короткую ступень, снять засов, увидеть первую семью на обходной лестнице",
+  "proof": "Сегодняшних жителей можно вывести этим путём",
+  "cast": "Лестничная площадка"
+ },
+ {
+  "kind": "event",
+  "id": "IdentifyVera",
+  "title": "Имя женщины",
+  "scene": "EVENTS",
+  "collection": "C.IdentifyVera",
+  "actor": "Board.IdentifyVera",
+  "action": "Read.IdentifyVera",
+  "frames": [
+   2209,
+   2227,
+   2241,
+   2261,
+   2280,
+   2304
+  ],
+  "body": "Сравнить срез и две латки с висящим сапогом, прочитать бирку В. Даль",
+  "proof": "Вера вела людей снизу",
+  "cast": "Кабинет"
+ },
+ {
+  "kind": "event",
+  "id": "ServicePlan",
+  "title": "Служебный путь",
+  "scene": "EVENTS",
+  "collection": "C.ServicePlan",
+  "actor": "Board.ServicePlan",
+  "action": "Read.ServicePlan",
+  "frames": [
+   2305,
+   2323,
+   2337,
+   2357,
+   2376,
+   2400
+  ],
+  "body": "Сверить номер провода поста с бумажной схемой Ады; обвести обозначенный резервный люк",
+  "proof": "К месту хранения ведёт также верхняя галерея",
+  "cast": "Шкаф обходной линии"
+ },
+ {
+  "kind": "event",
+  "id": "WaxReady",
+  "title": "Сухая ниша",
+  "scene": "EVENTS",
+  "collection": "C.WaxReady",
+  "actor": "Board.WaxReady",
+  "action": "Read.WaxReady",
+  "frames": [
+   2401,
+   2419,
+   2433,
+   2453,
+   2472,
+   2496
+  ],
+  "body": "Пройти по распознанному пути, открыть сухой люк, вынуть валик из ткани",
+  "proof": "Проверить дорожку с голосом на стенде",
+  "cast": "Ниша"
+ },
+ {
+  "kind": "event",
+  "id": "BenchTest",
+  "title": "Цена трёх действий",
+  "scene": "EVENTS",
+  "collection": "C.BenchTest",
+  "actor": "Board.BenchTest",
+  "action": "Read.BenchTest",
+  "frames": [
+   2497,
+   2515,
+   2529,
+   2549,
+   2568,
+   2592
+  ],
+  "body": "С вынутым рабочим предохранителем проверить печать, размыкание и ручное удержание",
+  "proof": "Три механических действия имеют разную цену",
+  "cast": "Распределительная"
+ },
+ {
+  "kind": "event",
+  "id": "LastReel",
+  "title": "Возврат к стенду",
+  "scene": "EVENTS",
+  "collection": "C.LastReel",
+  "actor": "Board.LastReel",
+  "action": "Read.LastReel",
+  "frames": [
+   2593,
+   2611,
+   2625,
+   2645,
+   2664,
+   2688
+  ],
+  "body": "Прослушать дорожку через валик, дождаться возврата к скобе распределительной",
+  "proof": "Допустить сверку реальной и записанной панели",
+  "cast": "Lev_04 / Lev_07 / Lev_14 / Lev_15"
+ },
+ {
+  "kind": "event",
+  "id": "EngineStart",
+  "title": "Когда включил Лев",
+  "scene": "EVENTS",
+  "collection": "C.EngineStart",
+  "actor": "Board.EngineStart",
+  "action": "Read.EngineStart",
+  "frames": [
+   2689,
+   2707,
+   2721,
+   2741,
+   2760,
+   2784
+  ],
+  "body": "Сравнить падение затвора и следующий нажим Льва",
+  "proof": "Самозапись включили после закрытия",
+  "cast": "Lev_07 / Lev_14"
+ },
+ {
+  "kind": "event",
+  "id": "TwinGrooves",
+  "title": "Свободная дорожка",
+  "scene": "EVENTS",
+  "collection": "C.TwinGrooves",
+  "actor": "Board.TwinGrooves",
+  "action": "Read.TwinGrooves",
+  "frames": [
+   2785,
+   2803,
+   2817,
+   2837,
+   2856,
+   2880
+  ],
+  "body": "Проследить две дорожки до общего возврата, сопоставить с пустым гнездом на уже испытанном стенде",
+  "proof": "Снаружи возможен седьмой оператор",
+  "cast": "Lev_12 / Lev_15"
+ },
+ {
+  "kind": "event",
+  "id": "PresentSeen",
+  "title": "Масляный круг",
+  "scene": "EVENTS",
+  "collection": "C.PresentSeen",
+  "actor": "Board.PresentSeen",
+  "action": "Read.PresentSeen",
+  "frames": [
+   2881,
+   2899,
+   2913,
+   2933,
+   2952,
+   2976
+  ],
+  "body": "Зарегистрировать двукратное качание в масляном круге без даты",
+  "proof": "После выхода присмотреться к подвесу у Юра",
+  "cast": "Ada_01"
+ },
+ {
+  "kind": "event",
+  "id": "FutureSeen",
+  "title": "Ещё не случилось",
+  "scene": "EVENTS",
+  "collection": "C.FutureSeen",
+  "actor": "Board.FutureSeen",
+  "action": "Read.FutureSeen",
+  "frames": [
+   2977,
+   2995,
+   3009,
+   3029,
+   3048,
+   3072
+  ],
+  "body": "Зарегистрировать гул трубы или два узла, видимые в окне",
+  "proof": "Проверить, как поведёт себя знакомый предмет",
+  "cast": "Ada_12 / Lida_04"
+ },
+ {
+  "kind": "event",
+  "id": "LivePanel",
+  "title": "Живая панель",
+  "scene": "EVENTS",
+  "collection": "C.LivePanel",
+  "actor": "Board.LivePanel",
+  "action": "Read.LivePanel",
+  "frames": [
+   3073,
+   3091,
+   3105,
+   3125,
+   3144,
+   3168
+  ],
+  "body": "Вернуться из серии Льва в ту же скобу, установить предохранитель",
+  "proof": "Доступны только испытанные действия с доказанным последствием",
+  "cast": "Распределительная"
+ },
+ {
+  "kind": "event",
+  "id": "EndSeal",
+  "title": "Печать",
+  "scene": "EVENTS",
+  "collection": "C.EndSeal",
+  "actor": "Board.EndSeal",
+  "action": "Read.EndSeal",
+  "frames": [
+   3169,
+   3187,
+   3201,
+   3221,
+   3240,
+   3264
+  ],
+  "body": "Поставить печать; после предупреждения удержать ручку до запирания",
+  "proof": "Эпилог у домашней двери",
+  "cast": "Рабочий барабан"
+ },
+ {
+  "kind": "event",
+  "id": "EndRelease",
+  "title": "Размыкание",
+  "scene": "EVENTS",
+  "collection": "C.EndRelease",
+  "actor": "Board.EndRelease",
+  "action": "Read.EndRelease",
+  "frames": [
+   3265,
+   3283,
+   3297,
+   3317,
+   3336,
+   3360
+  ],
+  "body": "Вынуть тяги по очереди после проверки нижнего маршрута",
+  "proof": "Эпилог у затопленных кухонь и дома",
+  "cast": "Тяга"
+ },
+ {
+  "kind": "event",
+  "id": "EndHold",
+  "title": "Удержание",
+  "scene": "EVENTS",
+  "collection": "C.EndHold",
+  "actor": "Board.EndHold",
+  "action": "Read.EndHold",
+  "frames": [
+   3361,
+   3379,
+   3393,
+   3413,
+   3432,
+   3456
+  ],
+  "body": "Запросить людей на местах, удержать контакт до отдельного нижнего сигнала",
+  "proof": "Эпилог в будке Меридиана",
+  "cast": "Седьмой контакт"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_01",
+  "title": "Синяя луна",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_01",
+  "actor": "Board.Ignat_01",
+  "action": "Read.Ignat_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Обойти стол вслед за полосой синих отпечатков.",
+  "proof": "Последний след оказывается на исподе столешницы: Игнат прятал бумагу ещё до начала смены.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_02",
+  "title": "Сухой остров",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_02",
+  "actor": "Board.Ignat_02",
+  "action": "Read.Ignat_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Посмотреть вдоль столешницы в свете лампы.",
+  "proof": "Лист уже убран, а сухое место ещё помнит его вес. По нему видно, какого размера была копия.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_03",
+  "title": "Шкаф без шестёрки",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_03",
+  "actor": "Board.Ignat_03",
+  "action": "Read.Ignat_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Присесть до уровня отколотой ручки и дождаться покоя.",
+  "proof": "В отражении получается 07. На самом ящике цифра давно стёрта.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_04",
+  "title": "Лист на просвет",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_04",
+  "actor": "Board.Ignat_04",
+  "action": "Read.Ignat_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Перейти на сторону лампы, пока он поворачивает лист.",
+  "proof": "Лестница распадается на строки двух наложенных форм. В смене был второй экземпляр.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_05",
+  "title": "Зубец зажима",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_05",
+  "actor": "Board.Ignat_05",
+  "action": "Read.Ignat_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Сосчитать поднявшиеся края после снятия зажима.",
+  "proof": "Под тремя белыми листами четвёртый, синий, поднимается позже: слипся с нижним.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_06",
+  "title": "Тоннель под приказом",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_06",
+  "actor": "Board.Ignat_06",
+  "action": "Read.Ignat_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Заглянуть под край у ножки стола.",
+  "proof": "В глубине великого тёмного зала видны волокна единственного листа. Масштаб сна перенял взгляд писаря у самой бумаги.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_07",
+  "title": "Подпись без пера",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_07",
+  "actor": "Board.Ignat_07",
+  "action": "Read.Ignat_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Удержать в поле зрения неподвижное перо и появляющуюся внизу подпись.",
+  "proof": "Давление переносит старую подпись. Присутствие Веры в кабинете этим бланком доказать нельзя.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_08",
+  "title": "Вес локтя",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_08",
+  "actor": "Board.Ignat_08",
+  "action": "Read.Ignat_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Посмотреть на край вмятины до возвращения локтя.",
+  "proof": "Вмятина медленно ползёт к сухому углу: сон повторяет единственное движение, которым Игнат добыл копию.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_09",
+  "title": "Две глубины ящика",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_09",
+  "actor": "Board.Ignat_09",
+  "action": "Read.Ignat_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Сместиться в сторону скола, пока Игнат прячет лист.",
+  "proof": "За ложным дном виден ещё один, узкий отсек для корешков. Он объясняет тайник в яви.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_10",
+  "title": "Оттиск на стекле",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_10",
+  "actor": "Board.Ignat_10",
+  "action": "Read.Ignat_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Посмотреть сквозь бумагу на вывеску во дворе.",
+  "proof": "Буквы РМ точно накладываются на вывеску мастерской. Теперь герой знает, куда идти.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_11",
+  "title": "Чернильная дельта",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_11",
+  "actor": "Board.Ignat_11",
+  "action": "Read.Ignat_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Проследить единственную ветку, которая обрывается у стены.",
+  "proof": "На этом месте раньше стояла тяжёлая ножка шкафа. Писарь придвинул шкаф к тайнику.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_12",
+  "title": "Непросохшая буква",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_12",
+  "actor": "Board.Ignat_12",
+  "action": "Read.Ignat_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Посмотреть, какой из двух следов растекается.",
+  "proof": "Свежая приписка расплывается, перенесённая подпись держит форму. Их сделали в разное время.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_13",
+  "title": "Рваный корешок",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_13",
+  "actor": "Board.Ignat_13",
+  "action": "Read.Ignat_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Выбрать ракурс, где разрыв листа смыкается с одним корешком.",
+  "proof": "Совпадают три случайных надрыва. Копия принадлежит именно этой смене.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_14",
+  "title": "Свидетель снизу",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_14",
+  "actor": "Board.Ignat_14",
+  "action": "Read.Ignat_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Дождаться вдавленной ладони, проступившего оттиска и поворота штампа.",
+  "proof": "Вторая подпись рождается на обороте; на пятке штампа читается РМ. Это запасное доказательство и маршрут.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_15",
+  "title": "Круглый горизонт",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_15",
+  "actor": "Board.Ignat_15",
+  "action": "Read.Ignat_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Оставаться у дверного косяка как у неподвижного ориентира.",
+  "proof": "Поворачивалась память о комнате; отметина на косяке ни разу не сдвинулась. Так герой узнаёт устойчивую опору сна.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_16",
+  "title": "Очередь из подписей",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_16",
+  "actor": "Board.Ignat_16",
+  "action": "Read.Ignat_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Пройти за перегородку и сопоставить высоту силуэтов с полками.",
+  "proof": "Очередь образована связками принятых бумаг. Писарь помнит людей по объёму их дел.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ignat_17",
+  "title": "Отложенный обед",
+  "scene": "DREAM_Ignat",
+  "collection": "C.Ignat_17",
+  "actor": "Board.Ignat_17",
+  "action": "Read.Ignat_17",
+  "frames": [
+   1537,
+   1555,
+   1569,
+   1589,
+   1608,
+   1632
+  ],
+  "body": "Обойти кружку после двойного звонка.",
+  "proof": "Пар проступает на бланке кругом с выемкой — такой же ободок на старом столе в яви. Кабинет пережил три века.",
+  "cast": "Игнат"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_01",
+  "title": "Крышка как зеркало",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_01",
+  "actor": "Board.Ada_01",
+  "action": "Read.Ada_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Наклониться над крышкой при первом ходе поршня.",
+  "proof": "В отражении видна прежняя балка с подвесом для испытательного провода.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_02",
+  "title": "Счёт по гайкам",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_02",
+  "actor": "Board.Ada_02",
+  "action": "Read.Ada_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Сравнить звук пустой резьбы с четырьмя нотами в крышке.",
+  "proof": "Последняя гайка звучит глухо: под ней зажата кожаная шайба от временного крепления.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_03",
+  "title": "Тень флажка",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_03",
+  "actor": "Board.Ada_03",
+  "action": "Read.Ada_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Обойти щит прежде, чем рука отпустит контакт.",
+  "proof": "Сам флажок неподвижен. Ада проверяла свободу его наружной тяги ручным дублёром.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_04",
+  "title": "Мост на ладони",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_04",
+  "actor": "Board.Ada_04",
+  "action": "Read.Ada_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Посмотреть через отверстие в каждой клемме.",
+  "proof": "Дальние шкафы оказываются двумя концами одной испытательной цепи.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_05",
+  "title": "Запертая пружина",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_05",
+  "actor": "Board.Ada_05",
+  "action": "Read.Ada_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Перейти на сторону боковой щели.",
+  "proof": "В щели зажат край изоляции. Мостик останется на месте даже без руки.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_06",
+  "title": "Один палец",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_06",
+  "actor": "Board.Ada_06",
+  "action": "Read.Ada_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Смотреть вдоль ряда на отражение пальца.",
+  "proof": "Четыре пальца оказываются отражениями в полированном бортике. Нажатие было одно.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_07",
+  "title": "Два флажка",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_07",
+  "actor": "Board.Ada_07",
+  "action": "Read.Ada_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Занять диагональную линию, где видны рука и оба окна.",
+  "proof": "Оба флажка поднялись от одного нажатия. Шаги в нижнем проходе в этот момент ещё слышны.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_08",
+  "title": "Страница на пружине",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_08",
+  "actor": "Board.Ada_08",
+  "action": "Read.Ada_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Поймать вид между двумя страницами на обратном ходе насоса.",
+  "proof": "Ночная помета о перемычке вписана поперёк обычной сетки обслуживания.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_09",
+  "title": "Зонт для журнала",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_09",
+  "actor": "Board.Ada_09",
+  "action": "Read.Ada_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Подойти со стороны пола и проследить траекторию капель.",
+  "proof": "Воду перехватывает кожух, снятый с реле. Поэтому щит остался открыт.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_10",
+  "title": "Провод в стене",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_10",
+  "actor": "Board.Ada_10",
+  "action": "Read.Ada_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Обойти простенок на последовательный стук креплений.",
+  "proof": "Последняя скоба дрожит прямо под окошком постового. Линия ведёт к Мирону.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_11",
+  "title": "Несделанный жест",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_11",
+  "actor": "Board.Ada_11",
+  "action": "Read.Ada_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Перевести взгляд с тени на саму клемму.",
+  "proof": "Тень показывает намерение снять мостик, на металле отпечатка нет. Действие не состоялось.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_12",
+  "title": "Ложный водопад",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_12",
+  "actor": "Board.Ada_12",
+  "action": "Read.Ada_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Отойти от трубы к открытому окну.",
+  "proof": "В окне почти тихо. Звук пришёл из нижнего канала по полой трубе и увёл Аду от щита.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_13",
+  "title": "Полная крышка",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_13",
+  "actor": "Board.Ada_13",
+  "action": "Read.Ada_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Проследить «подъём» сбоку.",
+  "proof": "Сама крышка накренилась на лежащем под ней ключе. Ада ушла, оставив разборку незаконченной.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_14",
+  "title": "Шов между звонками",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_14",
+  "actor": "Board.Ada_14",
+  "action": "Read.Ada_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Следить за колебанием общего провода и ответом в обоих швах.",
+  "proof": "Провод дёрнулся один раз; оба флажка видны с тыльной стороны. Получено второе доказательство общей цепи.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_15",
+  "title": "Отпускание",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_15",
+  "actor": "Board.Ada_15",
+  "action": "Read.Ada_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Дождаться тишины и заметить, куда возвращаются обе тяги.",
+  "proof": "Обе возвращаются в одну коробку с маркировкой поста. Путь прослеживается даже после звона.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_16",
+  "title": "Свет по ремню",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_16",
+  "actor": "Board.Ada_16",
+  "action": "Read.Ada_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Пройти вдоль галереи до места, где полосы выглядят неподвижно.",
+  "proof": "Насос продолжает качать: частота лампы совпала с ходом ремня. На слух обман исчезает.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Ada_17",
+  "title": "Третий башмак",
+  "scene": "DREAM_Ada",
+  "collection": "C.Ada_17",
+  "actor": "Board.Ada_17",
+  "action": "Read.Ada_17",
+  "frames": [
+   1537,
+   1555,
+   1569,
+   1589,
+   1608,
+   1632
+  ],
+  "body": "Сравнить расстояния с фланцем на запасной трубе.",
+  "proof": "Третий след оставила снятая стойка обходной линии. В яви её ниша укрывает от воды.",
+  "cast": "Ада"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_01",
+  "title": "Мокрые пролёты",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_01",
+  "actor": "Board.Miron_01",
+  "action": "Read.Miron_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Проследить маршрут сапог до лишнего пролёта.",
+  "proof": "Отражается разобранный вчера мостик: Мирон ещё привык считать его на обходе.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_02",
+  "title": "Длина смены",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_02",
+  "actor": "Board.Miron_02",
+  "action": "Read.Miron_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Сравнить короткий остаток с насечками на доске.",
+  "proof": "Он заранее отмерял мел на один обход. Сегодня запас кончился слишком рано.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_03",
+  "title": "Белая россыпь",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_03",
+  "actor": "Board.Miron_03",
+  "action": "Read.Miron_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Пройти вдоль пыли в обратную сторону.",
+  "proof": "Предпоследняя черта нанесена слева, пока Мирон держал фонарь над нижним проходом.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_04",
+  "title": "Пустая клетка",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_04",
+  "actor": "Board.Miron_04",
+  "action": "Read.Miron_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Отойти от лампы, чтобы собственная тень пересекла доску.",
+  "proof": "Последний штрих исчезает: его изображал просвет в перилах. Клетка пуста.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_05",
+  "title": "Звон в зубах",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_05",
+  "actor": "Board.Miron_05",
+  "action": "Read.Miron_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Прислониться к смотровой решётке, затем отступить.",
+  "proof": "Решётка передавала дрожь от ближней стойки. Дальний колокол ещё молчит.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_06",
+  "title": "Поворот на звук",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_06",
+  "actor": "Board.Miron_06",
+  "action": "Read.Miron_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Встать на отметку его каблука и повернуться вместе с ним.",
+  "proof": "Между двумя направлениями на стене висит инструкция. Мирон действует по ней раньше, чем проверяет источник.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_07",
+  "title": "Закрытие без обхода",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_07",
+  "actor": "Board.Miron_07",
+  "action": "Read.Miron_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Сопоставить последнюю пустую клетку с началом спуска ворот.",
+  "proof": "Постовой дал затвору ход, хотя нижний пролёт ещё не проверен.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_08",
+  "title": "Цепной пульс",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_08",
+  "actor": "Board.Miron_08",
+  "action": "Read.Miron_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Найти место, где дрожь разделяется.",
+  "proof": "Второй толчок пришёл от удара ворот о препятствие в нижнем пазу. Мирон это почувствовал.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_09",
+  "title": "Свет домашней двери",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_09",
+  "actor": "Board.Miron_09",
+  "action": "Read.Miron_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Шагнуть в сторону, сохраняя щель и доводчик в кадре.",
+  "proof": "Сырая стена даёт параллакс, а площадка уходит в другую глубину. Это дверь из пролога.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_10",
+  "title": "Половина царапины",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_10",
+  "actor": "Board.Miron_10",
+  "action": "Read.Miron_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Дождаться, когда створка на миг встанет ребром.",
+  "proof": "Обе половины образуют след ключа героя. Двери встретились в один момент.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_11",
+  "title": "Лодка против пены",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_11",
+  "actor": "Board.Miron_11",
+  "action": "Read.Miron_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Проследить лодочку до натянутого звена.",
+  "proof": "Боковая струя из прачечной несёт лёгкую бумагу к цепи. Появляется адрес для поиска в яви.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_12",
+  "title": "Дальний берег цепи",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_12",
+  "actor": "Board.Miron_12",
+  "action": "Read.Miron_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Перейти к соседнему звену и поймать лодку во втором просвете.",
+  "proof": "Лодка всё время оставалась по другую сторону ограды. От поста до неё не дотянуться.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_13",
+  "title": "Меловой отвес",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_13",
+  "actor": "Board.Miron_13",
+  "action": "Read.Miron_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Сойти на нижнюю ступень и посмотреть вверх.",
+  "proof": "Он застрял в паутине над провалом. Только пыль дошла до пола, показав глубину шахты.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_14",
+  "title": "Сухой след под водой",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_14",
+  "actor": "Board.Miron_14",
+  "action": "Read.Miron_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Подойти с тыла: свет проходит сквозь щели, Мирон тянет рычаг.",
+  "proof": "На мягкой подложке остались вмятины всех штрихов кроме последнего. Затвор уже движется.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_15",
+  "title": "Чей дребезг",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_15",
+  "actor": "Board.Miron_15",
+  "action": "Read.Miron_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Отойти в сторону петли и послушать конец затухания.",
+  "proof": "Резонирует пустая петля. Сам третий удар пришёл сквозь закрытые ворота.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_16",
+  "title": "Окошко для двоих",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_16",
+  "actor": "Board.Miron_16",
+  "action": "Read.Miron_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Присесть у него во время обхода.",
+  "proof": "Через нижнее окошко ребёнок видел Мирона, хотя со штатной высоты Мирон не видел ребёнка.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Miron_17",
+  "title": "Пост без двери",
+  "scene": "DREAM_Miron",
+  "collection": "C.Miron_17",
+  "actor": "Board.Miron_17",
+  "action": "Read.Miron_17",
+  "frames": [
+   1537,
+   1555,
+   1569,
+   1589,
+   1608,
+   1632
+  ],
+  "body": "Посмотреть через мокрую ткань против бокового света.",
+  "proof": "Дверь много лет стояла открытой, и память солдата сохранила из всей двери один крюк.",
+  "cast": "Мирон"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_01",
+  "title": "Самый сухой угол",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_01",
+  "actor": "Board.Lida_01",
+  "action": "Read.Lida_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Сравнить угол с водяной чертой на стене.",
+  "proof": "Мир наклонился вместе с листом, которым девочка спасала сухую бумагу для лодки.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_02",
+  "title": "Линия сгиба",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_02",
+  "actor": "Board.Lida_02",
+  "action": "Read.Lida_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Обойти складку до её вершины.",
+  "proof": "План двора совпадает с маршрутом, по которому девочка каждый день несла бельё.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_03",
+  "title": "Спуск на воду",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_03",
+  "actor": "Board.Lida_03",
+  "action": "Read.Lida_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Спуститься на колено рядом с Лидой в момент первого касания воды.",
+  "proof": "Город в миниатюре оказывается отражением в капле на носу лодки.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_04",
+  "title": "Бегущий берег",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_04",
+  "actor": "Board.Lida_04",
+  "action": "Read.Lida_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Держать в поле зрения разные узлы бельевой верёвки.",
+  "proof": "Простыня одна, её гонит ветер на длинной петле. Ребёнок мерил путь возвращением ткани.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_05",
+  "title": "Число звеньев",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_05",
+  "actor": "Board.Lida_05",
+  "action": "Read.Lida_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Заглянуть за ладонь, когда она разжимается.",
+  "proof": "На шестом звене завязан лоскут матери. Лида каждый раз пропускала его, чтобы потрогать.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_06",
+  "title": "Дно наверху",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_06",
+  "actor": "Board.Lida_06",
+  "action": "Read.Lida_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Посмотреть сбоку на лицо Лиды над стоком.",
+  "proof": "Вверх уходят отражения капель, а настоящие стекают за прутья. Лида смотрит в канал вверх ногами.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_07",
+  "title": "Сапог за затвором",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_07",
+  "actor": "Board.Lida_07",
+  "action": "Read.Lida_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Сесть на сухую ступень и дождаться, когда женщина приподнимет ребёнка.",
+  "proof": "Левое голенище заметно короче. Женщина оставалась внутри; её имя ещё неизвестно.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_08",
+  "title": "Рука без лица",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_08",
+  "actor": "Board.Lida_08",
+  "action": "Read.Lida_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Двигаться вдоль линии перил до обрыва отражения.",
+  "proof": "Женщина держит ребёнка выше собственной головы; лицо скрыто рукавом. По этому следу нельзя узнать имя.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_09",
+  "title": "Новая ступень",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_09",
+  "actor": "Board.Lida_09",
+  "action": "Read.Lida_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Проследить, остаются ли его подошвы на камне.",
+  "proof": "Лида приняла ладони Веры за сухую ступень. Высота изменилась от подъёма на руках.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_10",
+  "title": "Прилипший нос",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_10",
+  "actor": "Board.Lida_10",
+  "action": "Read.Lida_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Перейти с носа на корму взглядом.",
+  "proof": "На борту отпечатывается ржавый полумесяц звена. В яви такой след подскажет, где искать.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_11",
+  "title": "Рисунок без карандаша",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_11",
+  "actor": "Board.Lida_11",
+  "action": "Read.Lida_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Заглянуть между пальцами и звеном.",
+  "proof": "Лида царапает мягкий свинец острым ребром самой цепи. Рисунок останется на вещи после Разлома.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_12",
+  "title": "Таз слушает",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_12",
+  "actor": "Board.Lida_12",
+  "action": "Read.Lida_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Пройти от первого к последнему по гребням волны.",
+  "proof": "Тазы стоят на одной балке: дерево приносит дрожь раньше воздушного звона.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_13",
+  "title": "Плохая нота",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_13",
+  "actor": "Board.Lida_13",
+  "action": "Read.Lida_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Сравнить её с неподвижной каплей на соседнем пролёте.",
+  "proof": "Призвук приходит от боковой лестницы. Этот дребезг позволит узнать колокол Саввы.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_14",
+  "title": "Две мокрые манжеты",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_14",
+  "actor": "Board.Lida_14",
+  "action": "Read.Lida_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Следовать за полосами, когда женщина ставит ребёнка на сухое.",
+  "proof": "Вода стекает с двух голенищ на разной высоте. Короткое левое видно со спины.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_15",
+  "title": "Отзвук в проходе",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_15",
+  "actor": "Board.Lida_15",
+  "action": "Read.Lida_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Остаться у поворота после последнего шага.",
+  "proof": "Двойная рябь приходит с боковой лестницы в отсутствие шагов. Это треснувший колокол.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_16",
+  "title": "Секрет сухого рукава",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_16",
+  "actor": "Board.Lida_16",
+  "action": "Read.Lida_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Зайти между ними туда, куда Лида прячет ладонь.",
+  "proof": "В сложенном рукаве сухо; внутри лежит кусочек мела, которым дети рисуют высоту воды.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Lida_17",
+  "title": "Небо в кармане",
+  "scene": "DREAM_Lida",
+  "collection": "C.Lida_17",
+  "actor": "Board.Lida_17",
+  "action": "Read.Lida_17",
+  "frames": [
+   1537,
+   1555,
+   1569,
+   1589,
+   1608,
+   1632
+  ],
+  "body": "Приблизиться и дать лампе оказаться за спиной.",
+  "proof": "В кармане гладкая крышка от маслёнки. Ада отдала её девочке как зеркальце задолго до этой смены.",
+  "cast": "Лида"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_01",
+  "title": "Проба шёпотом",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_01",
+  "actor": "Board.Savva_01",
+  "action": "Read.Savva_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Подойти к деревянной рукояти, где лежит его вторая рука.",
+  "proof": "Он проверяет колокол по дрожи дерева, чтобы не будить квартал. Та же привычка выдаст его перед третьим звоном.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_02",
+  "title": "Два конца одной ноты",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_02",
+  "actor": "Board.Savva_02",
+  "action": "Read.Savva_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Обойти юбку колокола до места, где хвост пропадает.",
+  "proof": "Там раздваивается трещина. По ней можно отличить этот колокол от сигнальной пары.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_03",
+  "title": "Лестница на выдохе",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_03",
+  "actor": "Board.Savva_03",
+  "action": "Read.Savva_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Шагать по потёртым краям и сверить их с перилами.",
+  "proof": "Один длинный выдох приходится на площадку, где обычно ждут отставших детей.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_04",
+  "title": "Ступень под лаком",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_04",
+  "actor": "Board.Savva_04",
+  "action": "Read.Savva_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Посмотреть на край, когда проходит подошва.",
+  "proof": "Блик распадается на кольца: вода дошла до пути эвакуации ещё до закрытия ворот.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_05",
+  "title": "Колокол над затылком",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_05",
+  "actor": "Board.Savva_05",
+  "action": "Read.Savva_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Встать на площадке, где перекрещиваются лестничные пролёты.",
+  "proof": "Снизу отзывается эхо, сверху проходит колебание подвеса. Он мог различить ошибочный источник.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_06",
+  "title": "Сбитый счёт",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_06",
+  "actor": "Board.Savva_06",
+  "action": "Read.Savva_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Обойти перило и найти вторую пару ног.",
+  "proof": "Отставший ребёнок переступил назад; Савва повторил счёт, чтобы остальные его дождались.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_07",
+  "title": "Третий удар",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_07",
+  "actor": "Board.Savva_07",
+  "action": "Read.Savva_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Проследить натяжение верёвки от ладони до треснувшего языка.",
+  "proof": "Он сам подал третий удар, чтобы вести людей по боковой лестнице. Это отдельное решение человека.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_08",
+  "title": "Рукав вместо руки",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_08",
+  "actor": "Board.Savva_08",
+  "action": "Read.Savva_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Посмотреть, за что на самом деле держится ребёнок.",
+  "proof": "Дети передают друг другу складку ткани. Это позволяет пройти цепочкой, даже когда лиц не видно.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_09",
+  "title": "Два выхода из толпы",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_09",
+  "actor": "Board.Savva_09",
+  "action": "Read.Savva_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Подняться на полпролёта и посмотреть на ноги.",
+  "proof": "Второй поток — тени первого; настоящие следы ведут к боковой калитке.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_10",
+  "title": "Засов после последнего",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_10",
+  "actor": "Board.Savva_10",
+  "action": "Read.Savva_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Дождаться, когда край калитки пересечёт источник света.",
+  "proof": "На стене осталась тень от куклы на крюке. Последний ребёнок успел пройти.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_11",
+  "title": "Футляр под ступенями",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_11",
+  "actor": "Board.Savva_11",
+  "action": "Read.Savva_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Проследить её до люка между опорами.",
+  "proof": "Блик идёт по застёжке футляра в руках Льва. Теперь есть причина искать именно этот люк.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_12",
+  "title": "Стук без падения",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_12",
+  "actor": "Board.Savva_12",
+  "action": "Read.Savva_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Опуститься к щели и дождаться второго, мягкого звука.",
+  "proof": "Первый удар — открытая крышка люка, второй — футляр на дне. Искомая вещь осталась внизу.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_13",
+  "title": "Короткая ступень",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_13",
+  "actor": "Board.Savva_13",
+  "action": "Read.Savva_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Проследить его с внешней стороны пролёта.",
+  "proof": "У короткой ступени под краем есть наклонный водоотвод. Он возвращает мел к площадке.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_14",
+  "title": "Колокол глазами глухого",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_14",
+  "actor": "Board.Savva_14",
+  "action": "Read.Savva_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Сопоставить затяжку узла с ударом повреждённого языка.",
+  "proof": "Третий сигнал можно приписать руке Саввы по движению, даже в полной тишине.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_15",
+  "title": "Дыхание крышки",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_15",
+  "actor": "Board.Savva_15",
+  "action": "Read.Savva_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Дождаться прохода поршня за дальней стеной.",
+  "proof": "Крышку двигает перепад давления в сухом сервисном ходе. Ход соединён с распределительной.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Savva_16",
+  "title": "Место для ладони",
+  "scene": "DREAM_Savva",
+  "collection": "C.Savva_16",
+  "actor": "Board.Savva_16",
+  "action": "Read.Savva_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Пройти вдоль стены следом за очередью в полумраке.",
+  "proof": "Каждый вслепую касается одного и того же поворота. Город запомнил маршрут ладонями задолго до катастрофы.",
+  "cast": "Савва"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_01",
+  "title": "Паз хранит песню",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_01",
+  "actor": "Board.Lev_01",
+  "action": "Read.Lev_01",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Обойти стол с обратной стороны и найти источник.",
+  "proof": "Звук прошёл через паз из работающего соседнего валика. Футляр подобран под запись сестры.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_02",
+  "title": "Воздух в воске",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_02",
+  "actor": "Board.Lev_02",
+  "action": "Read.Lev_02",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "Посмотреть вдоль дорожки, когда Лев наклоняется ближе.",
+  "proof": "Конденсат оставляет сам Лев. Интервалы его вдохов постепенно совпадают с записью Веры.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_03",
+  "title": "Игла на развилке",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_03",
+  "actor": "Board.Lev_03",
+  "action": "Read.Lev_03",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Сменить сторону стола, не касаясь иглы.",
+  "proof": "Вторая линия — тень самой иглы. Настоящая развилка будет там, где останутся два следа при другом свете.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_04",
+  "title": "Часы с чужим маятником",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_04",
+  "actor": "Board.Lev_04",
+  "action": "Read.Lev_04",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Заглянуть за стенд во время паузы между тиками.",
+  "proof": "Оба механизма связаны съёмной тягой. Их можно развести физически.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_05",
+  "title": "Тепло контакта",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_05",
+  "actor": "Board.Lev_05",
+  "action": "Read.Lev_05",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Проследить от контура до вторых часов.",
+  "proof": "Вторые часы останавливаются только после остывания следа. У героя будет короткое время на перехват.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_06",
+  "title": "Одна минута",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_06",
+  "actor": "Board.Lev_06",
+  "action": "Read.Lev_06",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Посмотреть на руки с торца стекла.",
+  "proof": "Отражения в пластинах принадлежат одному человеку. Просьбу о минуте принимала только Вера.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_07",
+  "title": "Запуск после затвора",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_07",
+  "actor": "Board.Lev_07",
+  "action": "Read.Lev_07",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "Увидеть посадку индикатора на упор и последующее движение рубильника.",
+  "proof": "Лев запустил запись после закрытия затвора. Пуск был попыткой вернуть уже упущенную минуту.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_08",
+  "title": "Сестра по ту сторону",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_08",
+  "actor": "Board.Lev_08",
+  "action": "Read.Lev_08",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Сместиться до края металлической пластины.",
+  "proof": "Лев смотрел на сестру через отражение в кожухе. Между ними в действительности были закрытые ворота.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_09",
+  "title": "Вдох между витками",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_09",
+  "actor": "Board.Lev_09",
+  "action": "Read.Lev_09",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Отойти от раструба к голому валику.",
+  "proof": "Второй голос — задержанная копия первого. Запись начала слушать саму себя.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_10",
+  "title": "Груз ползёт вверх",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_10",
+  "actor": "Board.Lev_10",
+  "action": "Read.Lev_10",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Перейти за раму и отыскать точку крепления.",
+  "proof": "Шнур обведён вокруг второй оси: затягивается запас возврата. Герой узнаёт узел своей скобы.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_11",
+  "title": "Узкая канавка",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_11",
+  "actor": "Board.Lev_11",
+  "action": "Read.Lev_11",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Пройти вдоль стенда в такт движению иглы.",
+  "proof": "Тишина длится ровно пока игла идёт между витками. Механизм способен удерживать сведения о прошлом.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_12",
+  "title": "Шов на валике",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_12",
+  "actor": "Board.Lev_12",
+  "action": "Read.Lev_12",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "Посмотреть на валик с торца при полном обороте.",
+  "proof": "Они сходятся через один оборот. Минуту замкнули в кольцо.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_13",
+  "title": "Стенд вверх ногами",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_13",
+  "actor": "Board.Lev_13",
+  "action": "Read.Lev_13",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Обойти распределитель со стороны обслуживания.",
+  "proof": "Это схема стенда из яви. Теперь знакомы физические последствия трёх положений.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_14",
+  "title": "Два хода одной рукой",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_14",
+  "actor": "Board.Lev_14",
+  "action": "Read.Lev_14",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Следить за рукой до появления тени упора затвора и пуска.",
+  "proof": "После посадки затвора Лев замкнул контакт и пустил установку. Его рука удерживала оба хода.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_15",
+  "title": "Седьмой след",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_15",
+  "actor": "Board.Lev_15",
+  "action": "Read.Lev_15",
+  "frames": [
+   1345,
+   1363,
+   1377,
+   1397,
+   1416,
+   1440
+  ],
+  "body": "Совместить тень своей ладони с последним гнездом, сохраняя дистанцию.",
+  "proof": "Две дорожки на валике отвечают одновременно. Герой понимает, где нужен живой Якорь, прежде чем сделать выбор.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "dream",
+  "id": "Lev_16",
+  "title": "Последний оборот без звука",
+  "scene": "DREAM_Lev",
+  "collection": "C.Lev_16",
+  "actor": "Board.Lev_16",
+  "action": "Read.Lev_16",
+  "frames": [
+   1441,
+   1459,
+   1473,
+   1493,
+   1512,
+   1536
+  ],
+  "body": "Отойти от раструба к открытому сервисному люку.",
+  "proof": "Это сегодняшний город слышен через скобу. Герой получает ориентир возвращения даже после остановки записи.",
+  "cast": "Лев"
+ },
+ {
+  "kind": "system",
+  "id": "walk",
+  "title": "Ходить и осматривать",
+  "scene": "SYSTEMS",
+  "collection": "C.walk",
+  "actor": "Board.walk",
+  "action": "Read.walk",
+  "frames": [
+   1,
+   19,
+   33,
+   53,
+   72,
+   96
+  ],
+  "body": "Капсула 1.76 м, радиус 0.30 м; в текущем контроллере ход 4.5 м/с, бег 8.0 м/с; на точном осмотре целевая скорость 0.8; подъём ступени 0.20 м, уклон ходьбы до 35°. У ступеней выше порога разместить реальную лестницу.",
+  "proof": "От ориентира у воды ведут три маршрута: берег, жилая терраса, служебная галерея. Две видимые улики на одном перекрёстке проверяются в любом порядке.",
+  "cast": "Ходить и осматривать"
+ },
+ {
+  "kind": "system",
+  "id": "inspect",
+  "title": "Физическое свидетельство",
+  "scene": "SYSTEMS",
+  "collection": "C.inspect",
+  "actor": "Board.inspect",
+  "action": "Read.inspect",
+  "frames": [
+   97,
+   115,
+   129,
+   149,
+   168,
+   192
+  ],
+  "body": "На расстоянии до 1.8 м луч камеры пересекает зону предмета; 0.35 с устойчивого наблюдения признака. Повтор действия запускает ту же фазу.",
+  "proof": "Отправить один mark с ID, источником сцены и активным событием. Факты и реакция ограничены полем зрения.",
+  "cast": "Физическое свидетельство"
+ },
+ {
+  "kind": "system",
+  "id": "anchor",
+  "title": "Выведение дара",
+  "scene": "SYSTEMS",
+  "collection": "C.anchor",
+  "actor": "Board.anchor",
+  "action": "Read.anchor",
+  "frames": [
+   193,
+   211,
+   225,
+   245,
+   264,
+   288
+  ],
+  "body": "Нина у скобы; герой вдали; герой с пластиной у скобы. Игрок переставляет компоненты. В последнем опыте движется вторая стрелка. Заголовок «Якорь» появляется после опыта.",
+  "proof": "Записываем наблюдение AnchorTest. Только готовая серия и взведённый прибор позволяют намеренный вход.",
+  "cast": "Выведение дара"
+ },
+ {
+  "kind": "system",
+  "id": "dream_enter",
+  "title": "Вход и возврат",
+  "scene": "SYSTEMS",
+  "collection": "C.dream_enter",
+  "actor": "Board.dream_enter",
+  "action": "Read.dream_enter",
+  "frames": [
+   289,
+   307,
+   321,
+   341,
+   360,
+   384
+  ],
+  "body": "Привязать глобальную позицию, поворот и ID района. Проверить активный носитель и взведённый груз; понизить насечку только за принятый переход.",
+  "proof": "Герой видит одну точку съёма свидетеля. По возврату тот же предмет под той же ладонью. Вход в сон выдаёт только доступ к сцене.",
+  "cast": "Вход и возврат"
+ },
+ {
+  "kind": "system",
+  "id": "dream_route",
+  "title": "Мотив и вмешательство",
+  "scene": "SYSTEMS",
+  "collection": "C.dream_route",
+  "actor": "Board.dream_route",
+  "action": "Read.dream_route",
+  "frames": [
+   385,
+   403,
+   417,
+   437,
+   456,
+   480
+  ],
+  "body": "Чистое воспроизведение и распознанный мотив открывают смежный фрагмент через предмет. Вмешательство показывает локальный отклик и оставляет исходную минуту воспроизводимой.",
+  "proof": "Сюжетная улика требует всех отметок своей исходной сцены. Резервная сцена той же серии может дать тот же ключ.",
+  "cast": "Мотив и вмешательство"
+ },
+ {
+  "kind": "system",
+  "id": "time_check",
+  "title": "Датировка видения",
+  "scene": "SYSTEMS",
+  "collection": "C.time_check",
+  "actor": "Board.time_check",
+  "action": "Read.time_check",
+  "frames": [
+   481,
+   499,
+   513,
+   533,
+   552,
+   576
+  ],
+  "body": "Проверить в реальном городе оба признака UID карточки. Для прошлого сверить вещь с датированным слоем; для настоящего поймать нынешний сигнал у прибора; для возможного будущего дождаться обусловленного городского действия.",
+  "proof": "Запись переходит из «Без даты» в «Подтверждено» с текстом проверки. Допускается завершение игры с недатированной карточкой.",
+  "cast": "Датировка видения"
+ },
+ {
+  "kind": "system",
+  "id": "clock",
+  "title": "Три разных времени",
+  "scene": "SYSTEMS",
+  "collection": "C.clock",
+  "actor": "Board.clock",
+  "action": "Read.clock",
+  "frames": [
+   577,
+   595,
+   609,
+   629,
+   648,
+   672
+  ],
+  "body": "В исходной минуте t=0 первый испытательный удар, t=60 повтор на валике. Сценический монтаж сохраняет последовательность жестов. Цикл уровня воды 96 с задаёт быт и блики; главы продвигаются только ключами.",
+  "proof": "Прогулка приводит к изменениям работы людей и маршрутов внутри района. Во время осмотра и в меню время наблюдения стоит.",
+  "cast": "Три разных времени"
+ },
+ {
+  "kind": "system",
+  "id": "shadow_spawn",
+  "title": "Наблюдатель",
+  "scene": "SYSTEMS",
+  "collection": "C.shadow_spawn",
+  "actor": "Board.shadow_spawn",
+  "action": "Read.shadow_spawn",
+  "frames": [
+   673,
+   691,
+   705,
+   725,
+   744,
+   768
+  ],
+  "body": "Активировать только размеченную область под подтверждённым источником тени. В 18 снах watch наблюдает с боковой границы; в 6 threshold перекрывает проход. В городе разрешены учебная будка, релейная галерея, сухой люк.",
+  "proof": "След поворачивается за камерой с опозданием, шорох и кромка читаются одновременно. Поведение ограничено пятном и зоной видимости.",
+  "cast": "Наблюдатель"
+ },
+ {
+  "kind": "system",
+  "id": "shadow_light",
+  "title": "Рассеяние материалом",
+  "scene": "SYSTEMS",
+  "collection": "C.shadow_light",
+  "actor": "Board.shadow_light",
+  "action": "Read.shadow_light",
+  "frames": [
+   769,
+   787,
+   801,
+   821,
+   840,
+   864
+  ],
+  "body": "Довести второй фонарь до освещения кромки на 1.2 с либо перекрыть единственный проектор на 1.2 с. Механика использует явно размеченные лучи и окклюзию.",
+  "proof": "Силуэт складывается к источнику; проход и повторный осмотр доступны. За рассеяние лута и ключа нет.",
+  "cast": "Рассеяние материалом"
+ },
+ {
+  "kind": "system",
+  "id": "shadow_pulse",
+  "title": "Импульс Якоря",
+  "scene": "SYSTEMS",
+  "collection": "C.shadow_pulse",
+  "actor": "Board.shadow_pulse",
+  "action": "Read.shadow_pulse",
+  "frames": [
+   865,
+   883,
+   897,
+   917,
+   936,
+   960
+  ],
+  "body": "Видимая цель до 6 м. Зарядить 0.8 с, отпустить в окно 0.6 с, доступный режим 1.2 с. Визуальное кольцо и тон отмечают окно. Тренировка доступна повторно.",
+  "proof": "Попадание рассеивает пятно и освобождает путь; промах восстанавливает действие через 3 с.",
+  "cast": "Импульс Якоря"
+ },
+ {
+  "kind": "system",
+  "id": "overload",
+  "title": "Нагрузка",
+  "scene": "SYSTEMS",
+  "collection": "C.overload",
+  "actor": "Board.overload",
+  "action": "Read.overload",
+  "frames": [
+   961,
+   979,
+   993,
+   1013,
+   1032,
+   1056
+  ],
+  "body": "Замах 0.9 с; контакт +1 полоса; защита после попадания 2 с. За непрерывные 5 с в безопасном свете убрать одну полосу. Три полосы вызывают срыв.",
+  "proof": "Сон возвращает к скобе, в яви размыкается местная скоба, герой остаётся у её безопасной стороны. Завершённые свидетельства сохраняются.",
+  "cast": "Нагрузка"
+ },
+ {
+  "kind": "system",
+  "id": "civic",
+  "title": "Помощь в городе",
+  "scene": "SYSTEMS",
+  "collection": "C.civic",
+  "actor": "Board.civic",
+  "action": "Read.civic",
+  "frames": [
+   1057,
+   1075,
+   1089,
+   1109,
+   1128,
+   1152
+  ],
+  "body": "На посту позвать человека и лично различить ответ снизу. На лестнице опознать ступень, открыть рабочий засов и пропустить первую семью.",
+  "proof": "Оставить реального помощника и действующий обход в эпилоге. Без обоих действий седьмой контакт не замкнётся.",
+  "cast": "Помощь в городе"
+ },
+ {
+  "kind": "system",
+  "id": "final",
+  "title": "Репетиция и выбор",
+  "scene": "SYSTEMS",
+  "collection": "C.final",
+  "actor": "Board.final",
+  "action": "Read.final",
+  "frames": [
+   1153,
+   1171,
+   1185,
+   1205,
+   1224,
+   1248
+  ],
+  "body": "Печать останавливает часы, снятие двух тяг заливает лоток, ручное удержание поддерживает ход только при руке на контакте. После проверки валика вернуть предохранитель.",
+  "proof": "Один терминальный исход. В живом режиме при неполном условии человек у контакта/рейки объясняет недостающее по наблюдаемому признаку.",
+  "cast": "Репетиция и выбор"
+ },
+ {
+  "kind": "system",
+  "id": "save",
+  "title": "Очередь доказательств",
+  "scene": "SYSTEMS",
+  "collection": "C.save",
+  "actor": "Board.save",
+  "action": "Read.save",
+  "frames": [
+   1249,
+   1267,
+   1281,
+   1301,
+   1320,
+   1344
+  ],
+  "body": "Граф — AND групп с OR внутри. Сохранение двух поколений по разным файлам; проверка SHA256 и повтор порядка выдачи. Сохранять после последней метки и после передачи оттиска.",
+  "proof": "Чтение старшего валидного поколения. При потере обоих явно показать статус и предложить новую игру.",
+  "cast": "Очередь доказательств"
+ }
+]

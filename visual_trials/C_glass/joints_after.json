@@ -1,0 +1,98 @@
+{
+ "Bridge1_west_deck_to_seat": {
+  "gap_mm": -0.0,
+  "receiver": "30 Bridges | Bearing plate / cast support",
+  "point": [
+   -2.2983,
+   11.9776,
+   5.4124
+  ]
+ },
+ "Bridge1_east_deck_to_seat": {
+  "gap_mm": -0.0,
+  "receiver": "30 Bridges | Bearing plate / cast support",
+  "point": [
+   4.6617,
+   12.8824,
+   6.2128
+  ]
+ },
+ "Bridge2_west_deck_to_seat": {
+  "gap_mm": -0.0,
+  "receiver": "30 Bridges | Bearing plate / cast support",
+  "point": [
+   -1.9482,
+   21.5776,
+   7.3239
+  ]
+ },
+ "Bridge2_east_deck_to_seat": {
+  "gap_mm": -0.0,
+  "receiver": "30 Bridges | Bearing plate / cast support",
+  "point": [
+   5.0118,
+   22.4824,
+   6.7462
+  ]
+ },
+ "Flange1_to_masonry": {
+  "gap_mm": 0.0,
+  "receiver": "10 West / 3 | Installation seat / recessed dressed stone",
+  "point": [
+   -3.0397,
+   10.5807,
+   2.0733
+  ]
+ },
+ "Flange2_to_masonry": {
+  "gap_mm": -0.0,
+  "receiver": "10 West / 3 | Installation seat / recessed dressed stone",
+  "point": [
+   -3.0304,
+   10.3755,
+   2.7033
+  ]
+ },
+ "Flange3_to_masonry": {
+  "gap_mm": 0.0,
+  "receiver": "10 West / 3 | Installation seat / recessed dressed stone",
+  "point": [
+   -3.0235,
+   10.2207,
+   3.3333
+  ]
+ },
+ "Flange4_to_masonry": {
+  "gap_mm": -0.0,
+  "receiver": "10 West / 3 | Installation seat / recessed dressed stone",
+  "point": [
+   -3.0385,
+   10.5555,
+   3.9633
+  ]
+ },
+ "Vestibule_threshold_to_top_tread": {
+  "gap_mm": 6.0,
+  "point": [
+   2.18,
+   23.6,
+   2.3407
+  ]
+ },
+ "Oriel_sole_to_console": {
+  "gap_mm": 0.0,
+  "point": [
+   -2.7161,
+   9.3912,
+   3.5933
+  ]
+ },
+ "Eye_to_actual_walking_surface": {
+  "gap_mm": 1650.0,
+  "point": [
+   -0.3893,
+   -0.75,
+   1.5963
+  ]
+ }
+}

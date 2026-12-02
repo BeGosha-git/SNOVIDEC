@@ -1,0 +1,546 @@
+{
+  "source": "B_lantern",
+  "original_sha256": "3d600e7d9cc6e2b74bc44b4cf9d3b93743229d658ea7b0d12640ec93d214f338",
+  "original_objects": 4926,
+  "retained_objects": 4926,
+  "added_objects": 73,
+  "original_camera": {
+    "name": "01 · Улица · глаза 1,65 м",
+    "matrix_world": [
+      [
+        0.96486348,
+        -0.0219331,
+        -0.26183474,
+        -1.62604904
+      ],
+      [
+        -0.26275176,
+        -0.0805417,
+        -0.961496,
+        -5.3499999
+      ],
+      [
+        -3e-08,
+        0.99650991,
+        -0.08347471,
+        1.39120138
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens_mm": 23.0,
+    "sensor_width_mm": 36.0,
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "packed_images": 22,
+  "samples": 64,
+  "resolution": [
+    1440,
+    900
+  ],
+  "frames": {
+    "1": "de2f274933cb07bb97463b2f351bc59877393fe60b08d9a8d68076323a833fbf",
+    "25": "5c71427c68bdc04370609de7f369c88f1ad0de49482ccbf97381c674bf201eb1",
+    "49": "9ad3e0425d907b4f6174efc8f111de4bc31e67f512b61d69fa196b78f7b524ba",
+    "73": "80e2f5ff1012db8cc07f5526b356522d218494ba3c0052db5e56709bcea02f37"
+  },
+  "materials": {
+    "stone": [
+      "brick0",
+      "brick1",
+      "brick2"
+    ],
+    "gold": [
+      "bronze"
+    ],
+    "wood": [
+      "cedar",
+      "edgewood",
+      "wetwood"
+    ],
+    "copper": [
+      "copper"
+    ],
+    "paint": [
+      "ink"
+    ],
+    "iron": [
+      "iron",
+      "lead",
+      "oxide"
+    ],
+    "wall": [
+      "mortar",
+      "plaster",
+      "slateplaster"
+    ],
+    "road": [
+      "sett0",
+      "sett1",
+      "sett2",
+      "sett3"
+    ]
+  },
+  "signal": {
+    "signal": [
+      2.9509999752044678,
+      4.0,
+      0.9477932453155518
+    ],
+    "puddle": [
+      1.120210886001587,
+      0.26006221771240234,
+      0.05805070161819458
+    ],
+    "minimum_footing_embed_m": 0.03,
+    "puddle_faces": 365,
+    "puddle_object": "Одна лужа · память дежурного света",
+    "water_material": "04 · вода под сигнальной стойкой",
+    "camera_bounds_uv_bottom_left": [
+      0.571455180644989,
+      0.16588328778743744,
+      0.699694812297821,
+      0.19873231649398804
+    ],
+    "memory_weights": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "refinements": {
+    "salt_workshop": {
+      "applied": false
+    },
+    "geometry": {
+      "resurfaced_instances": {
+        "керамический край": 1216,
+        "литой металл": 37,
+        "ребристая оболочка фонаря": 15
+      },
+      "unique_profiles": 42,
+      "raw_faces_before": 75491,
+      "raw_faces_after": 313098,
+      "bevelled_facade_groups": 21
+    },
+    "surfaces": [
+      "brick0",
+      "brick1",
+      "brick2",
+      "bronze",
+      "cedar",
+      "copper",
+      "edgewood",
+      "indigo",
+      "iron",
+      "lead",
+      "mortar",
+      "ochre",
+      "oxide",
+      "paper",
+      "plaster",
+      "screen",
+      "sett0",
+      "sett1",
+      "sett2",
+      "sett3",
+      "silk",
+      "slateplaster",
+      "wetwood"
+    ],
+    "paving": {
+      "fitted_setts": 2094,
+      "broken_corners": 563,
+      "retained_floor_contacts": 3,
+      "stone_materials": [
+        "sett0",
+        "sett1",
+        "sett2",
+        "sett3"
+      ],
+      "lead_door_light": "Тёплый порог.006"
+    },
+    "quarry": {
+      "sett0": {
+        "scan": "rock_face_03",
+        "mapping": "individual stone",
+        "blocks": 774
+      },
+      "sett1": {
+        "scan": "rock_3",
+        "mapping": "individual stone",
+        "blocks": 366
+      },
+      "sett2": {
+        "scan": "rock_face_03",
+        "mapping": "individual stone",
+        "blocks": 577
+      },
+      "sett3": {
+        "scan": "rock_3",
+        "mapping": "individual stone",
+        "blocks": 377
+      }
+    },
+    "working_stores": [
+      {
+        "model": "wine_barrel_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          -2.1849,
+          0.75,
+          0.1122
+        ],
+        "uniform_scale": 0.964117,
+        "yaw_deg": 12,
+        "screen_uv": [
+          0.258,
+          0.271
+        ],
+        "nearest_edge_axis_m": 2.054,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              -2.3439,
+              0.5001,
+              0.0442
+            ],
+            "thickness_mm": 116.27,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -2.4318,
+              0.9136,
+              0.1003
+            ],
+            "thickness_mm": 24.39,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.9381,
+              0.5864,
+              0.0791
+            ],
+            "thickness_mm": 78.95,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -2.026,
+              0.9999,
+              0.1175
+            ],
+            "thickness_mm": 7.0,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            2.9509999752044678,
+            4.0,
+            0.9477932453155518
+          ],
+          "puddle_m": [
+            1.120210886001587,
+            0.26006221771240234,
+            0.05805070325732231
+          ],
+          "handwheel_m": [
+            2.872404098510742,
+            1.4852010011672974,
+            0.9723219871520996
+          ]
+        }
+      },
+      {
+        "model": "wooden_crate_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          -1.8197,
+          1.75,
+          0.1952
+        ],
+        "uniform_scale": 0.775501,
+        "yaw_deg": -16,
+        "screen_uv": [
+          0.304,
+          0.255
+        ],
+        "nearest_edge_axis_m": 2.129,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              -2.0235,
+              1.7127,
+              0.1767
+            ],
+            "thickness_mm": 25.78,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.9728,
+              1.8896,
+              0.0393
+            ],
+            "thickness_mm": 163.25,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.6667,
+              1.6104,
+              0.1702
+            ],
+            "thickness_mm": 32.34,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.616,
+              1.7873,
+              0.1827
+            ],
+            "thickness_mm": 19.78,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            2.9509999752044678,
+            4.0,
+            0.9477932453155518
+          ],
+          "puddle_m": [
+            1.120210886001587,
+            0.26006221771240234,
+            0.05805070325732231
+          ],
+          "handwheel_m": [
+            2.872404098510742,
+            1.4852010011672974,
+            0.9723219871520996
+          ]
+        }
+      },
+      {
+        "model": "wooden_crate_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          3.5157,
+          7.85,
+          0.3715
+        ],
+        "uniform_scale": 0.920907,
+        "yaw_deg": 23,
+        "screen_uv": [
+          0.568,
+          0.353
+        ],
+        "nearest_edge_axis_m": 1.897,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              3.3555,
+              7.6633,
+              0.3598
+            ],
+            "thickness_mm": 20.38,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.2701,
+              7.8644,
+              0.3676
+            ],
+            "thickness_mm": 12.57,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.7613,
+              7.8356,
+              0.3572
+            ],
+            "thickness_mm": 22.98,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.6759,
+              8.0367,
+              0.3663
+            ],
+            "thickness_mm": 13.9,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {
+            "protected_signal": 17
+          },
+          "signal_m": [
+            2.9509999752044678,
+            4.0,
+            0.9477932453155518
+          ],
+          "puddle_m": [
+            1.120210886001587,
+            0.26006221771240234,
+            0.05805070325732231
+          ],
+          "handwheel_m": [
+            2.872404098510742,
+            1.4852010011672974,
+            0.9723219871520996
+          ]
+        }
+      },
+      {
+        "model": "wine_barrel_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          2.9736,
+          9.65,
+          0.5165
+        ],
+        "uniform_scale": 0.837864,
+        "yaw_deg": -12,
+        "screen_uv": [
+          0.52,
+          0.385
+        ],
+        "nearest_edge_axis_m": 1.82,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              2.7591,
+              9.5078,
+              0.4299
+            ],
+            "thickness_mm": 128.63,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              2.8355,
+              9.8672,
+              0.4433
+            ],
+            "thickness_mm": 84.01,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.1117,
+              9.4328,
+              0.4291
+            ],
+            "thickness_mm": 127.2,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.1881,
+              9.7922,
+              0.5201
+            ],
+            "thickness_mm": 7.0,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            2.9509999752044678,
+            4.0,
+            0.9477932453155518
+          ],
+          "puddle_m": [
+            1.120210886001587,
+            0.26006221771240234,
+            0.05805070325732231
+          ],
+          "handwheel_m": [
+            2.872404098510742,
+            1.4852010011672974,
+            0.9723219871520996
+          ]
+        }
+      }
+    ]
+  },
+  "detail_camera": {
+    "name": "02 · Вскрытая насосная",
+    "matrix_world": [
+      [
+        0.57314146,
+        -0.08071627,
+        -0.81547153,
+        0.53387308
+      ],
+      [
+        -0.81945646,
+        -0.05645419,
+        -0.57035428,
+        0.94435722
+      ],
+      [
+        9e-08,
+        0.9951371,
+        -0.0984997,
+        1.7735914
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens_mm": 23.0,
+    "sensor_width_mm": 36.0,
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "detail_frame": 25
+}

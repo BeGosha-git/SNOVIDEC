@@ -1,0 +1,2910 @@
+{
+  "coordinates": "metres, Z-up, bottom-center; collection instance_offset=(0,0,0)",
+  "items": [
+    {
+      "id": "AS_ANVIL",
+      "name_ru": "наковальня",
+      "collection": "AS_ANVIL",
+      "category": "Слесарная",
+      "lod1": "AS_ANVIL__LOD1",
+      "triangles_base": 348,
+      "lod1_triangles": 208,
+      "dimensions_m": [
+        0.65,
+        0.4,
+        0.82
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_AWNING",
+      "name_ru": "навес",
+      "collection": "AS_AWNING",
+      "category": "Улица и фасад",
+      "lod1": "AS_AWNING__LOD1",
+      "triangles_base": 908,
+      "lod1_triangles": 232,
+      "dimensions_m": [
+        2.4,
+        1.25,
+        0.7
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_BARREL",
+      "name_ru": "бочка",
+      "collection": "AS_BARREL",
+      "category": "Причал",
+      "lod1": "AS_BARREL__LOD1",
+      "triangles_base": 3156,
+      "lod1_triangles": 1028,
+      "dimensions_m": [
+        0.58,
+        0.58,
+        0.86
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BASKET",
+      "name_ru": "корзина",
+      "collection": "AS_BASKET",
+      "category": "Дом и работа",
+      "lod1": "AS_BASKET__LOD1",
+      "triangles_base": 7536,
+      "lod1_triangles": 2000,
+      "dimensions_m": [
+        0.48,
+        0.35,
+        0.35
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BED_DOUBLE",
+      "name_ru": "двуспальная кровать",
+      "collection": "AS_BED_DOUBLE",
+      "category": "Дом и работа",
+      "lod1": "AS_BED_DOUBLE__LOD1",
+      "triangles_base": 1388,
+      "lod1_triangles": 596,
+      "dimensions_m": [
+        1.55,
+        2.05,
+        1.05
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BED_SINGLE",
+      "name_ru": "односпальная кровать",
+      "collection": "AS_BED_SINGLE",
+      "category": "Дом и работа",
+      "lod1": "AS_BED_SINGLE__LOD1",
+      "triangles_base": 900,
+      "lod1_triangles": 448,
+      "dimensions_m": [
+        0.9,
+        2.05,
+        0.7
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BELL_FRAME",
+      "name_ru": "рама колокола",
+      "collection": "AS_BELL_FRAME",
+      "category": "Улица и фасад",
+      "lod1": "AS_BELL_FRAME__LOD1",
+      "triangles_base": 1344,
+      "lod1_triangles": 420,
+      "dimensions_m": [
+        1.2,
+        0.75,
+        1.65
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BELL",
+      "name_ru": "колокол",
+      "collection": "AS_BELL",
+      "category": "Улица и фасад",
+      "lod1": "AS_BELL__LOD1",
+      "triangles_base": 1576,
+      "lod1_triangles": 536,
+      "dimensions_m": [
+        0.58,
+        0.58,
+        0.65
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Clapper": [
+          0.0,
+          0.0,
+          0.45999999999999996
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_BENCH",
+      "name_ru": "скамья",
+      "collection": "AS_BENCH",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 168,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.65,
+        0.54,
+        0.84
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BINDING_PRESS",
+      "name_ru": "переплётный пресс",
+      "collection": "AS_BINDING_PRESS",
+      "category": "Слесарная",
+      "lod1": "AS_BINDING_PRESS__LOD1",
+      "triangles_base": 244,
+      "lod1_triangles": 132,
+      "dimensions_m": [
+        0.55,
+        0.4,
+        0.64
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Screw": [
+          0.0,
+          0.0,
+          0.5243947858472998
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BLACKBOARD",
+      "name_ru": "классная доска",
+      "collection": "AS_BLACKBOARD",
+      "category": "Дом и работа",
+      "lod1": "AS_BLACKBOARD__LOD1",
+      "triangles_base": 124,
+      "lod1_triangles": 96,
+      "dimensions_m": [
+        1.8,
+        0.08,
+        1.1
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_CERAMIC",
+        "MAT_SLATE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BLANKET",
+      "name_ru": "одеяло",
+      "collection": "AS_BLANKET",
+      "category": "Дом и работа",
+      "lod1": "AS_BLANKET__LOD1",
+      "triangles_base": 804,
+      "lod1_triangles": 184,
+      "dimensions_m": [
+        1.35,
+        1.9,
+        0.045
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_BOILER",
+      "name_ru": "котёл",
+      "collection": "AS_BOILER",
+      "category": "Слесарная",
+      "lod1": "AS_BOILER__LOD1",
+      "triangles_base": 1552,
+      "lod1_triangles": 572,
+      "dimensions_m": [
+        1.5,
+        2.35,
+        2.05
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_BOLLARD",
+      "name_ru": "тумба причала",
+      "collection": "AS_BOLLARD",
+      "category": "Причал",
+      "lod1": "AS_BOLLARD__LOD1",
+      "triangles_base": 512,
+      "lod1_triangles": 292,
+      "dimensions_m": [
+        0.48,
+        0.4,
+        0.56
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_BOOKCASE",
+      "name_ru": "книжный шкаф",
+      "collection": "AS_BOOKCASE",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 204,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.0,
+        0.32,
+        1.9
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_BOOK",
+      "name_ru": "книга",
+      "collection": "AS_BOOK",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 120,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.16,
+        0.23,
+        0.035
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LEATHER",
+        "MAT_PAPER"
+      ]
+    },
+    {
+      "id": "AS_BOOTS",
+      "name_ru": "сапоги",
+      "collection": "AS_BOOTS",
+      "category": "Дом и работа",
+      "lod1": "AS_BOOTS__LOD1",
+      "triangles_base": 4720,
+      "lod1_triangles": 1352,
+      "dimensions_m": [
+        0.3,
+        0.28,
+        0.37
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LEATHER",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_BOTTLE",
+      "name_ru": "бутылка",
+      "collection": "AS_BOTTLE",
+      "category": "Дом и работа",
+      "lod1": "AS_BOTTLE__LOD1",
+      "triangles_base": 532,
+      "lod1_triangles": 266,
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.26
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_GLASS"
+      ]
+    },
+    {
+      "id": "AS_BOWL",
+      "name_ru": "миска",
+      "collection": "AS_BOWL",
+      "category": "Дом и работа",
+      "lod1": "AS_BOWL__LOD1",
+      "triangles_base": 860,
+      "lod1_triangles": 300,
+      "dimensions_m": [
+        0.23,
+        0.23,
+        0.09
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_CERAMIC"
+      ]
+    },
+    {
+      "id": "AS_BREAD_TRAY",
+      "name_ru": "лоток для хлеба",
+      "collection": "AS_BREAD_TRAY",
+      "category": "Дом и работа",
+      "lod1": "AS_BREAD_TRAY__LOD1",
+      "triangles_base": 1144,
+      "lod1_triangles": 360,
+      "dimensions_m": [
+        0.6,
+        0.38,
+        0.07
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_CASHBOX",
+      "name_ru": "денежная касса",
+      "collection": "AS_CASHBOX",
+      "category": "Дом и работа",
+      "lod1": "AS_CASHBOX__LOD1",
+      "triangles_base": 668,
+      "lod1_triangles": 276,
+      "dimensions_m": [
+        0.32,
+        0.22,
+        0.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Lid": [
+          0.0,
+          0.09432642487046633,
+          0.1422222222222222
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_CEILING_LAMP",
+      "name_ru": "потолочная лампа",
+      "collection": "AS_CEILING_LAMP",
+      "category": "Дом и работа",
+      "lod1": "AS_CEILING_LAMP__LOD1",
+      "triangles_base": 548,
+      "lod1_triangles": 268,
+      "dimensions_m": [
+        0.38,
+        0.38,
+        0.52
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_CHAIR",
+      "name_ru": "стул",
+      "collection": "AS_CHAIR",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 144,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.42,
+        0.46,
+        0.86
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_CHEST",
+      "name_ru": "сундук",
+      "collection": "AS_CHEST",
+      "category": "Дом и работа",
+      "lod1": "AS_CHEST__LOD1",
+      "triangles_base": 632,
+      "lod1_triangles": 240,
+      "dimensions_m": [
+        0.8,
+        0.45,
+        0.48
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Lid": [
+          0.0,
+          0.19294041450777202,
+          0.4436363636363636
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_CHIMNEY",
+      "name_ru": "дымовая труба",
+      "collection": "AS_CHIMNEY",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 300,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.76,
+        0.58,
+        1.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRICK_RED",
+        "MAT_COPPER",
+        "MAT_STONE_LIMESTONE"
+      ]
+    },
+    {
+      "id": "AS_CLOTHESPIN",
+      "name_ru": "прищепка",
+      "collection": "AS_CLOTHESPIN",
+      "category": "Дом и работа",
+      "lod1": "AS_CLOTHESPIN__LOD1",
+      "triangles_base": 548,
+      "lod1_triangles": 156,
+      "dimensions_m": [
+        0.08,
+        0.018,
+        0.023
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_COAT",
+      "name_ru": "пальто",
+      "collection": "AS_COAT",
+      "category": "Дом и работа",
+      "lod1": "AS_COAT__LOD1",
+      "triangles_base": 2612,
+      "lod1_triangles": 692,
+      "dimensions_m": [
+        0.54,
+        0.18,
+        1.05
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_CRATE",
+      "name_ru": "ящик",
+      "collection": "AS_CRATE",
+      "category": "Причал",
+      "lod1": null,
+      "triangles_base": 252,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.65,
+        0.45,
+        0.42
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_CUPBOARD",
+      "name_ru": "буфет",
+      "collection": "AS_CUPBOARD",
+      "category": "Дом и работа",
+      "lod1": "AS_CUPBOARD__LOD1",
+      "triangles_base": 1216,
+      "lod1_triangles": 536,
+      "dimensions_m": [
+        1.1,
+        0.48,
+        1.75
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Door_L": [
+          -0.5060000000000001,
+          -0.18127659574468086,
+          0.8305084745762712
+        ],
+        "Door_R": [
+          0.5060000000000001,
+          -0.18127659574468086,
+          0.8305084745762712
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_CUP",
+      "name_ru": "кружка",
+      "collection": "AS_CUP",
+      "category": "Дом и работа",
+      "lod1": "AS_CUP__LOD1",
+      "triangles_base": 428,
+      "lod1_triangles": 212,
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_CERAMIC"
+      ]
+    },
+    {
+      "id": "AS_CURTAIN",
+      "name_ru": "занавеска",
+      "collection": "AS_CURTAIN",
+      "category": "Дом и работа",
+      "lod1": "AS_CURTAIN__LOD1",
+      "triangles_base": 3424,
+      "lod1_triangles": 844,
+      "dimensions_m": [
+        1.25,
+        0.13,
+        1.7
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_DESK",
+      "name_ru": "письменный стол",
+      "collection": "AS_DESK",
+      "category": "Дом и работа",
+      "lod1": "AS_DESK__LOD1",
+      "triangles_base": 1108,
+      "lod1_triangles": 428,
+      "dimensions_m": [
+        1.2,
+        0.65,
+        0.76
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_DOOR_INTERIOR",
+      "name_ru": "межкомнатная дверь",
+      "collection": "AS_DOOR_INTERIOR",
+      "category": "Улица и фасад",
+      "lod1": "AS_DOOR_INTERIOR__LOD1",
+      "triangles_base": 260,
+      "lod1_triangles": 204,
+      "dimensions_m": [
+        0.9,
+        0.045,
+        2.05
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Leaf": [
+          -0.4595744680851064,
+          0.013518899674081498,
+          0.0
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_DOOR_IRON",
+      "name_ru": "железная дверь",
+      "collection": "AS_DOOR_IRON",
+      "category": "Улица и фасад",
+      "lod1": "AS_DOOR_IRON__LOD1",
+      "triangles_base": 4660,
+      "lod1_triangles": 1204,
+      "dimensions_m": [
+        1.02,
+        0.075,
+        2.1
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Leaf": [
+          -0.5208510638297873,
+          0.022531499456802495,
+          0.0
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_DOOR_MAIN",
+      "name_ru": "входная дверь",
+      "collection": "AS_DOOR_MAIN",
+      "category": "Улица и фасад",
+      "lod1": "AS_DOOR_MAIN__LOD1",
+      "triangles_base": 272,
+      "lod1_triangles": 216,
+      "dimensions_m": [
+        1.06,
+        0.07,
+        2.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Leaf": [
+          -0.5412765957446809,
+          0.021029399493015667,
+          0.0
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_DOWNPIPE",
+      "name_ru": "водосточная труба",
+      "collection": "AS_DOWNPIPE",
+      "category": "Слесарная",
+      "lod1": "AS_DOWNPIPE__LOD1",
+      "triangles_base": 1132,
+      "lod1_triangles": 316,
+      "dimensions_m": [
+        0.14,
+        0.14,
+        2.0
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_COPPER",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_DRAIN_GRATE",
+      "name_ru": "решётка стока",
+      "collection": "AS_DRAIN_GRATE",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 144,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.58,
+        0.36,
+        0.06
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_DRAWING_ROLL",
+      "name_ru": "свёрток чертежей",
+      "collection": "AS_DRAWING_ROLL",
+      "category": "Дом и работа",
+      "lod1": "AS_DRAWING_ROLL__LOD1",
+      "triangles_base": 2156,
+      "lod1_triangles": 936,
+      "dimensions_m": [
+        0.7,
+        0.14,
+        0.14
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_PAPER",
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_FINIAL",
+      "name_ru": "навершие",
+      "collection": "AS_FINIAL",
+      "category": "Улица и фасад",
+      "lod1": "AS_FINIAL__LOD1",
+      "triangles_base": 392,
+      "lod1_triangles": 196,
+      "dimensions_m": [
+        0.28,
+        0.28,
+        0.67
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_COPPER"
+      ]
+    },
+    {
+      "id": "AS_FISH_TRAY",
+      "name_ru": "рыбный лоток",
+      "collection": "AS_FISH_TRAY",
+      "category": "Причал",
+      "lod1": "AS_FISH_TRAY__LOD1",
+      "triangles_base": 1144,
+      "lod1_triangles": 360,
+      "dimensions_m": [
+        0.62,
+        0.38,
+        0.11
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_FLOUR_SACK",
+      "name_ru": "мешок муки",
+      "collection": "AS_FLOUR_SACK",
+      "category": "Дом и работа",
+      "lod1": "AS_FLOUR_SACK__LOD1",
+      "triangles_base": 888,
+      "lod1_triangles": 314,
+      "dimensions_m": [
+        0.45,
+        0.35,
+        0.7
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_GUTTER",
+      "name_ru": "желоб",
+      "collection": "AS_GUTTER",
+      "category": "Улица и фасад",
+      "lod1": "AS_GUTTER__LOD1",
+      "triangles_base": 134,
+      "lod1_triangles": 78,
+      "dimensions_m": [
+        2.0,
+        0.18,
+        0.12
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_COPPER"
+      ]
+    },
+    {
+      "id": "AS_HANDCART",
+      "name_ru": "ручная тележка",
+      "collection": "AS_HANDCART",
+      "category": "Причал",
+      "lod1": "AS_HANDCART__LOD1",
+      "triangles_base": 1876,
+      "lod1_triangles": 672,
+      "dimensions_m": [
+        0.85,
+        1.8,
+        0.95
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_HAT",
+      "name_ru": "шляпа",
+      "collection": "AS_HAT",
+      "category": "Дом и работа",
+      "lod1": "AS_HAT__LOD1",
+      "triangles_base": 776,
+      "lod1_triangles": 258,
+      "dimensions_m": [
+        0.35,
+        0.3,
+        0.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LEATHER",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_HOOK_RAIL",
+      "name_ru": "планка с крючками",
+      "collection": "AS_HOOK_RAIL",
+      "category": "Дом и работа",
+      "lod1": "AS_HOOK_RAIL__LOD1",
+      "triangles_base": 252,
+      "lod1_triangles": 124,
+      "dimensions_m": [
+        0.75,
+        0.13,
+        0.17
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_INKPOT",
+      "name_ru": "чернильница",
+      "collection": "AS_INKPOT",
+      "category": "Дом и работа",
+      "lod1": "AS_INKPOT__LOD1",
+      "triangles_base": 476,
+      "lod1_triangles": 238,
+      "dimensions_m": [
+        0.075,
+        0.075,
+        0.09
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_GLASS"
+      ]
+    },
+    {
+      "id": "AS_JAR",
+      "name_ru": "банка",
+      "collection": "AS_JAR",
+      "category": "Дом и работа",
+      "lod1": "AS_JAR__LOD1",
+      "triangles_base": 1000,
+      "lod1_triangles": 370,
+      "dimensions_m": [
+        0.13,
+        0.13,
+        0.2
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_KETTLE",
+      "name_ru": "чайник",
+      "collection": "AS_KETTLE",
+      "category": "Дом и работа",
+      "lod1": "AS_KETTLE__LOD1",
+      "triangles_base": 1284,
+      "lod1_triangles": 520,
+      "dimensions_m": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_LATRINE",
+      "name_ru": "унитаз",
+      "collection": "AS_LATRINE",
+      "category": "Дом и работа",
+      "lod1": "AS_LATRINE__LOD1",
+      "triangles_base": 968,
+      "lod1_triangles": 352,
+      "dimensions_m": [
+        0.5,
+        0.6,
+        0.48
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_CERAMIC",
+        "MAT_COPPER",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_LAUNDRY_LINE",
+      "name_ru": "бельевая верёвка",
+      "collection": "AS_LAUNDRY_LINE",
+      "category": "Причал",
+      "lod1": "AS_LAUNDRY_LINE__LOD1",
+      "triangles_base": 364,
+      "lod1_triangles": 204,
+      "dimensions_m": [
+        3.4,
+        0.035,
+        0.18
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_LAUNDRY_MANGLE",
+      "name_ru": "бельевые вальцы",
+      "collection": "AS_LAUNDRY_MANGLE",
+      "category": "Слесарная",
+      "lod1": "AS_LAUNDRY_MANGLE__LOD1",
+      "triangles_base": 1192,
+      "lod1_triangles": 492,
+      "dimensions_m": [
+        0.9,
+        0.65,
+        1.2
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Rollers": [
+          -0.040099009900990135,
+          0.0,
+          0.8121212121212121
+        ],
+        "Crank": [
+          0.3341584158415841,
+          0.0,
+          0.787878787878788
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON__05",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_LEDGER",
+      "name_ru": "учётная книга",
+      "collection": "AS_LEDGER",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 168,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.26,
+        0.34,
+        0.055
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LEATHER",
+        "MAT_LINEN",
+        "MAT_PAPER"
+      ]
+    },
+    {
+      "id": "AS_LINEN_BUNDLE",
+      "name_ru": "связка белья",
+      "collection": "AS_LINEN_BUNDLE",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 96,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.46,
+        0.34,
+        0.18
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_LOCK_GATE",
+      "name_ru": "створка шлюза",
+      "collection": "AS_LOCK_GATE",
+      "category": "Причал",
+      "lod1": "AS_LOCK_GATE__LOD1",
+      "triangles_base": 364,
+      "lod1_triangles": 252,
+      "dimensions_m": [
+        3.4,
+        0.48,
+        2.65
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Leaf": [
+          -1.7361702127659575,
+          0.05128654082148308,
+          0.0
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_LOOM",
+      "name_ru": "ткацкий станок",
+      "collection": "AS_LOOM",
+      "category": "Слесарная",
+      "lod1": "AS_LOOM__LOD1",
+      "triangles_base": 940,
+      "lod1_triangles": 492,
+      "dimensions_m": [
+        1.55,
+        1.3,
+        1.55
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_MARKET_STALL",
+      "name_ru": "рыночный прилавок",
+      "collection": "AS_MARKET_STALL",
+      "category": "Причал",
+      "lod1": null,
+      "triangles_base": 136,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        2.4,
+        1.6,
+        2.5
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_MATCHBOX",
+      "name_ru": "коробок спичек",
+      "collection": "AS_MATCHBOX",
+      "category": "Дом и работа",
+      "lod1": "AS_MATCHBOX__LOD1",
+      "triangles_base": 492,
+      "lod1_triangles": 240,
+      "dimensions_m": [
+        0.057,
+        0.036,
+        0.015
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_PAPER",
+        "MAT_SOOT"
+      ]
+    },
+    {
+      "id": "AS_MATTRESS",
+      "name_ru": "матрас",
+      "collection": "AS_MATTRESS",
+      "category": "Дом и работа",
+      "lod1": "AS_MATTRESS__LOD1",
+      "triangles_base": 3616,
+      "lod1_triangles": 844,
+      "dimensions_m": [
+        0.85,
+        1.91,
+        0.17
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LEATHER",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_MEDICAL_BED",
+      "name_ru": "больничная койка",
+      "collection": "AS_MEDICAL_BED",
+      "category": "Дом и работа",
+      "lod1": "AS_MEDICAL_BED__LOD1",
+      "triangles_base": 924,
+      "lod1_triangles": 408,
+      "dimensions_m": [
+        0.9,
+        2.03,
+        0.98
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_MEDICINE_CABINET",
+      "name_ru": "шкаф лекарств",
+      "collection": "AS_MEDICINE_CABINET",
+      "category": "Дом и работа",
+      "lod1": "AS_MEDICINE_CABINET__LOD1",
+      "triangles_base": 1228,
+      "lod1_triangles": 548,
+      "dimensions_m": [
+        0.9,
+        0.4,
+        1.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Door_L": [
+          -0.4246153846153847,
+          -0.14845938375350143,
+          0.8542372881355933
+        ],
+        "Door_R": [
+          0.4246153846153847,
+          -0.14845938375350143,
+          0.8542372881355933
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_MOORING_RING",
+      "name_ru": "швартовное кольцо",
+      "collection": "AS_MOORING_RING",
+      "category": "Причал",
+      "lod1": "AS_MOORING_RING__LOD1",
+      "triangles_base": 1060,
+      "lod1_triangles": 276,
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.28
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_NOTICEBOARD",
+      "name_ru": "доска объявлений",
+      "collection": "AS_NOTICEBOARD",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 108,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.08,
+        0.14,
+        0.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_PAPER",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_OIL_LAMP",
+      "name_ru": "масляная лампа",
+      "collection": "AS_OIL_LAMP",
+      "category": "Дом и работа",
+      "lod1": "AS_OIL_LAMP__LOD1",
+      "triangles_base": 1160,
+      "lod1_triangles": 446,
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.38
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_PAPER_STACK",
+      "name_ru": "стопка бумаг",
+      "collection": "AS_PAPER_STACK",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 168,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.21,
+        0.3,
+        0.025
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_PAPER"
+      ]
+    },
+    {
+      "id": "AS_PARCEL",
+      "name_ru": "посылка",
+      "collection": "AS_PARCEL",
+      "category": "Дом и работа",
+      "lod1": "AS_PARCEL__LOD1",
+      "triangles_base": 232,
+      "lod1_triangles": 120,
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.14
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_PAPER",
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_PICTURE",
+      "name_ru": "картина",
+      "collection": "AS_PICTURE",
+      "category": "Дом и работа",
+      "lod1": "AS_PICTURE__LOD1",
+      "triangles_base": 152,
+      "lod1_triangles": 128,
+      "dimensions_m": [
+        0.43,
+        0.055,
+        0.58
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_LINEN",
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_PILLOW",
+      "name_ru": "подушка",
+      "collection": "AS_PILLOW",
+      "category": "Дом и работа",
+      "lod1": "AS_PILLOW__LOD1",
+      "triangles_base": 964,
+      "lod1_triangles": 232,
+      "dimensions_m": [
+        0.57,
+        0.38,
+        0.13
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_PIPE_ELBOW",
+      "name_ru": "колено трубы",
+      "collection": "AS_PIPE_ELBOW",
+      "category": "Слесарная",
+      "lod1": "AS_PIPE_ELBOW__LOD1",
+      "triangles_base": 372,
+      "lod1_triangles": 180,
+      "dimensions_m": [
+        0.42,
+        0.42,
+        0.24
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_PIPE_STRAIGHT",
+      "name_ru": "звено трубы",
+      "collection": "AS_PIPE_STRAIGHT",
+      "category": "Слесарная",
+      "lod1": "AS_PIPE_STRAIGHT__LOD1",
+      "triangles_base": 608,
+      "lod1_triangles": 352,
+      "dimensions_m": [
+        1.5,
+        0.24,
+        0.24
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_PLANK_STACK",
+      "name_ru": "штабель досок",
+      "collection": "AS_PLANK_STACK",
+      "category": "Причал",
+      "lod1": null,
+      "triangles_base": 120,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.8,
+        0.6,
+        0.5
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_PLATE",
+      "name_ru": "тарелка",
+      "collection": "AS_PLATE",
+      "category": "Дом и работа",
+      "lod1": "AS_PLATE__LOD1",
+      "triangles_base": 860,
+      "lod1_triangles": 300,
+      "dimensions_m": [
+        0.25,
+        0.25,
+        0.035
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_CERAMIC"
+      ]
+    },
+    {
+      "id": "AS_PRESSURE_GAUGE",
+      "name_ru": "манометр",
+      "collection": "AS_PRESSURE_GAUGE",
+      "category": "Слесарная",
+      "lod1": "AS_PRESSURE_GAUGE__LOD1",
+      "triangles_base": 1356,
+      "lod1_triangles": 516,
+      "dimensions_m": [
+        0.18,
+        0.08,
+        0.23
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Needle": [
+          1.407280402273099e-05,
+          -0.03495996146688677,
+          0.12994350282485875
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_PAPER"
+      ]
+    },
+    {
+      "id": "AS_PUMP",
+      "name_ru": "насос",
+      "collection": "AS_PUMP",
+      "category": "Слесарная",
+      "lod1": "AS_PUMP__LOD1",
+      "triangles_base": 1108,
+      "lod1_triangles": 408,
+      "dimensions_m": [
+        1.6,
+        0.85,
+        1.5
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "DriveShaft": [
+          0.0,
+          0.19413580246913578,
+          0.7187500000000001
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON__05"
+      ]
+    },
+    {
+      "id": "AS_QUAY_CRANE",
+      "name_ru": "причальный кран",
+      "collection": "AS_QUAY_CRANE",
+      "category": "Причал",
+      "lod1": "AS_QUAY_CRANE__LOD1",
+      "triangles_base": 1148,
+      "lod1_triangles": 432,
+      "dimensions_m": [
+        5.5,
+        2.1,
+        5.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_QUILL",
+      "name_ru": "перо",
+      "collection": "AS_QUILL",
+      "category": "Дом и работа",
+      "lod1": "AS_QUILL__LOD1",
+      "triangles_base": 388,
+      "lod1_triangles": 360,
+      "dimensions_m": [
+        0.24,
+        0.035,
+        0.035
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN",
+        "MAT_PAPER"
+      ]
+    },
+    {
+      "id": "AS_RAILING",
+      "name_ru": "перило",
+      "collection": "AS_RAILING",
+      "category": "Улица и фасад",
+      "lod1": "AS_RAILING__LOD1",
+      "triangles_base": 296,
+      "lod1_triangles": 156,
+      "dimensions_m": [
+        1.8,
+        0.12,
+        1.05
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_RELAY_PANEL",
+      "name_ru": "релейный щит",
+      "collection": "AS_RELAY_PANEL",
+      "category": "Слесарная",
+      "lod1": "AS_RELAY_PANEL__LOD1",
+      "triangles_base": 192,
+      "lod1_triangles": 108,
+      "dimensions_m": [
+        0.8,
+        0.25,
+        1.2
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Lever": [
+          0.0,
+          -0.036171810309683375,
+          0.48
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_ROOF_HATCH",
+      "name_ru": "кровельный люк",
+      "collection": "AS_ROOF_HATCH",
+      "category": "Улица и фасад",
+      "lod1": "AS_ROOF_HATCH__LOD1",
+      "triangles_base": 72,
+      "lod1_triangles": 40,
+      "dimensions_m": [
+        0.86,
+        0.78,
+        0.15
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Leaf": [
+          0.0,
+          0.38551724137931037,
+          0.2775238627141256
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_ROOF_RIDGE",
+      "name_ru": "конёк крыши",
+      "collection": "AS_ROOF_RIDGE",
+      "category": "Улица и фасад",
+      "lod1": "AS_ROOF_RIDGE__LOD1",
+      "triangles_base": 1776,
+      "lod1_triangles": 416,
+      "dimensions_m": [
+        1.2,
+        0.32,
+        0.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER"
+      ]
+    },
+    {
+      "id": "AS_ROPE_COIL",
+      "name_ru": "бухта каната",
+      "collection": "AS_ROPE_COIL",
+      "category": "Причал",
+      "lod1": "AS_ROPE_COIL__LOD1",
+      "triangles_base": 1500,
+      "lod1_triangles": 748,
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_RUG",
+      "name_ru": "ковёр",
+      "collection": "AS_RUG",
+      "category": "Дом и работа",
+      "lod1": "AS_RUG__LOD1",
+      "triangles_base": 2468,
+      "lod1_triangles": 952,
+      "dimensions_m": [
+        0.82,
+        1.58,
+        0.018
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_SAW",
+      "name_ru": "пила",
+      "collection": "AS_SAW",
+      "category": "Слесарная",
+      "lod1": "AS_SAW__LOD1",
+      "triangles_base": 543,
+      "lod1_triangles": 151,
+      "dimensions_m": [
+        0.58,
+        0.035,
+        0.19
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_SCALES",
+      "name_ru": "весы",
+      "collection": "AS_SCALES",
+      "category": "Причал",
+      "lod1": "AS_SCALES__LOD1",
+      "triangles_base": 652,
+      "lod1_triangles": 316,
+      "dimensions_m": [
+        0.55,
+        0.25,
+        0.5
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "BalanceArm": [
+          0.0,
+          0.0,
+          0.479539641943734
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_ROPE"
+      ]
+    },
+    {
+      "id": "AS_SCHOOL_BENCH",
+      "name_ru": "парта",
+      "collection": "AS_SCHOOL_BENCH",
+      "category": "Дом и работа",
+      "lod1": "AS_SCHOOL_BENCH__LOD1",
+      "triangles_base": 288,
+      "lod1_triangles": 204,
+      "dimensions_m": [
+        1.2,
+        0.55,
+        0.7
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_SEWING_MACHINE",
+      "name_ru": "швейная машина",
+      "collection": "AS_SEWING_MACHINE",
+      "category": "Слесарная",
+      "lod1": "AS_SEWING_MACHINE__LOD1",
+      "triangles_base": 1132,
+      "lod1_triangles": 432,
+      "dimensions_m": [
+        0.46,
+        0.23,
+        0.34
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_SHEARS",
+      "name_ru": "ножницы",
+      "collection": "AS_SHEARS",
+      "category": "Слесарная",
+      "lod1": "AS_SHEARS__LOD1",
+      "triangles_base": 1124,
+      "lod1_triangles": 312,
+      "dimensions_m": [
+        0.24,
+        0.09,
+        0.02
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_SHELF",
+      "name_ru": "полка",
+      "collection": "AS_SHELF",
+      "category": "Дом и работа",
+      "lod1": "AS_SHELF__LOD1",
+      "triangles_base": 132,
+      "lod1_triangles": 68,
+      "dimensions_m": [
+        1.2,
+        0.38,
+        1.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_SHOE_LAST",
+      "name_ru": "сапожная колодка",
+      "collection": "AS_SHOE_LAST",
+      "category": "Дом и работа",
+      "lod1": "AS_SHOE_LAST__LOD1",
+      "triangles_base": 976,
+      "lod1_triangles": 244,
+      "dimensions_m": [
+        0.27,
+        0.1,
+        0.12
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_SHUTTER",
+      "name_ru": "ставня",
+      "collection": "AS_SHUTTER",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 192,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        0.48,
+        0.055,
+        1.3
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_SIGNAL_FLAG",
+      "name_ru": "сигнальный флаг",
+      "collection": "AS_SIGNAL_FLAG",
+      "category": "Улица и фасад",
+      "lod1": "AS_SIGNAL_FLAG__LOD1",
+      "triangles_base": 1380,
+      "lod1_triangles": 340,
+      "dimensions_m": [
+        0.76,
+        0.045,
+        0.52
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_LINEN",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_SIGNBOARD",
+      "name_ru": "вывеска",
+      "collection": "AS_SIGNBOARD",
+      "category": "Улица и фасад",
+      "lod1": "AS_SIGNBOARD__LOD1",
+      "triangles_base": 1164,
+      "lod1_triangles": 324,
+      "dimensions_m": [
+        0.84,
+        0.075,
+        0.38
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_SINK",
+      "name_ru": "раковина",
+      "collection": "AS_SINK",
+      "category": "Дом и работа",
+      "lod1": "AS_SINK__LOD1",
+      "triangles_base": 1496,
+      "lod1_triangles": 484,
+      "dimensions_m": [
+        0.7,
+        0.5,
+        0.85
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_CERAMIC",
+        "MAT_IRON",
+        "MAT_STONE_LIMESTONE"
+      ]
+    },
+    {
+      "id": "AS_SOAP",
+      "name_ru": "мыло",
+      "collection": "AS_SOAP",
+      "category": "Дом и работа",
+      "lod1": "AS_SOAP__LOD1",
+      "triangles_base": 224,
+      "lod1_triangles": 112,
+      "dimensions_m": [
+        0.095,
+        0.056,
+        0.034
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_TERRACOTTA"
+      ]
+    },
+    {
+      "id": "AS_STONE_STEP",
+      "name_ru": "ступень",
+      "collection": "AS_STONE_STEP",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 36,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.25,
+        0.33,
+        0.16
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_STONE_LIMESTONE",
+        "MAT_STONE_WET"
+      ]
+    },
+    {
+      "id": "AS_STOOL",
+      "name_ru": "табурет",
+      "collection": "AS_STOOL",
+      "category": "Дом и работа",
+      "lod1": "AS_STOOL__LOD1",
+      "triangles_base": 848,
+      "lod1_triangles": 288,
+      "dimensions_m": [
+        0.38,
+        0.38,
+        0.46
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_STOVE",
+      "name_ru": "печь",
+      "collection": "AS_STOVE",
+      "category": "Дом и работа",
+      "lod1": "AS_STOVE__LOD1",
+      "triangles_base": 200,
+      "lod1_triangles": 144,
+      "dimensions_m": [
+        0.65,
+        0.55,
+        0.9
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_SOOT"
+      ]
+    },
+    {
+      "id": "AS_STREET_LAMP",
+      "name_ru": "уличный фонарь",
+      "collection": "AS_STREET_LAMP",
+      "category": "Улица и фасад",
+      "lod1": "AS_STREET_LAMP__LOD1",
+      "triangles_base": 808,
+      "lod1_triangles": 398,
+      "dimensions_m": [
+        0.69,
+        0.48,
+        3.3
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_TABLE_DINING",
+      "name_ru": "обеденный стол",
+      "collection": "AS_TABLE_DINING",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 132,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.35,
+        0.8,
+        0.76
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_TABLE_KITCHEN",
+      "name_ru": "кухонный стол",
+      "collection": "AS_TABLE_KITCHEN",
+      "category": "Дом и работа",
+      "lod1": null,
+      "triangles_base": 144,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.2,
+        0.75,
+        0.76
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_TANK",
+      "name_ru": "бак",
+      "collection": "AS_TANK",
+      "category": "Слесарная",
+      "lod1": "AS_TANK__LOD1",
+      "triangles_base": 2076,
+      "lod1_triangles": 704,
+      "dimensions_m": [
+        2.0,
+        2.0,
+        2.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_TOWEL",
+      "name_ru": "полотенце",
+      "collection": "AS_TOWEL",
+      "category": "Дом и работа",
+      "lod1": "AS_TOWEL__LOD1",
+      "triangles_base": 1328,
+      "lod1_triangles": 316,
+      "dimensions_m": [
+        0.47,
+        0.04,
+        0.73
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_LINEN"
+      ]
+    },
+    {
+      "id": "AS_TREE",
+      "name_ru": "дерево двора",
+      "collection": "AS_TREE",
+      "category": "Улица и фасад",
+      "lod1": "AS_TREE__LOD1",
+      "triangles_base": 4248,
+      "lod1_triangles": 1136,
+      "dimensions_m": [
+        3.6,
+        3.3,
+        5.8
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_UMBRELLA_STAND",
+      "name_ru": "стойка зонтов",
+      "collection": "AS_UMBRELLA_STAND",
+      "category": "Дом и работа",
+      "lod1": "AS_UMBRELLA_STAND__LOD1",
+      "triangles_base": 928,
+      "lod1_triangles": 326,
+      "dimensions_m": [
+        0.31,
+        0.31,
+        0.62
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_VALVE",
+      "name_ru": "вентиль",
+      "collection": "AS_VALVE",
+      "category": "Слесарная",
+      "lod1": "AS_VALVE__LOD1",
+      "triangles_base": 1484,
+      "lod1_triangles": 472,
+      "dimensions_m": [
+        0.46,
+        0.34,
+        0.6
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Handwheel": [
+          0.0,
+          0.0,
+          0.5733788395904437
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON__05"
+      ]
+    },
+    {
+      "id": "AS_VISE",
+      "name_ru": "тиски",
+      "collection": "AS_VISE",
+      "category": "Слесарная",
+      "lod1": "AS_VISE__LOD1",
+      "triangles_base": 176,
+      "lod1_triangles": 120,
+      "dimensions_m": [
+        0.32,
+        0.18,
+        0.2
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "SlidingJaw": [
+          0.05158469945355191,
+          0.0,
+          0.09185185185185185
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_WALL_CLOCK",
+      "name_ru": "настенные часы",
+      "collection": "AS_WALL_CLOCK",
+      "category": "Дом и работа",
+      "lod1": "AS_WALL_CLOCK__LOD1",
+      "triangles_base": 1356,
+      "lod1_triangles": 516,
+      "dimensions_m": [
+        0.34,
+        0.11,
+        0.42
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Needle": [
+          2.6581963154047425e-05,
+          -0.04141169652219182,
+          0.21000000000000002
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_PAPER",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_WALL_LAMP",
+      "name_ru": "бра",
+      "collection": "AS_WALL_LAMP",
+      "category": "Улица и фасад",
+      "lod1": "AS_WALL_LAMP__LOD1",
+      "triangles_base": 524,
+      "lod1_triangles": 254,
+      "dimensions_m": [
+        0.24,
+        0.39,
+        0.47
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_WALL_MIRROR",
+      "name_ru": "зеркало",
+      "collection": "AS_WALL_MIRROR",
+      "category": "Дом и работа",
+      "lod1": "AS_WALL_MIRROR__LOD1",
+      "triangles_base": 152,
+      "lod1_triangles": 128,
+      "dimensions_m": [
+        0.49,
+        0.055,
+        0.69
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_GLASS",
+        "MAT_ROPE",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_WARDROBE",
+      "name_ru": "гардероб",
+      "collection": "AS_WARDROBE",
+      "category": "Дом и работа",
+      "lod1": "AS_WARDROBE__LOD1",
+      "triangles_base": 1244,
+      "lod1_triangles": 536,
+      "dimensions_m": [
+        1.3,
+        0.55,
+        1.95
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "Door_L": [
+          -0.6133333333333334,
+          -0.20413165266106445,
+          0.9254237288135594
+        ],
+        "Door_R": [
+          0.6133333333333334,
+          -0.20413165266106445,
+          0.9254237288135594
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_WASHBASIN",
+      "name_ru": "таз",
+      "collection": "AS_WASHBASIN",
+      "category": "Дом и работа",
+      "lod1": "AS_WASHBASIN__LOD1",
+      "triangles_base": 1384,
+      "lod1_triangles": 432,
+      "dimensions_m": [
+        0.45,
+        0.45,
+        0.18
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_WATER_SPOUT",
+      "name_ru": "водоразбор",
+      "collection": "AS_WATER_SPOUT",
+      "category": "Улица и фасад",
+      "lod1": "AS_WATER_SPOUT__LOD1",
+      "triangles_base": 284,
+      "lod1_triangles": 176,
+      "dimensions_m": [
+        0.22,
+        0.37,
+        0.28
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_BRASS",
+        "MAT_COPPER",
+        "MAT_IRON"
+      ]
+    },
+    {
+      "id": "AS_WAX_RECORDER",
+      "name_ru": "восковой регистратор",
+      "collection": "AS_WAX_RECORDER",
+      "category": "Слесарная",
+      "lod1": "AS_WAX_RECORDER__LOD1",
+      "triangles_base": 280,
+      "lod1_triangles": 148,
+      "dimensions_m": [
+        0.49,
+        0.27,
+        0.25
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {
+        "WaxCylinder": [
+          -0.029196891191709855,
+          0.04600894575235184,
+          0.0900014066829414
+        ]
+      },
+      "materials": [
+        "MAT_BRASS",
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    },
+    {
+      "id": "AS_WINDOW_FRAME",
+      "name_ru": "оконная рама",
+      "collection": "AS_WINDOW_FRAME",
+      "category": "Улица и фасад",
+      "lod1": null,
+      "triangles_base": 108,
+      "lod1_triangles": null,
+      "dimensions_m": [
+        1.03,
+        0.13,
+        1.41
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_GLASS",
+        "MAT_STONE_LIMESTONE",
+        "MAT_WOOD_DARK",
+        "MAT_WOOD_PAINTED"
+      ]
+    },
+    {
+      "id": "AS_WORKBENCH",
+      "name_ru": "верстак",
+      "collection": "AS_WORKBENCH",
+      "category": "Слесарная",
+      "lod1": "AS_WORKBENCH__LOD1",
+      "triangles_base": 2308,
+      "lod1_triangles": 684,
+      "dimensions_m": [
+        1.8,
+        0.75,
+        0.88
+      ],
+      "pivot_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "moving_parts": {},
+      "materials": [
+        "MAT_IRON",
+        "MAT_WOOD_DARK"
+      ]
+    }
+  ]
+}

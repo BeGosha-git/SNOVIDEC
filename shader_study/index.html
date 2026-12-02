@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лестница у канала · Проверка материалов Меридиана</title>
+<style>
+:root{color-scheme:dark;--bg:#192622;--fg:#eee7d4;--muted:#bec6b7;--gold:#e1bd74;--rule:#506057}*{box-sizing:border-box}html{background:var(--bg);color:var(--fg);font:16px/1.53 system-ui,Arial,sans-serif}
+body{max-width:1440px;margin:0 auto;padding:28px clamp(18px,4vw,64px) 52px}a{color:var(--gold);text-underline-offset:4px}a:hover{color:#ffe4a8}a:focus-visible{outline:3px solid #ffe4a8;outline-offset:5px}
+nav,footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{border-bottom:1px solid var(--rule);padding-bottom:16px;font-size:.9rem}header{margin:32px 0 22px}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:500;line-height:1.15;margin:0}h1{font-size:clamp(2.2rem,5vw,4.5rem)}h2{font-size:clamp(1.7rem,3vw,2.6rem)}h3{font-size:clamp(1.25rem,2.3vw,1.75rem)}p{color:var(--muted);margin:.65rem 0;max-width:77ch}
+.grid,.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}figure{margin:0;min-width:0}figure>a{display:block}img{width:100%;height:auto;display:block}figcaption{margin-top:10px}figcaption small{display:block;color:var(--gold);font-variant-numeric:tabular-nums;margin-bottom:4px}figcaption p{font-size:.94rem;margin:.45rem 0}
+#water{border-top:1px solid var(--rule);margin-top:46px;padding-top:30px}.proof{max-width:920px;margin-top:18px}.proof img{aspect-ratio:246/119}.proof figcaption{font-size:.92rem;color:var(--muted)}footer{border-top:1px solid var(--rule);padding-top:20px;margin-top:38px;font-size:.9rem}
+@media(max-width:700px){body{padding-top:18px}.grid{grid-template-columns:1fr;gap:24px}.proof{gap:10px}.proof figcaption{font-size:.8rem}}
+</style></head>
+<body>
+<nav aria-label="Навигация"><a href="../visual_trials/looks/index.html">← Три улицы и двенадцать сочетаний</a><a href="Meridian_Shader_Study.blend">Сцена Blender</a></nav>
+<main><header><h1>Лестница у канала</h1><p>Четыре состояния одной камеры. Смотрите на косяк слева, стеклянный павильон справа и отражение маховика перед первой ступенью. Каждый кадр открывается в исходном размере.</p></header>
+<section class="grid" aria-label="Четыре варианта материалов">
+<figure><a href="01.png"><img src="01.png" width="1024" height="1024" alt="Влажная серая мостовая, деревянные ворота и позеленевшая рама павильона"></a><figcaption><small>Кадр 1</small><h3>Патина памяти</h3><p>На тёмной древесине видны петли, на сколах рамы открывается металл. Цвет мостовой остаётся холоднее света из павильона.</p></figcaption></figure>
+<figure><a href="02.png"><img src="02.png" width="1024" height="1024" alt="Тот же лестничный проход с диагональной штриховкой под аркой и вокруг трубы"></a><figcaption><small>Кадр 25</small><h3>Уголь и латунь</h3><p>Штрих уплотняется под аркой и на теневой стороне трубы. Чистые участки лампы и неба сохраняют свет.</p></figcaption></figure>
+<figure><a href="03.png"><img src="03.png" width="1024" height="1024" loading="lazy" alt="Павильон с более насыщенной бирюзовой эмалью на фоне тёплой кирпичной стены"></a><figcaption><small>Кадр 49</small><h3>Эмалевый город</h3><p>Бирюзовая краска сильнее всего видна на передней стойке и дугах крыши. Тёплый камень помогает сравнить насыщенность эмали.</p></figcaption></figure>
+<figure><a href="04.png"><img src="04.png" width="1024" height="1024" loading="lazy" alt="Холодная лестница с изменившимся направлением спиц в отражении лужи"></a><figcaption><small>Кадр 73</small><h3>Стеклянная минута</h3><p>Настоящий маховик остаётся неподвижен. Спицы в луже перед крыльцом показывают его прежнее положение.</p></figcaption></figure>
+</section>
+<section id="water"><h2>Что помнит лужа</h2><p>Один участок 73-го кадра пересчитан дважды. В первом изображении вода отражает действующий маховик. Во втором она удерживает положение с поворотом на 99°. Сопоставьте светлую метку возле правого края колеса.</p>
+<div class="proof"><figure><a href="puddle_current.png"><img src="puddle_current.png" width="246" height="119" loading="lazy" alt="Отражение текущего положения спиц"></a><figcaption>Текущее положение</figcaption></figure><figure><a href="puddle_memory.png"><img src="puddle_memory.png" width="246" height="119" loading="lazy" alt="Прежний поворот спиц в той же луже"></a><figcaption>Удержанное отражение</figcaption></figure></div></section>
+</main><footer><a href="README.md">Кадры и устройство эффекта</a><a href="verification.json">Результат проверки</a></footer></body></html>
+

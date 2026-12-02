@@ -1,0 +1,96 @@
+{
+  "blender": "5.3.0",
+  "trials": {
+    "A_salt": {
+      "blend_sha256": "0afe52cbb687a655ac2eeca9b58bc39e9cb0b7afffbe55785a46a0feba08e912",
+      "resolution": {
+        "street": [
+          1440,
+          900
+        ],
+        "detail": [
+          1440,
+          900
+        ]
+      },
+      "materials": 30,
+      "cameras": 2,
+      "evaluated_geometry_instances": 220,
+      "unique_evaluated_triangles": 1555042,
+      "visible_evaluated_triangles": 1555042,
+      "packed_images": 18,
+      "external_libraries": 0,
+      "eye_height_above_actual_mesh_m": 1.6519,
+      "walk_corridor": {
+        "sample_length_m": 18,
+        "strip_width_m": 0.68,
+        "supported": 111,
+        "expected": 111,
+        "missing_ground": [],
+        "overhead_contacts": [],
+        "largest_half_metre_height_change_m": 0.155
+      }
+    },
+    "B_lantern": {
+      "blend_sha256": "3d600e7d9cc6e2b74bc44b4cf9d3b93743229d658ea7b0d12640ec93d214f338",
+      "resolution": {
+        "street": [
+          1440,
+          900
+        ],
+        "detail": [
+          1440,
+          900
+        ]
+      },
+      "materials": 38,
+      "cameras": 2,
+      "evaluated_geometry_instances": 4883,
+      "unique_evaluated_triangles": 898172,
+      "visible_evaluated_triangles": 1578432,
+      "packed_images": 0,
+      "external_libraries": 0,
+      "eye_height_above_actual_mesh_m": 1.65,
+      "walk_corridor": {
+        "sample_length_m": 18,
+        "strip_width_m": 0.68,
+        "supported": 111,
+        "expected": 111,
+        "missing_ground": [],
+        "overhead_contacts": [],
+        "largest_half_metre_height_change_m": 0.199
+      }
+    },
+    "C_glass": {
+      "blend_sha256": "00eee8118458f0eaebe6de53f21b5d7038efaafca3a5694a8476dbc3c77bfba7",
+      "resolution": {
+        "street": [
+          1504,
+          940
+        ],
+        "detail": [
+          1504,
+          940
+        ]
+      },
+      "materials": 46,
+      "cameras": 2,
+      "evaluated_geometry_instances": 396,
+      "unique_evaluated_triangles": 826864,
+      "visible_evaluated_triangles": 826864,
+      "packed_images": 0,
+      "external_libraries": 0,
+      "eye_height_above_actual_mesh_m": 1.65,
+      "walk_corridor": {
+        "sample_length_m": 18,
+        "strip_width_m": 0.68,
+        "supported": 111,
+        "expected": 111,
+        "missing_ground": [],
+        "overhead_contacts": [],
+        "largest_half_metre_height_change_m": 0.103
+      }
+    }
+  },
+  "status": "passed"
+}

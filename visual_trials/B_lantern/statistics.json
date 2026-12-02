@@ -1,0 +1,12 @@
+{
+  "seed": 180921,
+  "blender": "5.3.0",
+  "linked_tiles": 4526,
+  "lanterns": 37,
+  "intact_workshops": 15,
+  "pipe_runs": 6,
+  "unions": 40,
+  "evaluated_mesh_triangles": 1336200,
+  "distinct_mesh_datablocks": 312,
+  "objects": 4926
+}

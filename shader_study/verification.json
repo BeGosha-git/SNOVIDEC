@@ -1,0 +1,94 @@
+{
+  "blender": "5.3.0",
+  "scene": "Меридиан · четыре состояния одной улицы",
+  "camera": "Камера с порога",
+  "lens_mm": 27.0,
+  "blend_sha256": "32fa8a4eb5469581defb320a2a79567b39f3b58aa46b76857b9000ba64065e9b",
+  "file_images": 31,
+  "packed_images": 31,
+  "unpacked_images": [],
+  "external_blend_libraries": [],
+  "memory": {
+    "surface": "02 · Единственная лужа минуты · memory",
+    "material": "04 · Лужа, удерживающая отражение",
+    "image_packed": true,
+    "exr_sha256": "4efbc3fff439a1aa606060279168f1ff43d2377bd62aea2672af16b4c26afd08",
+    "wheel_history_angle_degrees": 99,
+    "node_projection": "Window",
+    "ray_mask": "Is Camera Ray",
+    "marker_count": 4
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "file": "01.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sha256": "9a7f63a026365978861d303bba31246a1faaa53d5a93f1d06d81f1f700f241e0"
+    },
+    {
+      "frame": 25,
+      "file": "02.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sha256": "9f53fdf9cfb8d537bc61e904694bd8dceec853f9678822ea6cbacf8d2235d69e"
+    },
+    {
+      "frame": 49,
+      "file": "03.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sha256": "6ff4f05079ab2cf2e9ba99f6b6eb167025faadb270ee7734d1a81fed6883844e"
+    },
+    {
+      "frame": 73,
+      "file": "04.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sha256": "dba69f20fc6460b21b77bf0e04979d15425cfb6da6b8d49fdef69f18b93ca3e7"
+    }
+  ],
+  "memory_factors": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "camera_identical_at_all_four_frames": true,
+  "live_wheel_identical_at_all_four_frames": true,
+  "roi": {
+    "xyxy_bottom_left": [
+      660,
+      8,
+      906,
+      127
+    ],
+    "pixels": [
+      246,
+      119
+    ],
+    "device": "CPU",
+    "samples": 64,
+    "frame": 73,
+    "common_random_seed": 73,
+    "light_tree": false,
+    "camera_emitter_sampling": "NONE in both ROI renders",
+    "loaded_png_channel_delta_threshold": 0.012,
+    "inside_tested": 15828,
+    "outside_tested": 10701,
+    "inside_changed": 9763,
+    "outside_changed": 0,
+    "outside_max_delta": 0.003921568393707275,
+    "inside_peak_delta": 0.6039215922355652,
+    "current": "puddle_current.png",
+    "held": "puddle_memory.png"
+  }
+}

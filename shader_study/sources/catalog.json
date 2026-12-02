@@ -1,0 +1,240 @@
+[
+  {
+    "asset": "cobblestone_floor_08",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "dimensions_cm": [
+      2000,
+      2000
+    ],
+    "files": {
+      "color.jpg": "9aaf7db7f660f03d0c5c129c11e83caa828fb8bca63f8cd5154d450ffc4c340f",
+      "normal.jpg": "42dd5fc2da4a858f9c076c9ac5002857a1c064f8f4c4ffb12fafecffb84e96cc",
+      "rough.jpg": "3bc645ec45543c704fe1042f7b81f9bad4f88a8567760c4898c82bc2a134e093"
+    }
+  },
+  {
+    "asset": "castle_brick_02_white",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "dimensions_cm": [
+      2500,
+      2500
+    ],
+    "files": {
+      "color.jpg": "d2dcdd2130431ac3cec496ca6e00006fb42f8207a107be3a73c7258c075585d8",
+      "normal.jpg": "a69aabd1dd4bdbdb42379e23a8b508182cb5db94af5deab810a3c7fb803f5512",
+      "rough.jpg": "379bb2e7678006803095b6ff9f6c0261148a737e6e983afd11c3b907d812c0b9"
+    }
+  },
+  {
+    "asset": "plaster_stone_wall_02",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_cm": [
+      2119.999885559082,
+      2119.999885559082
+    ],
+    "files": {
+      "color.jpg": "b938c553be7e23234f2838c41b4e8b4497271a66185abad1ec4ab413dfc4ba98",
+      "normal.jpg": "adf2b8004209e3c6a1d1250e3c96dadd5c25c008bedb0203b6842ee517a039c8",
+      "rough.jpg": "b3dce03b8caaa51fda369e005505a8ec13dcc409b7cecbb8068f684da9c603c0"
+    }
+  },
+  {
+    "asset": "rusty_metal_03",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "dimensions_cm": [
+      1350.0001430511475,
+      1350.0001430511475
+    ],
+    "files": {
+      "color.jpg": "7bd898b6218ab9fb9ddbe07fa7706efb761552252f3e0dc78798b03fef2b2fa2",
+      "normal.jpg": "3b4074ac7b6d9c489abcafd2dababfeedd9dc4b8d2d1156d48de4aee3f186543",
+      "rough.jpg": "25d7b615597d593a1fe4a037b75f5f6f709aae8245d9aa92a93d5a9a170ddad4"
+    }
+  },
+  {
+    "asset": "weathered_planks",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "dimensions_cm": [
+      2000,
+      2000
+    ],
+    "files": {
+      "color.jpg": "e763f1257acdfdbb31764c9ec9d480fd4efa5cc008f8b63d73a916d53d938942",
+      "normal.jpg": "d851c42bb0dbcf21012e9ca1ac308b04bc9071a4e87118ccd79eec762fd030dc",
+      "rough.jpg": "964c154545e1ac4e1cb4b2ba60960a1effa2c56c31a2c300bf78fcc499b17c52"
+    }
+  },
+  {
+    "asset": "large_castle_door",
+    "role": "model",
+    "resolution": "1k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Tina"
+    ],
+    "dimensions_cm": [
+      2012.115716934204,
+      338.9068990945816,
+      2964.752435684204
+    ],
+    "files": {
+      "large_castle_door_1k.gltf": "e43e0a7bf56cb4f37402a133ae8bed3a010120362ef1a52ff4e59b0d83b2d656",
+      "large_castle_door.bin": "7db2eb9d2b81207a30c849ba5de0f2c25085add88e437bc69764ce792758ff76",
+      "textures/large_castle_door_nor_gl_1k.jpg": "297929524f3a2e6634543ec1c6f0278369d3649a2eba888fa3bf9caf72ab2af1",
+      "textures/large_castle_door_arm_1k.jpg": "2b1e832840d7393ac8a4d058630f8a8378254ad56f6601da08f1135851861955",
+      "textures/large_castle_door_diff_1k.jpg": "06b9640df9702ceee23cfd042e858ca03b8c68818a691c55d4ea2a65258db97a"
+    }
+  },
+  {
+    "asset": "wine_barrel_01",
+    "role": "model",
+    "resolution": "1k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "dimensions_cm": [
+      741.9015169143677,
+      756.035715341568,
+      871.2633550167084
+    ],
+    "files": {
+      "wine_barrel_01_1k.gltf": "503d3339677217c3241a3cdbc1c803ed1eb82d1a48f51436d1545ec5745ae8d8",
+      "wine_barrel_01.bin": "d827c31afed824b923ea9168462c93ab3ad3a88c4a68b155bd35efb1a02cbf00",
+      "textures/wine_barrel_01_diff_1k.jpg": "6bea25b4fadda0636b6b7e46e0cc15153eda21ef62c823d5ee2e06a5a7589214",
+      "textures/wine_barrel_01_arm_1k.jpg": "be658e1389dbe8669e847b8fc7df8affdce46d6582f01ac701555b6446a40b9d",
+      "textures/wine_barrel_01_nor_gl_1k.jpg": "86cdb0729b44d1687c75d895e6d0ef650f7580d70f3bcb52bce6fedc5fd79b6f"
+    }
+  },
+  {
+    "asset": "industrial_wall_sconce",
+    "role": "model",
+    "resolution": "1k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "dimensions_cm": [
+      150.348000228405,
+      251.5759002417326,
+      341.7818397283554
+    ],
+    "files": {
+      "industrial_wall_sconce_1k.gltf": "d36361a9163c9543546f17de223de27db53423ea6aa905b75609142f45af2893",
+      "textures/industrial_wall_sconce_nor_gl_1k.jpg": "5f5e1f2c6028af264fdfcc55d34599a30bf74d8d4828eec10c4fdafb693d83e9",
+      "textures/industrial_wall_sconce_diff_1k.jpg": "756fbb7af2d61a092f923804f0f5cf9ef111a38fa5c85a732cc54388c7dcfc77",
+      "textures/industrial_wall_sconce_arm_1k.jpg": "75e1b42f50fda1570955eb40b60089e7857283914584ac71ac8d5155a29d31df",
+      "textures/industrial_wall_sconce_bulb_diff_1k.jpg": "638dfdf1eaa394c7e300c46b9297769669604b98229882130c33b2d7d610ff9c",
+      "industrial_wall_sconce.bin": "4e015509aa8c1ecfdac50b6cf24336c996dedb2a254f360c20a397cc2b39dc57"
+    }
+  },
+  {
+    "asset": "wooden_crate_01",
+    "role": "model",
+    "resolution": "1k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "dimensions_cm": [
+      825.2729177474976,
+      408.9537411928177,
+      349.6182831004262
+    ],
+    "files": {
+      "wooden_crate_01_1k.gltf": "fd9c6073acfc671e12b64666053f2805ae33aff5d3dbbcfe5c97c08c06644927",
+      "textures/wooden_crate_01_diff_1k.jpg": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "textures/wooden_crate_01_nor_gl_1k.jpg": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "wooden_crate_01.bin": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e",
+      "textures/wooden_crate_01_arm_1k.jpg": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679"
+    }
+  },
+  {
+    "asset": "kloofendal_overcast",
+    "role": "sky",
+    "resolution": "1k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Greg Zaal"
+    ],
+    "dimensions_cm": null,
+    "files": {
+      "sky.hdr": "9b3f50a2c958ab7dc9c14562905f639de6cd74eb8a0af0d129650b2a6444a021"
+    }
+  },
+  {
+    "asset": "rock_face_03",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "dimensions_cm": [
+      2699.9995708465576,
+      2699.9995708465576
+    ],
+    "files": {
+      "color.jpg": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece",
+      "rough.jpg": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301",
+      "height.jpg": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+    }
+  },
+  {
+    "asset": "rock_3",
+    "role": "texture",
+    "resolution": "2k",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "dimensions_cm": [
+      1500,
+      1500
+    ],
+    "files": {
+      "color.jpg": "2e7d3905a272ac7a83b0011e8d453909a6a69bb020bfa99ea1e203c9f7d549df",
+      "rough.jpg": "6e99d48bd19758e3bc7d008165fa14804da6c7a2a5f654f42a5b277198873c3a",
+      "height.jpg": "446022b51bb0e887d9ad97d9b6c3d309998280a3276cb68610ebab648313cb76"
+    }
+  }
+]

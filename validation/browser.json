@@ -1,0 +1,276 @@
+{
+  "browser": "Chrome/155.0.8059.85",
+  "protocol": "1.3",
+  "transport": "local CDP WebSocket; pages opened via file:",
+  "checks": {
+    "address_atlas": {
+      "building": "B00002",
+      "result": "B00002 · Лестница Клепальщиков, 2 · слесарная мастерская",
+      "opened": "design/addresses/B00002.json"
+    },
+    "story_graph": {
+      "visible_nodes": {
+        "EndSeal": 24,
+        "EndRelease": 24,
+        "EndHold": 32,
+        "all": 36
+      },
+      "detail_anchor": "#ev-EndHold"
+    },
+    "three_streets": {
+      "checked_after_and_before": [
+        "A/street",
+        "B/street",
+        "C/street",
+        "A/detail",
+        "B/detail",
+        "C/detail"
+      ],
+      "comparison_enabled_then_disabled": true,
+      "keyboard_slider": "1%",
+      "next_previous_wrap": true
+    },
+    "shader_matrix": {
+      "deep_links": [
+        {
+          "hash": "#A-01",
+          "after": "visual_trials/looks/A_salt/01.png",
+          "previous": "visual_trials/looks/A_salt/previous/01.png",
+          "original": "visual_trials/A_salt/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#A-02",
+          "after": "visual_trials/looks/A_salt/02.png",
+          "previous": "visual_trials/looks/A_salt/previous/02.png",
+          "original": "visual_trials/A_salt/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#A-03",
+          "after": "visual_trials/looks/A_salt/03.png",
+          "previous": "visual_trials/looks/A_salt/previous/03.png",
+          "original": "visual_trials/A_salt/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#A-04",
+          "after": "visual_trials/looks/A_salt/04.png",
+          "previous": "visual_trials/looks/A_salt/previous/04.png",
+          "original": "visual_trials/A_salt/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#B-01",
+          "after": "visual_trials/looks/B_lantern/01.png",
+          "previous": "visual_trials/looks/B_lantern/previous/01.png",
+          "original": "visual_trials/B_lantern/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#B-02",
+          "after": "visual_trials/looks/B_lantern/02.png",
+          "previous": "visual_trials/looks/B_lantern/previous/02.png",
+          "original": "visual_trials/B_lantern/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#B-03",
+          "after": "visual_trials/looks/B_lantern/03.png",
+          "previous": "visual_trials/looks/B_lantern/previous/03.png",
+          "original": "visual_trials/B_lantern/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#B-04",
+          "after": "visual_trials/looks/B_lantern/04.png",
+          "previous": "visual_trials/looks/B_lantern/previous/04.png",
+          "original": "visual_trials/B_lantern/before/street.png",
+          "dimensions": [
+            [
+              1440,
+              900
+            ],
+            [
+              1440,
+              900
+            ]
+          ]
+        },
+        {
+          "hash": "#C-01",
+          "after": "visual_trials/looks/C_glass/01.png",
+          "previous": "visual_trials/looks/C_glass/previous/01.png",
+          "original": "visual_trials/C_glass/before/street.png",
+          "dimensions": [
+            [
+              1504,
+              940
+            ],
+            [
+              1504,
+              940
+            ]
+          ]
+        },
+        {
+          "hash": "#C-02",
+          "after": "visual_trials/looks/C_glass/02.png",
+          "previous": "visual_trials/looks/C_glass/previous/02.png",
+          "original": "visual_trials/C_glass/before/street.png",
+          "dimensions": [
+            [
+              1504,
+              940
+            ],
+            [
+              1504,
+              940
+            ]
+          ]
+        },
+        {
+          "hash": "#C-03",
+          "after": "visual_trials/looks/C_glass/03.png",
+          "previous": "visual_trials/looks/C_glass/previous/03.png",
+          "original": "visual_trials/C_glass/before/street.png",
+          "dimensions": [
+            [
+              1504,
+              940
+            ],
+            [
+              1504,
+              940
+            ]
+          ]
+        },
+        {
+          "hash": "#C-04",
+          "after": "visual_trials/looks/C_glass/04.png",
+          "previous": "visual_trials/looks/C_glass/previous/04.png",
+          "original": "visual_trials/C_glass/before/street.png",
+          "dimensions": [
+            [
+              1504,
+              940
+            ],
+            [
+              1504,
+              940
+            ]
+          ]
+        }
+      ],
+      "detail_links": [
+        {
+          "hash": "#A-01-detail",
+          "after": "visual_trials/looks/A_salt/detail.png",
+          "previous": "visual_trials/looks/A_salt/previous/detail.png",
+          "oldest": "visual_trials/A_salt/before/detail.png"
+        },
+        {
+          "hash": "#B-02-detail",
+          "after": "visual_trials/looks/B_lantern/detail.png",
+          "previous": "visual_trials/looks/B_lantern/previous/detail.png",
+          "oldest": "visual_trials/B_lantern/before/detail.png"
+        },
+        {
+          "hash": "#C-04-detail",
+          "after": "visual_trials/looks/C_glass/detail.png",
+          "previous": "visual_trials/looks/C_glass/previous/detail.png",
+          "oldest": "visual_trials/C_glass/before/detail.png"
+        }
+      ],
+      "missing_details": [],
+      "library_buttons_clicked": 12,
+      "keyboard_slider": "99%",
+      "source_modes": [
+        "previous",
+        "original"
+      ]
+    },
+    "control_staircase": {
+      "four_frames_and_two_region_renders": [
+        "01.png",
+        "02.png",
+        "03.png",
+        "04.png",
+        "puddle_current.png",
+        "puddle_memory.png"
+      ],
+      "returned_to_primary_matrix": true
+    }
+  },
+  "errors": [],
+  "page_requests_by_scheme": {
+    "file": 298
+  },
+  "external_page_origins": [],
+  "resource_failures": [],
+  "uncaught_page_exceptions": [],
+  "passed": true
+}

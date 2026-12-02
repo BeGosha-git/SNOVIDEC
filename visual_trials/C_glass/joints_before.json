@@ -1,0 +1,94 @@
+{
+ "Bridge1_west_deck_to_seat": {
+  "gap_mm": 315.1,
+  "receiver": "10 West / 4 | Worn limestone mouldings",
+  "point": [
+   -2.2983,
+   11.9776,
+   5.4124
+  ]
+ },
+ "Bridge1_east_deck_to_seat": {
+  "gap_mm": 1080.2,
+  "receiver": "20 East / 4 | Worn limestone mouldings",
+  "point": [
+   4.6617,
+   12.8824,
+   6.2128
+  ]
+ },
+ "Bridge2_west_deck_to_seat": {
+  "gap_mm": 4701.0,
+  "receiver": "10 West / 5 | Worn limestone mouldings",
+  "point": [
+   -1.9482,
+   21.5776,
+   7.3239
+  ]
+ },
+ "Bridge2_east_deck_to_seat": {
+  "gap_mm": 4352.6,
+  "receiver": "00 Landscape | Worn limestone mouldings",
+  "point": [
+   5.0118,
+   22.4824,
+   6.7462
+  ]
+ },
+ "Flange1_to_masonry": {
+  "gap_mm": 300.0,
+  "receiver": "10 West / 3 | Blackberry painted timber",
+  "point": [
+   -3.0397,
+   10.5807,
+   2.0733
+  ]
+ },
+ "Flange2_to_masonry": {
+  "gap_mm": 220.3,
+  "receiver": "10 West / 3 | Blackberry painted timber",
+  "point": [
+   -3.0304,
+   10.3755,
+   2.7033
+  ]
+ },
+ "Flange3_to_masonry": {
+  "gap_mm": 68.0,
+  "receiver": "10 West / 3 | Worn limestone mouldings",
+  "point": [
+   -3.0235,
+   10.2207,
+   3.3333
+  ]
+ },
+ "Flange4_to_masonry": {
+  "gap_mm": 40.0,
+  "receiver": "10 West / 3 | Blackberry painted timber",
+  "point": [
+   -3.0385,
+   10.5555,
+   3.9633
+  ]
+ },
+ "Vestibule_threshold_to_top_tread": {
+  "gap_mm": 119.8,
+  "point": [
+   2.18,
+   23.6,
+   2.3407
+  ]
+ },
+ "Oriel_sole_to_console": {
+  "gap_mm": null,
+  "status": "open unclosed outline in the earlier mesh"
+ },
+ "Eye_to_actual_walking_surface": {
+  "gap_mm": 1666.5,
+  "point": [
+   -0.3893,
+   -0.75,
+   1.6128
+  ]
+ }
+}

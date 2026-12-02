@@ -1,0 +1,50 @@
+{
+  "A_salt": {
+    "camera_match_all_frames": true,
+    "files_packed": true,
+    "eye_height_m": 1.6519,
+    "signal_first_visible_object": "Ступенчатая линза",
+    "central_walk": {
+      "sample_length_m": 18,
+      "strip_width_m": 0.68,
+      "supported": 111,
+      "expected": 111,
+      "missing_ground": [],
+      "overhead_contacts": [],
+      "largest_half_metre_height_change_m": 0.155
+    },
+    "minimum_store_edge_distance_to_axis_m": 1.764
+  },
+  "B_lantern": {
+    "camera_match_all_frames": true,
+    "files_packed": true,
+    "eye_height_m": 1.65,
+    "signal_first_visible_object": "Ступенчатая линза",
+    "central_walk": {
+      "sample_length_m": 18,
+      "strip_width_m": 0.68,
+      "supported": 111,
+      "expected": 111,
+      "missing_ground": [],
+      "overhead_contacts": [],
+      "largest_half_metre_height_change_m": 0.181
+    },
+    "minimum_store_edge_distance_to_axis_m": 1.82
+  },
+  "C_glass": {
+    "camera_match_all_frames": true,
+    "files_packed": true,
+    "eye_height_m": 1.65,
+    "signal_first_visible_object": "Ступенчатая линза",
+    "central_walk": {
+      "sample_length_m": 18,
+      "strip_width_m": 0.68,
+      "supported": 111,
+      "expected": 111,
+      "missing_ground": [],
+      "overhead_contacts": [],
+      "largest_half_metre_height_change_m": 0.103
+    },
+    "minimum_store_edge_distance_to_axis_m": 1.969
+  }
+}

@@ -1,0 +1,1069 @@
+[
+ {
+  "id": "Threshold",
+  "title": "Дверь и ключ",
+  "act": 0,
+  "requires": [],
+  "where": "Дом",
+  "action": "Придержать дверь, услышать второй удар и поднять ключ с мокрой стороны",
+  "knowledge_ru": "«Это мой ключ. Где вторая половина царапины?»",
+  "marks": [
+   {
+    "id": "door_caught",
+    "physical_evidence_ru": "Под ладонью остановился доводчик"
+   },
+   {
+    "id": "glass_knocked",
+    "physical_evidence_ru": "Со стороны мокрой площадки звякнул второй удар"
+   },
+   {
+    "id": "key_lifted",
+    "physical_evidence_ru": "Поднят ключ с половиной царапины"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "Flash",
+  "title": "Первая вспышка",
+  "act": 0,
+  "requires": [
+   [
+    "Threshold"
+   ]
+  ],
+  "where": "Будка",
+  "action": "Поймать прибор у скобы, увидеть скол на ручке, очнуться от рывка Нины",
+  "knowledge_ru": "Ощупать ручку, на которую смотрел писарь",
+  "marks": [
+   {
+    "id": "device_caught",
+    "physical_evidence_ru": "Придержана выпадающая сумка"
+   },
+   {
+    "id": "handle_seen",
+    "physical_evidence_ru": "В чужой руке замечен скол"
+   },
+   {
+    "id": "nina_pull",
+    "physical_evidence_ru": "Рука Нины вернула к будке"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "Locker07",
+  "title": "Шкаф 07",
+  "act": 0,
+  "requires": [
+   [
+    "Flash"
+   ]
+  ],
+  "where": "Ящик",
+  "action": "Достать полоску и самостоятельно выбрать 07 среди шкафов",
+  "knowledge_ru": "Внутри колодка с тремя схемами рук",
+  "marks": [
+   {
+    "id": "slip_taken",
+    "physical_evidence_ru": "Полоска вынута из зазора"
+   },
+   {
+    "id": "seven_matched",
+    "physical_evidence_ru": "Совмещены цифра и скол с ручкой 07"
+   },
+   {
+    "id": "locker_opened",
+    "physical_evidence_ru": "В ящике открылась колодка"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "AnchorTest",
+  "title": "Опыт с рукой",
+  "act": 0,
+  "requires": [
+   [
+    "Locker07"
+   ]
+  ],
+  "where": "Будка",
+  "action": "Выполнить три опыта, увидеть вторую стрелку только в полной цепи, прочесть бирку",
+  "knowledge_ru": "«Могу вернуться к тому же листу»",
+  "marks": [
+   {
+    "id": "bare_hand",
+    "physical_evidence_ru": "Нина у скобы: вторая стрелка стоит"
+   },
+   {
+    "id": "bare_tool",
+    "physical_evidence_ru": "Герой с прибором вдали от скобы: вторая стрелка стоит"
+   },
+   {
+    "id": "closed_loop",
+    "physical_evidence_ru": "Герой с пластиной у скобы: пошла вторая стрелка"
+   },
+   {
+    "id": "tag_read",
+    "physical_evidence_ru": "Прочитана бирка возврата"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "Deck",
+  "title": "Настил Даши",
+  "act": 0,
+  "requires": [
+   [
+    "Flash"
+   ]
+  ],
+  "where": "Прачечная",
+  "action": "Поднять настил вдвоём и пройти до конторского окна",
+  "knowledge_ru": "За стеклом распоряжение; открыт путь назад",
+  "marks": [
+   {
+    "id": "far_end_held",
+    "physical_evidence_ru": "Даша держит дальний конец"
+   },
+   {
+    "id": "pin_latched",
+    "physical_evidence_ru": "Ближний штифт вошёл в гнездо"
+   },
+   {
+    "id": "player_crossed",
+    "physical_evidence_ru": "Герой дошёл до окна"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "PlateReady",
+  "title": "Пластина Игната",
+  "act": 0,
+  "requires": [
+   [
+    "AnchorTest"
+   ],
+   [
+    "Deck"
+   ]
+  ],
+  "where": "Будка",
+  "action": "Защёлкнуть пластину Игната и взвести груз",
+  "knowledge_ru": "Первый намеренный вход",
+  "marks": [
+   {
+    "id": "plate_latched",
+    "physical_evidence_ru": "Пластина защёлкнута в будке"
+   },
+   {
+    "id": "weight_wound",
+    "physical_evidence_ru": "Натянут возвратный груз"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "CopyWithoutPen",
+  "title": "Подпись без пера",
+  "act": 0,
+  "requires": [
+   [
+    "PlateReady"
+   ]
+  ],
+  "where": "Ignat_07 / Ignat_14",
+  "action": "Удержать в кадре неподвижное перо, затем перенос росчерка",
+  "knowledge_ru": "Вторая подпись могла возникнуть под нажимом",
+  "marks": [
+   {
+    "id": "pen_still",
+    "physical_evidence_ru": "Неподвижное перо попало в рамку"
+   },
+   {
+    "id": "copy_emerged",
+    "physical_evidence_ru": "Игрок увидел, как давление переносит росчерк"
+   }
+  ],
+  "alternate_scenes": [
+   "Ignat_07",
+   "Ignat_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "WorkshopStamp",
+  "title": "Куда ведёт РМ",
+  "act": 0,
+  "requires": [
+   [
+    "PlateReady"
+   ]
+  ],
+  "where": "Ignat_10 / Ignat_14",
+  "action": "Сопоставить буквы РМ с пяткой штампа",
+  "knowledge_ru": "Искать РМ на воротах",
+  "marks": [
+   {
+    "id": "stamp_heel_seen",
+    "physical_evidence_ru": "На листе различимы буквы РМ"
+   },
+   {
+    "id": "gate_mark_matched",
+    "physical_evidence_ru": "Игрок сопоставил буквы с пяткой штампа"
+   }
+  ],
+  "alternate_scenes": [
+   "Ignat_10",
+   "Ignat_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "RelayAddress",
+  "title": "Ворота с клеймом",
+  "act": 1,
+  "requires": [
+   [
+    "WorkshopStamp"
+   ],
+   [
+    "Deck"
+   ]
+  ],
+  "where": "Ворота мастерской",
+  "action": "Сличить буквы с клеймом в журнале",
+  "knowledge_ru": "Юр разрешает испытать снятый со службы блок",
+  "marks": [
+   {
+    "id": "gate_read",
+    "physical_evidence_ru": "Осмотрено клеймо на воротах"
+   },
+   {
+    "id": "journal_matched",
+    "physical_evidence_ru": "В журнале найдена парная вмятина"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "SplitTest",
+  "title": "Одна рука — два сигнала",
+  "act": 1,
+  "requires": [
+   [
+    "RelayAddress"
+   ]
+  ],
+  "where": "Щит",
+  "action": "Нажать с мостиком и без него, сравнить число поднятых флажков",
+  "knowledge_ru": "Мостик переносит один сигнал в обе цепи",
+  "marks": [
+   {
+    "id": "both_flags",
+    "physical_evidence_ru": "Игрок нажал с мостиком и увидел два флажка"
+   },
+   {
+    "id": "bridge_out",
+    "physical_evidence_ru": "Вынул мостик"
+   },
+   {
+    "id": "one_flag",
+    "physical_evidence_ru": "Нажал ещё раз и увидел один"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "Lookout",
+  "title": "Живой ответ снизу",
+  "act": 1,
+  "requires": [
+   [
+    "SplitTest"
+   ]
+  ],
+  "where": "Пост",
+  "action": "Позвать помощника, дождаться его взмаха из нижнего окна, проверить отдельный сигнал",
+  "knowledge_ru": "На посту останется человек",
+  "marks": [
+   {
+    "id": "helper_called",
+    "physical_evidence_ru": "Окликнули помощника"
+   },
+   {
+    "id": "cloth_seen",
+    "physical_evidence_ru": "Ответная ткань поднялась из нижнего окна"
+   },
+   {
+    "id": "lower_return",
+    "physical_evidence_ru": "Отдельный контакт подтвердил взмах"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "JumperReady",
+  "title": "Мостик Ады",
+  "act": 1,
+  "requires": [
+   [
+    "SplitTest"
+   ]
+  ],
+  "where": "Мастерская",
+  "action": "Установить снятую перемычку в колодку мастерской",
+  "knowledge_ru": "Слышен ход старого реле",
+  "marks": [
+   {
+    "id": "jumper_inserted",
+    "physical_evidence_ru": "Снятый мостик в колодке"
+   },
+   {
+    "id": "relay_return",
+    "physical_evidence_ru": "Слышен ход старого реле"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "CoupledFlags",
+  "title": "Второй удар ложный",
+  "act": 1,
+  "requires": [
+   [
+    "JumperReady"
+   ]
+  ],
+  "where": "Ada_07 / Ada_14",
+  "action": "Увидеть одно движение тяги и два флажка",
+  "knowledge_ru": "На старом посту могли принять один нажим за два",
+  "marks": [
+   {
+    "id": "single_pull",
+    "physical_evidence_ru": "Один ход тяги"
+   },
+   {
+    "id": "twins_risen",
+    "physical_evidence_ru": "Два флага поднялись до отпускания"
+   }
+  ],
+  "alternate_scenes": [
+   "Ada_07",
+   "Ada_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "PostCable",
+  "title": "Другой конец провода",
+  "act": 1,
+  "requires": [
+   [
+    "JumperReady"
+   ]
+  ],
+  "where": "Ada_10 / Ada_15",
+  "action": "Проследить провод от тяги до ниши под постом",
+  "knowledge_ru": "Удержать ту же частоту с противоположного конца",
+  "marks": [
+   {
+    "id": "cable_followed",
+    "physical_evidence_ru": "Прослежены скобы"
+   },
+   {
+    "id": "return_found",
+    "physical_evidence_ru": "Названа ниша обратного конца"
+   }
+  ],
+  "alternate_scenes": [
+   "Ada_10",
+   "Ada_15"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "UncheckedGate",
+  "title": "Пустая клетка",
+  "act": 2,
+  "requires": [
+   [
+    "PostCable"
+   ]
+  ],
+  "where": "Miron_07 / Miron_14",
+  "action": "Увидеть последнюю пустую клетку, затем движение ворот",
+  "knowledge_ru": "Нижний пролёт закрыт до конца обхода",
+  "marks": [
+   {
+    "id": "empty_square",
+    "physical_evidence_ru": "Виден последний пустой квадрат ведомости"
+   },
+   {
+    "id": "gate_moved",
+    "physical_evidence_ru": "Ворота уже пошли вниз"
+   }
+  ],
+  "alternate_scenes": [
+   "Miron_07",
+   "Miron_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "HomeMatch",
+  "title": "Царапина на ключе",
+  "act": 2,
+  "requires": [
+   [
+    "PostCable"
+   ],
+   [
+    "Threshold"
+   ]
+  ],
+  "where": "Пост Мирона",
+  "action": "Сместиться у щели, совместить ключ и две половины царапины",
+  "knowledge_ru": "Дом и будка держат один и тот же жест",
+  "marks": [
+   {
+    "id": "key_raised",
+    "physical_evidence_ru": "Виден свой ключ у щели"
+   },
+   {
+    "id": "edges_aligned",
+    "physical_evidence_ru": "Сдвиг камеры соединяет половины царапины"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "BoatAtChain",
+  "title": "Лодка у цепи",
+  "act": 2,
+  "requires": [
+   [
+    "PostCable"
+   ]
+  ],
+  "where": "Miron_11 / Miron_12",
+  "action": "Проследить лодку от бокового стока до цепи",
+  "knowledge_ru": "Проверить струю на стороне прачечной",
+  "marks": [
+   {
+    "id": "wake_followed",
+    "physical_evidence_ru": "Лодочка вошла в боковой сток"
+   },
+   {
+    "id": "link_caught",
+    "physical_evidence_ru": "Цепь задержала её у решётки"
+   }
+  ],
+  "alternate_scenes": [
+   "Miron_11",
+   "Miron_12"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "SealReady",
+  "title": "Печатка Лиды",
+  "act": 2,
+  "requires": [
+   [
+    "BoatAtChain"
+   ]
+  ],
+  "where": "Решётка",
+  "action": "Отпустить лоскут, поднять корзину, извлечь печатку с лодочкой",
+  "knowledge_ru": "Проверить детский ритм на скобе",
+  "marks": [
+   {
+    "id": "rag_released",
+    "physical_evidence_ru": "Отпущен лоскут в тот же поток"
+   },
+   {
+    "id": "basket_up",
+    "physical_evidence_ru": "Даша подняла корзину"
+   },
+   {
+    "id": "seal_found",
+    "physical_evidence_ru": "Найдена печатка с лодкой"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "ShortBoot",
+  "title": "Короткое голенище",
+  "act": 2,
+  "requires": [
+   [
+    "SealReady"
+   ]
+  ],
+  "where": "Lida_07 / Lida_14",
+  "action": "Увидеть короткое левое голенище и ребёнка у поднятой руки",
+  "knowledge_ru": "Женщина оставалась за затвором",
+  "marks": [
+   {
+    "id": "left_boot",
+    "physical_evidence_ru": "Видно короткое левое голенище"
+   },
+   {
+    "id": "child_lifted",
+    "physical_evidence_ru": "Та же женщина поднимает ребёнка на сухое"
+   }
+  ],
+  "alternate_scenes": [
+   "Lida_07",
+   "Lida_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "CrackedTone",
+  "title": "Лестница отзывается",
+  "act": 2,
+  "requires": [
+   [
+    "SealReady"
+   ]
+  ],
+  "where": "Lida_13 / Lida_15",
+  "action": "Сверить удар и короткое дребезжание, увидеть лестницу",
+  "knowledge_ru": "Здесь слышен ещё один, другой колокол",
+  "marks": [
+   {
+    "id": "strike_seen",
+    "physical_evidence_ru": "Первый удар"
+   },
+   {
+    "id": "second_rattle",
+    "physical_evidence_ru": "Короткий призвук отслежен до боковой лестницы"
+   }
+  ],
+  "alternate_scenes": [
+   "Lida_13",
+   "Lida_15"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "ThirdBell",
+  "title": "Третий удар",
+  "act": 2,
+  "requires": [
+   [
+    "CrackedTone"
+   ]
+  ],
+  "where": "Savva_07 / Savva_14",
+  "action": "Сопоставить движение языка колокола с шагами детей",
+  "knowledge_ru": "Савва позвал детей, когда ворота уже шли вниз",
+  "marks": [
+   {
+    "id": "tongue_moved",
+    "physical_evidence_ru": "Натянут треснувший язык"
+   },
+   {
+    "id": "children_step",
+    "physical_evidence_ru": "После удара дети начинают шаг"
+   }
+  ],
+  "alternate_scenes": [
+   "Savva_07",
+   "Savva_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "CaseAtHatch",
+  "title": "Футляр под ступенью",
+  "act": 2,
+  "requires": [
+   [
+    "CrackedTone"
+   ]
+  ],
+  "where": "Savva_11 / Savva_12",
+  "action": "Проследить футляр до люка под лестницей",
+  "knowledge_ru": "Проверить сухую нишу снаружи",
+  "marks": [
+   {
+    "id": "case_followed",
+    "physical_evidence_ru": "Футляр пересёк линию перил"
+   },
+   {
+    "id": "hatch_identified",
+    "physical_evidence_ru": "Узнан сухой люк"
+   }
+  ],
+  "alternate_scenes": [
+   "Savva_11",
+   "Savva_12"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "SideExit",
+  "title": "Открыть обход семьям",
+  "act": 2,
+  "requires": [
+   [
+    "CrackedTone"
+   ]
+  ],
+  "where": "Лестничная площадка",
+  "action": "Узнать короткую ступень, снять засов, увидеть первую семью на обходной лестнице",
+  "knowledge_ru": "Сегодняшних жителей можно вывести этим путём",
+  "marks": [
+   {
+    "id": "step_matched",
+    "physical_evidence_ru": "Узнана короткая ступень"
+   },
+   {
+    "id": "bolt_drawn",
+    "physical_evidence_ru": "Извлечён засов"
+   },
+   {
+    "id": "first_family_passed",
+    "physical_evidence_ru": "Первая семья вышла в обход"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "IdentifyVera",
+  "title": "Имя женщины",
+  "act": 2,
+  "requires": [
+   [
+    "ShortBoot"
+   ]
+  ],
+  "where": "Кабинет",
+  "action": "Сравнить срез и две латки с висящим сапогом, прочитать бирку В. Даль",
+  "knowledge_ru": "Вера вела людей снизу",
+  "marks": [
+   {
+    "id": "patches_aligned",
+    "physical_evidence_ru": "Срез и две латки совпали"
+   },
+   {
+    "id": "tag_read",
+    "physical_evidence_ru": "На бирке сапога прочитано «В. Даль»"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "ServicePlan",
+  "title": "Служебный путь",
+  "act": 3,
+  "requires": [
+   [
+    "SplitTest"
+   ],
+   [
+    "PostCable"
+   ]
+  ],
+  "where": "Шкаф обходной линии",
+  "action": "Сверить номер провода поста с бумажной схемой Ады; обвести обозначенный резервный люк",
+  "knowledge_ru": "К месту хранения ведёт также верхняя галерея",
+  "marks": [
+   {
+    "id": "wire_number",
+    "physical_evidence_ru": "На конце провода прочитан номер"
+   },
+   {
+    "id": "plan_traced",
+    "physical_evidence_ru": "В шкафу обведён тот же провод к резервному люку"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "WaxReady",
+  "title": "Сухая ниша",
+  "act": 3,
+  "requires": [
+   [
+    "CaseAtHatch",
+    "ServicePlan"
+   ]
+  ],
+  "where": "Ниша",
+  "action": "Пройти по распознанному пути, открыть сухой люк, вынуть валик из ткани",
+  "knowledge_ru": "Проверить дорожку с голосом на стенде",
+  "marks": [
+   {
+    "id": "hatch_open",
+    "physical_evidence_ru": "Открыт люк по адресу"
+   },
+   {
+    "id": "wax_unwrapped",
+    "physical_evidence_ru": "Вынут валик из промасленной ткани"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "BenchTest",
+  "title": "Цена трёх действий",
+  "act": 3,
+  "requires": [
+   [
+    "WaxReady"
+   ]
+  ],
+  "where": "Распределительная",
+  "action": "С вынутым рабочим предохранителем проверить печать, размыкание и ручное удержание",
+  "knowledge_ru": "Три механических действия имеют разную цену",
+  "marks": [
+   {
+    "id": "fuse_removed",
+    "physical_evidence_ru": "Вынут рабочий предохранитель"
+   },
+   {
+    "id": "seal_tried",
+    "physical_evidence_ru": "Внутренние часы встали"
+   },
+   {
+    "id": "release_tried",
+    "physical_evidence_ru": "Лоток залило после снятия тяги"
+   },
+   {
+    "id": "hold_tried",
+    "physical_evidence_ru": "Часы идут при руке на седьмом месте"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "LastReel",
+  "title": "Возврат к стенду",
+  "act": 3,
+  "requires": [
+   [
+    "BenchTest"
+   ]
+  ],
+  "where": "Lev_04 / Lev_07 / Lev_14 / Lev_15",
+  "action": "Прослушать дорожку через валик, дождаться возврата к скобе распределительной",
+  "knowledge_ru": "Допустить сверку реальной и записанной панели",
+  "marks": [
+   {
+    "id": "track_heard",
+    "physical_evidence_ru": "Прослушана дорожка Льва"
+   },
+   {
+    "id": "same_clamp",
+    "physical_evidence_ru": "Груз вернул к той же скобе распределителя"
+   }
+  ],
+  "alternate_scenes": [
+   "Lev_04",
+   "Lev_07",
+   "Lev_14",
+   "Lev_15"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "EngineStart",
+  "title": "Когда включил Лев",
+  "act": 3,
+  "requires": [
+   [
+    "BenchTest"
+   ]
+  ],
+  "where": "Lev_07 / Lev_14",
+  "action": "Сравнить падение затвора и следующий нажим Льва",
+  "knowledge_ru": "Самозапись включили после закрытия",
+  "marks": [
+   {
+    "id": "gate_landed",
+    "physical_evidence_ru": "Упор ворот уже сел"
+   },
+   {
+    "id": "lev_pressed",
+    "physical_evidence_ru": "Лев нажал пуск"
+   }
+  ],
+  "alternate_scenes": [
+   "Lev_07",
+   "Lev_14"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "TwinGrooves",
+  "title": "Свободная дорожка",
+  "act": 3,
+  "requires": [
+   [
+    "BenchTest"
+   ]
+  ],
+  "where": "Lev_12 / Lev_15",
+  "action": "Проследить две дорожки до общего возврата, сопоставить с пустым гнездом на уже испытанном стенде",
+  "knowledge_ru": "Снаружи возможен седьмой оператор",
+  "marks": [
+   {
+    "id": "grooves_seen",
+    "physical_evidence_ru": "Две дорожки сведены к общему возврату"
+   },
+   {
+    "id": "socket_compared",
+    "physical_evidence_ru": "Пустое гнездо сопоставлено с опытом"
+   }
+  ],
+  "alternate_scenes": [
+   "Lev_12",
+   "Lev_15"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "PresentSeen",
+  "title": "Масляный круг",
+  "act": 1,
+  "requires": [
+   [
+    "JumperReady"
+   ]
+  ],
+  "where": "Ada_01",
+  "action": "Зарегистрировать двукратное качание в масляном круге без даты",
+  "knowledge_ru": "После выхода присмотреться к подвесу у Юра",
+  "marks": [
+   {
+    "id": "wear_seen",
+    "physical_evidence_ru": "Свежая потёртость"
+   },
+   {
+    "id": "two_sways",
+    "physical_evidence_ru": "Два качания в отражении остались без даты"
+   }
+  ],
+  "alternate_scenes": [
+   "Ada_01"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "FutureSeen",
+  "title": "Ещё не случилось",
+  "act": 2,
+  "requires": [
+   [
+    "JumperReady",
+    "SealReady"
+   ]
+  ],
+  "where": "Ada_12 / Lida_04",
+  "action": "Зарегистрировать гул трубы или два узла, видимые в окне",
+  "knowledge_ru": "Проверить, как поведёт себя знакомый предмет",
+  "marks": [
+   {
+    "id": "signal_noted",
+    "physical_evidence_ru": "Зарегистрирован гул или узел"
+   },
+   {
+    "id": "pattern_noted",
+    "physical_evidence_ru": "Удержан различимый двойной признак"
+   }
+  ],
+  "alternate_scenes": [
+   "Ada_12",
+   "Lida_04"
+  ],
+  "epilogue": ""
+ },
+ {
+  "id": "LivePanel",
+  "title": "Живая панель",
+  "act": 3,
+  "requires": [
+   [
+    "BenchTest"
+   ],
+   [
+    "LastReel"
+   ],
+   [
+    "HomeMatch"
+   ]
+  ],
+  "where": "Распределительная",
+  "action": "Вернуться из серии Льва в ту же скобу, установить предохранитель",
+  "knowledge_ru": "Доступны только испытанные действия с доказанным последствием",
+  "marks": [
+   {
+    "id": "clamp_returned",
+    "physical_evidence_ru": "Носитель снова у той же скобы"
+   },
+   {
+    "id": "fuse_installed",
+    "physical_evidence_ru": "Вставлен предохранитель"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": ""
+ },
+ {
+  "id": "EndSeal",
+  "title": "Печать",
+  "act": 4,
+  "requires": [
+   [
+    "LivePanel"
+   ],
+   [
+    "CopyWithoutPen"
+   ],
+   [
+    "EngineStart"
+   ]
+  ],
+  "where": "Рабочий барабан",
+  "action": "Поставить печать; после предупреждения удержать ручку до запирания",
+  "knowledge_ru": "Эпилог у домашней двери",
+  "marks": [
+   {
+    "id": "gauge_frozen",
+    "physical_evidence_ru": "Герой видит, какие часы остановятся"
+   },
+   {
+    "id": "seal_committed",
+    "physical_evidence_ru": "Держит печать до запирания"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": "Увидеть копирование подписи и последовательность запуска Льва, испытать стенд. Герой совмещает метки старого приказа с печатью на рабочей дорожке и запирает барабан. Внешняя обратная связь исчезает, дверь дома снова идёт в обычном времени. Нина проводит жителей по настилу. В окнах за затвором остаются шесть неподвижных жестов; следующего вдоха в запечатанной минуте не будет. Дать игроку вернуться домой и отпустить дверь после того, как сосед переступит порог. Оттуда звонков больше не слышно."
+ },
+ {
+  "id": "EndRelease",
+  "title": "Размыкание",
+  "act": 4,
+  "requires": [
+   [
+    "LivePanel"
+   ],
+   [
+    "SplitTest"
+   ],
+   [
+    "CoupledFlags"
+   ],
+   [
+    "UncheckedGate"
+   ]
+  ],
+  "where": "Тяга",
+  "action": "Вынуть тяги по очереди после проверки нижнего маршрута",
+  "knowledge_ru": "Эпилог у затопленных кухонь и дома",
+  "marks": [
+   {
+    "id": "lower_checked",
+    "physical_evidence_ru": "Последний взгляд на нижний маршрут"
+   },
+   {
+    "id": "first_rod",
+    "physical_evidence_ru": "Снята первая тяга"
+   },
+   {
+    "id": "second_rod",
+    "physical_evidence_ru": "Снята вторая тяга"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": "Испытать мостик, увидеть оба флажка и закрытие без обхода, испытать стенд. Герой поочерёдно снимает две тяги в ритме раздельных сигналов. Шестеро доживают минуту в собственном времени. Удары Саввы выводят детей, успевших к лестнице. Остальные в старом нижнем пролёте оказываются за водой; из верхнего окна их судьбы герой удостоверить не может. Сегодня вода затапливает кухни нижнего яруса, пост выпускает людей по сухому обходу. Даша возвращается за пустой корзиной, но уже не может спуститься. Дома сосед спрашивает, откуда на ключах ил."
+ },
+ {
+  "id": "EndHold",
+  "title": "Удержание",
+  "act": 4,
+  "requires": [
+   [
+    "LivePanel"
+   ],
+   [
+    "CopyWithoutPen"
+   ],
+   [
+    "CoupledFlags"
+   ],
+   [
+    "UncheckedGate"
+   ],
+   [
+    "ShortBoot"
+   ],
+   [
+    "ThirdBell"
+   ],
+   [
+    "EngineStart"
+   ],
+   [
+    "TwinGrooves"
+   ],
+   [
+    "IdentifyVera"
+   ],
+   [
+    "Lookout"
+   ],
+   [
+    "SideExit"
+   ]
+  ],
+  "where": "Седьмой контакт",
+  "action": "Запросить людей на местах, удержать контакт до отдельного нижнего сигнала",
+  "knowledge_ru": "Эпилог в будке Меридиана",
+  "marks": [
+   {
+    "id": "crew_called",
+    "physical_evidence_ru": "На местах ответили трое"
+   },
+   {
+    "id": "seventh_held",
+    "physical_evidence_ru": "Занят пустой контакт"
+   },
+   {
+    "id": "distinct_lower",
+    "physical_evidence_ru": "Пришёл отдельный нижний сигнал"
+   },
+   {
+    "id": "release_hand",
+    "physical_evidence_ru": "Герой отпустил после прохода очереди"
+   }
+  ],
+  "alternate_scenes": [],
+  "epilogue": "Все шесть показаний, сличение сапога, открытая боковая лестница, раздельный дозор, рабочий стенд и увиденный пустой контакт. Встать у седьмого контакта. У нижней рейки Нина по просьбе героя ведёт счёт поднятых флажков, Даша принимает детей, Юр ждёт живого подтверждения. Два последних ряда людей проходят с разных берегов одной минуты. Вера отдаёт Лиде высохший список. Мирон ставит последнюю черту. Когда нижний флажок поднимает сигнальщик, можно отпустить контакт. Внешняя опора исчезает: домашняя дверь уже закрылась. Управление возвращается в будке. Впервые Нина сама вспоминает название графы, забытое в прологе. Она предлагает герою вписать, кто принял смену. Игрок кладёт свой ключ на пустой крюк."
+ }
+]

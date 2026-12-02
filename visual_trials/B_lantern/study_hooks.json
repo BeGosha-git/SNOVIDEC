@@ -1,0 +1,135 @@
+{
+  "space": "Blender world in metres, +Z up; camera UV origin bottom left",
+  "plate": {
+    "object": "КАНАТНАЯ.001",
+    "world_m": [
+      2.034817,
+      -1.615779,
+      1.998966
+    ],
+    "outward_normal": [
+      -0.963095,
+      0.269164,
+      -0.0
+    ],
+    "right": [
+      -0.269164,
+      -0.963095,
+      0.0
+    ],
+    "vertical": [
+      0,
+      0,
+      1
+    ],
+    "usable_width_m": 1.38,
+    "usable_height_m": 0.32,
+    "face_offset_m": 0.007,
+    "hide_existing_lettering_for_replacement": "КАНАТНАЯ.001"
+  },
+  "handwheel": {
+    "world_m": [
+      2.872404,
+      1.485201,
+      0.972322
+    ],
+    "outward_normal": [
+      -1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "axis_tangent": [
+      0,
+      -1,
+      0
+    ],
+    "radius_m": 0.14,
+    "section_radius_m": 0.027,
+    "material": "red",
+    "carrier_collection": "Правая сторона · 10"
+  },
+  "puddle": {
+    "world_m": [
+      -1.812714,
+      0.868029,
+      0.08313
+    ],
+    "surface_normal": [
+      -0.009053,
+      -0.091427,
+      0.995771
+    ],
+    "camera_uv": [
+      0.300898,
+      0.183839
+    ],
+    "material": "water",
+    "carrier_collection": "Мостовая · колотый камень и лотки",
+    "offset_for_ripple_m": 0.0015
+  },
+  "materials": {
+    "dry_substrate": [
+      "brick0",
+      "brick1",
+      "brick2",
+      "plaster",
+      "slateplaster",
+      "mortar"
+    ],
+    "wet_stone": [
+      "sett0",
+      "sett1",
+      "sett2",
+      "sett3",
+      "grout"
+    ],
+    "workshop": [
+      "cedar",
+      "edgewood",
+      "wetwood",
+      "endgrain",
+      "rope"
+    ],
+    "pipe": [
+      "iron",
+      "copper",
+      "oxide",
+      "bronze",
+      "red"
+    ],
+    "lamp": [
+      "paper",
+      "bronze"
+    ],
+    "roof": [
+      "tile0",
+      "tile1",
+      "tile2",
+      "lead"
+    ]
+  },
+  "view": {
+    "camera": "01 · Улица · глаза 1,65 м",
+    "world_m": [
+      -1.626049,
+      -5.35,
+      1.391201
+    ],
+    "forward": [
+      0.261835,
+      0.961496,
+      0.083475
+    ],
+    "focal_mm": 23.0,
+    "detail_camera": "02 · Вскрытая насосная",
+    "color_transform": "AgX",
+    "exposure_ev": 0.23000000417232513,
+    "fps": 24
+  },
+  "daylight_note": "Сохранять размер и положение источников исходного B при материальном сравнении. Свет внутри бумаги. Для дневного эксперимента отдельно менять физическое небо и сохранять выбранную экспозицию в метаданных."
+}

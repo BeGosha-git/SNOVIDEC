@@ -1,0 +1,528 @@
+{
+  "source": "C_glass",
+  "original_sha256": "00eee8118458f0eaebe6de53f21b5d7038efaafca3a5694a8476dbc3c77bfba7",
+  "original_objects": 411,
+  "retained_objects": 411,
+  "added_objects": 73,
+  "original_camera": {
+    "name": "01 / STREET · 1.65m",
+    "matrix_world": [
+      [
+        0.99429107,
+        -0.02334491,
+        -0.10411685,
+        -0.38925967
+      ],
+      [
+        -0.10670193,
+        -0.21753706,
+        -0.97020221,
+        -0.75
+      ],
+      [
+        1e-08,
+        0.97577286,
+        -0.21878609,
+        1.59626377
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens_mm": 26.0,
+    "sensor_width_mm": 36.0,
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "packed_images": 16,
+  "samples": 64,
+  "resolution": [
+    1504,
+    940
+  ],
+  "frames": {
+    "1": "c0783cb3786878617e44d86486e02dc8d0e8684c54e88a0600ffe3b77326cea4",
+    "25": "3201868d5994fea0f4295f541ec758062636954cec3958ab2c36fe662f85f155",
+    "49": "4244f386791c06dedbb7280471a1fce088b3f43a911df84c8ffc913f5877f152",
+    "73": "08db0256d3cfa69a0eabbe60c9b49720014993955c0b879ca97b0431d91620c2"
+  },
+  "materials": {
+    "wood": [
+      "Blackberry painted timber"
+    ],
+    "gold": [
+      "Burnished brass flanges",
+      "Oriel sole / bedded bronze"
+    ],
+    "paint": [
+      "Cast vertebrae / oxidised copper",
+      "Folded green roof"
+    ],
+    "iron": [
+      "Cast-iron / graphite"
+    ],
+    "copper": [
+      "Drawn copper / patina pockets"
+    ],
+    "stone": [
+      "Field-cut stone 0",
+      "Field-cut stone 1",
+      "Field-cut stone 2",
+      "Field-cut stone 3",
+      "Installation seat / recessed dressed stone",
+      "Old kiln brick 0",
+      "Old kiln brick 1",
+      "Old kiln brick 2",
+      "Oxide tails in porous brick",
+      "Worn limestone mouldings"
+    ],
+    "wall": [
+      "Lime / 0",
+      "Lime / 1",
+      "Lime / 2",
+      "Lime / 3"
+    ],
+    "road": [
+      "Rainstone 0",
+      "Rainstone 1",
+      "Rainstone 2",
+      "Rainstone 3",
+      "Rainstone 4"
+    ]
+  },
+  "signal": {
+    "signal": [
+      -0.09399999678134918,
+      18.0,
+      2.434903144836426
+    ],
+    "puddle": [
+      -0.28829723596572876,
+      5.661460876464844,
+      0.6860925054550171
+    ],
+    "minimum_footing_embed_m": 0.03,
+    "puddle_faces": 363,
+    "puddle_object": "Одна лужа · память дежурного света",
+    "water_material": "04 · вода под сигнальной стойкой",
+    "camera_bounds_uv_bottom_left": [
+      0.35199713706970215,
+      0.04965319111943245,
+      0.5231094360351562,
+      0.06999272853136063
+    ],
+    "memory_weights": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "refinements": {
+    "salt_workshop": {
+      "applied": false
+    },
+    "geometry": {
+      "resurfaced_instances": {
+        "литой металл": 28,
+        "гнутое стекло": 20
+      },
+      "unique_profiles": 48,
+      "raw_faces_before": 82120,
+      "raw_faces_after": 342608,
+      "bevelled_facade_groups": 55
+    },
+    "surfaces": [
+      "Blackberry painted timber",
+      "Blown vessel 0",
+      "Blown vessel 1",
+      "Blown vessel 2",
+      "Blown vessel 3",
+      "Burnished brass flanges",
+      "Cast-iron / graphite",
+      "Drawn copper / patina pockets",
+      "Field-cut stone 0",
+      "Field-cut stone 1",
+      "Field-cut stone 2",
+      "Field-cut stone 3",
+      "Hand formed lamp flame",
+      "Installation seat / recessed dressed stone",
+      "Lime / 0",
+      "Lime / 1",
+      "Lime / 2",
+      "Lime / 3",
+      "Old kiln brick 0",
+      "Old kiln brick 1",
+      "Old kiln brick 2",
+      "Oriel sole / bedded bronze",
+      "Oxide tails in porous brick",
+      "Rainstone 0",
+      "Rainstone 1",
+      "Rainstone 2",
+      "Rainstone 3",
+      "Rainstone 4",
+      "Ripple glass 0",
+      "Ripple glass 1",
+      "Ripple glass 2",
+      "Ripple glass 3",
+      "Ripple glass 4",
+      "Ripple glass 5",
+      "Worn limestone mouldings"
+    ],
+    "working_stores": [
+      {
+        "model": "wine_barrel_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          2.7636,
+          5.81,
+          0.7223
+        ],
+        "uniform_scale": 0.964117,
+        "yaw_deg": 12,
+        "screen_uv": [
+          0.766,
+          0.172
+        ],
+        "nearest_edge_axis_m": 2.054,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              2.6047,
+              5.5601,
+              0.6769
+            ],
+            "thickness_mm": 93.74,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              2.5168,
+              5.9736,
+              0.6592
+            ],
+            "thickness_mm": 75.56,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.0105,
+              5.6464,
+              0.6244
+            ],
+            "thickness_mm": 143.67,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              2.9226,
+              6.0599,
+              0.7275
+            ],
+            "thickness_mm": 7.0,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            -0.09399999678134918,
+            18.0,
+            2.434903144836426
+          ],
+          "puddle_m": [
+            -0.28829723596572876,
+            5.661460876464844,
+            0.6860924959182739
+          ],
+          "handwheel_m": [
+            -2.037600040435791,
+            8.533699989318848,
+            3.3933000564575195
+          ]
+        }
+      },
+      {
+        "model": "wooden_crate_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          2.8149,
+          7.27,
+          0.8734
+        ],
+        "uniform_scale": 0.775501,
+        "yaw_deg": -16,
+        "screen_uv": [
+          0.711,
+          0.157
+        ],
+        "nearest_edge_axis_m": 1.969,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              2.6111,
+              7.2327,
+              0.7895
+            ],
+            "thickness_mm": 91.21,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              2.6618,
+              7.4096,
+              0.8655
+            ],
+            "thickness_mm": 15.23,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              2.9679,
+              7.1304,
+              0.7792
+            ],
+            "thickness_mm": 101.58,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              3.0186,
+              7.3073,
+              0.86
+            ],
+            "thickness_mm": 20.77,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            -0.09399999678134918,
+            18.0,
+            2.434903144836426
+          ],
+          "puddle_m": [
+            -0.28829723596572876,
+            5.661460876464844,
+            0.6860924959182739
+          ],
+          "handwheel_m": [
+            -2.037600040435791,
+            8.533699989318848,
+            3.3933000564575195
+          ]
+        }
+      },
+      {
+        "model": "wooden_crate_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          -1.6399,
+          9.81,
+          1.1278
+        ],
+        "uniform_scale": 0.920907,
+        "yaw_deg": 23,
+        "screen_uv": [
+          0.33,
+          0.208
+        ],
+        "nearest_edge_axis_m": 2.057,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              -1.8001,
+              9.6233,
+              1.0869
+            ],
+            "thickness_mm": 49.59,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.8855,
+              9.8244,
+              1.1074
+            ],
+            "thickness_mm": 29.05,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.3943,
+              9.7956,
+              1.1004
+            ],
+            "thickness_mm": 36.02,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.4797,
+              9.9967,
+              1.1191
+            ],
+            "thickness_mm": 17.33,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            -0.09399999678134918,
+            18.0,
+            2.434903144836426
+          ],
+          "puddle_m": [
+            -0.28829723596572876,
+            5.661460876464844,
+            0.6860924959182739
+          ],
+          "handwheel_m": [
+            -2.037600040435791,
+            8.533699989318848,
+            3.3933000564575195
+          ]
+        }
+      },
+      {
+        "model": "wine_barrel_01",
+        "copyright": "Poly Haven / CC0",
+        "position_m": [
+          -1.2609,
+          14.71,
+          1.5485
+        ],
+        "uniform_scale": 0.837864,
+        "yaw_deg": -12,
+        "screen_uv": [
+          0.379,
+          0.271
+        ],
+        "nearest_edge_axis_m": 2.24,
+        "support_contacts": [
+          {
+            "xyz_m": [
+              -1.4755,
+              14.5678,
+              1.5297
+            ],
+            "thickness_mm": 60.85,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.3991,
+              14.9272,
+              1.5518
+            ],
+            "thickness_mm": 7.64,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.1228,
+              14.4928,
+              1.5073
+            ],
+            "thickness_mm": 81.12,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          },
+          {
+            "xyz_m": [
+              -1.0464,
+              14.8522,
+              1.5522
+            ],
+            "thickness_mm": 7.0,
+            "floor_gap_mm": 0.0,
+            "scan_gap_mm": 0.0
+          }
+        ],
+        "protected_rays": {
+          "count": 45,
+          "margin_m": 0.13,
+          "rejected_candidates": {},
+          "signal_m": [
+            -0.09399999678134918,
+            18.0,
+            2.434903144836426
+          ],
+          "puddle_m": [
+            -0.28829723596572876,
+            5.661460876464844,
+            0.6860924959182739
+          ],
+          "handwheel_m": [
+            -2.037600040435791,
+            8.533699989318848,
+            3.3933000564575195
+          ]
+        }
+      }
+    ]
+  },
+  "detail_camera": {
+    "name": "02 / COPPER REPAIR",
+    "matrix_world": [
+      [
+        0.47789058,
+        0.12255237,
+        0.86982846,
+        1.87482357
+      ],
+      [
+        0.8784194,
+        -0.06667259,
+        -0.47321683,
+        5.75
+      ],
+      [
+        -1.2e-07,
+        0.99022001,
+        -0.13951458,
+        2.48924136
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens_mm": 32.0,
+    "sensor_width_mm": 36.0,
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "detail_frame": 73
+}

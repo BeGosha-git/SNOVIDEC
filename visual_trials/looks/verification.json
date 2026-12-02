@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "streets": [
+    {
+      "street": "A_salt",
+      "camera": "01 · Высота глаз 1,65 м",
+      "frame_pixel_size": [
+        1440,
+        900
+      ],
+      "matched_wide_views": {
+        "01.png": {
+          "previous_sha256": "94ab35a9def9cded06811eae31c053e33b1751715c4ca2cd5d97f36ac9b633b2",
+          "current_sha256": "1a95dd01c9deaef3ce328029564922149386123a91c30090a3dbc05e5d82d57c",
+          "fraction_changed_gt_8_of_255": 0.08198
+        },
+        "02.png": {
+          "previous_sha256": "410748b0e2018e7a6d664c35151ce3966234716bf60740064d1a4d0c9655cc50",
+          "current_sha256": "a78d459cfd6d9c8d971088a59b0220e8523b096b8401f55fef6218c25cc93649",
+          "fraction_changed_gt_8_of_255": 0.0638
+        },
+        "03.png": {
+          "previous_sha256": "af19627a926afeab08b1f5429b29f400cde42ddc5d743cc594f00c23a20ad05b",
+          "current_sha256": "0148f202fd44ff3c9b9b1fa18b7985f182fb3a4a09f273e573a74f3c9c0e4f27",
+          "fraction_changed_gt_8_of_255": 0.13494
+        },
+        "04.png": {
+          "previous_sha256": "fde74431fce85010aa32d4f0556e38dd4974a667f506b95ba99a0424ad735cf5",
+          "current_sha256": "baef656669847780212ed8c030bd99f386de52134044cadcadd87c73444c80a7",
+          "fraction_changed_gt_8_of_255": 0.0942
+        }
+      },
+      "detail_frame": 1,
+      "reflection_control": {
+        "projected_box_px": [
+          826,
+          729,
+          1055,
+          753
+        ],
+        "inside_pixels_gt_20": 423,
+        "outside_pixels_gt_20": 0,
+        "mean_abs_max_rgb_inside": 12.637,
+        "mean_abs_max_rgb_outside": 0.067
+      }
+    },
+    {
+      "street": "B_lantern",
+      "camera": "01 · Улица · глаза 1,65 м",
+      "frame_pixel_size": [
+        1440,
+        900
+      ],
+      "matched_wide_views": {
+        "01.png": {
+          "previous_sha256": "1153d9a66ab782ea213dfd03e87810ac9a83670ed48d7e247254a392784803e7",
+          "current_sha256": "de2f274933cb07bb97463b2f351bc59877393fe60b08d9a8d68076323a833fbf",
+          "fraction_changed_gt_8_of_255": 0.84568
+        },
+        "02.png": {
+          "previous_sha256": "de2a7ff3627a41fccb0c2847bb943f51361798333ba050a2b0d7ffa00ae212e6",
+          "current_sha256": "5c71427c68bdc04370609de7f369c88f1ad0de49482ccbf97381c674bf201eb1",
+          "fraction_changed_gt_8_of_255": 0.59418
+        },
+        "03.png": {
+          "previous_sha256": "5e9a73177be92986d9444b1acd0e9f929b303ca60a107f0bf40fb43190b5a2ad",
+          "current_sha256": "9ad3e0425d907b4f6174efc8f111de4bc31e67f512b61d69fa196b78f7b524ba",
+          "fraction_changed_gt_8_of_255": 0.87005
+        },
+        "04.png": {
+          "previous_sha256": "275be52906f93234f19e6e5742cd3f9a85578fbebe66d4e651971b77cf6f02f1",
+          "current_sha256": "80e2f5ff1012db8cc07f5526b356522d218494ba3c0052db5e56709bcea02f37",
+          "fraction_changed_gt_8_of_255": 0.83104
+        }
+      },
+      "detail_frame": 25,
+      "reflection_control": {
+        "projected_box_px": [
+          818,
+          717,
+          1012,
+          755
+        ],
+        "inside_pixels_gt_20": 1604,
+        "outside_pixels_gt_20": 3378,
+        "mean_abs_max_rgb_inside": 35.076,
+        "mean_abs_max_rgb_outside": 1.216
+      }
+    },
+    {
+      "street": "C_glass",
+      "camera": "01 / STREET · 1.65m",
+      "frame_pixel_size": [
+        1504,
+        940
+      ],
+      "matched_wide_views": {
+        "01.png": {
+          "previous_sha256": "9ea09096ba49709885853d7582362fa93fd5ee647430a6ca5054e6b48d2cf94a",
+          "current_sha256": "c0783cb3786878617e44d86486e02dc8d0e8684c54e88a0600ffe3b77326cea4",
+          "fraction_changed_gt_8_of_255": 0.24688
+        },
+        "02.png": {
+          "previous_sha256": "014065c4ccdb81b4fc377187409795677fe3d80667b88f2ce0811a4c35ce80a6",
+          "current_sha256": "3201868d5994fea0f4295f541ec758062636954cec3958ab2c36fe662f85f155",
+          "fraction_changed_gt_8_of_255": 0.18916
+        },
+        "03.png": {
+          "previous_sha256": "24ffc7ce96a85737a49132860e476354cdd807e9071478fd11a1cf126dd099f8",
+          "current_sha256": "4244f386791c06dedbb7280471a1fce088b3f43a911df84c8ffc913f5877f152",
+          "fraction_changed_gt_8_of_255": 0.29805
+        },
+        "04.png": {
+          "previous_sha256": "4da9658fa93a59bdfed92503e736f46f102142385cdfd9d653dc9477f211fe51",
+          "current_sha256": "08db0256d3cfa69a0eabbe60c9b49720014993955c0b879ca97b0431d91620c2",
+          "fraction_changed_gt_8_of_255": 0.24457
+        }
+      },
+      "detail_frame": 73,
+      "reflection_control": {
+        "projected_box_px": [
+          525,
+          870,
+          791,
+          898
+        ],
+        "inside_pixels_gt_20": 2516,
+        "outside_pixels_gt_20": 6,
+        "mean_abs_max_rgb_inside": 60.399,
+        "mean_abs_max_rgb_outside": 0.437
+      }
+    }
+  ]
+}

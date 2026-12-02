@@ -1,0 +1,60 @@
+{
+  "unit": "metre; positive contact displacement means clearance",
+  "pot_centers_minus_support": [
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001
+  ],
+  "432_pot_rim_contacts_range": [
+    -0.001,
+    -0.001
+  ],
+  "roof_tile_edge_minus_sheathing": [
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001
+  ],
+  "distance_pipe_joint_to_transition_endcap": {
+    "дом → передний стык": 0.0,
+    "передний стык → руина": 0.0,
+    "руина → задний стык": 0.0,
+    "задний стык → дом": 0.0
+  },
+  "bridge_foot_contact_-1": [
+    -0.07759,
+    -0.09536,
+    -0.1833,
+    -0.1833
+  ],
+  "bridge_foot_contact_1": [
+    -0.09538,
+    -0.07761,
+    -0.20592
+  ],
+  "cistern_three_sleeves_transverse_axis_error_m": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

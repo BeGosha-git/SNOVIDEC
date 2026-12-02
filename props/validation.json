@@ -1,0 +1,31 @@
+{
+  "blender": "5.3.0",
+  "asset_collections": 114,
+  "far_collections": 96,
+  "base_triangles": 112813,
+  "packed_local_pbr": 90,
+  "file_libraries": 0,
+  "shader_groups": [
+    "01 · Патина памяти",
+    "04 · Стеклянная минута",
+    "05 · Живая инженерия"
+  ],
+  "failures": [],
+  "render_device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "renders": [
+    "01_port.png",
+    "02_workbench.png",
+    "03_materials.png",
+    "catalog_01_front.png",
+    "catalog_01_back.png",
+    "catalog_02_front.png",
+    "catalog_02_back.png",
+    "catalog_03_front.png",
+    "catalog_03_back.png",
+    "catalog_04_front.png",
+    "catalog_04_back.png",
+    "catalog_05_front.png",
+    "catalog_05_back.png"
+  ],
+  "embedded_previews": 114
+}

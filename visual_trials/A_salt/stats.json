@@ -1,0 +1,18 @@
+{
+  "seed": 112903,
+  "blender": "5.3.0",
+  "render": "Cycles",
+  "samples": 96,
+  "resolution": [
+    1440,
+    900
+  ],
+  "mesh_objects": 218,
+  "instanced_objects": 0,
+  "vertices": 248483,
+  "polygons": 157887,
+  "triangles": 330132,
+  "collections": 28,
+  "packed_pbr_images": 18,
+  "native_materials": 30
+}
