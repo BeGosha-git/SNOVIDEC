@@ -66,7 +66,7 @@ def save_atomic(canvas,name):
 
 
 def draw_board(entries,compare=False):
-    if compare:entries=[c for c in entries if c['before']]
+    if compare:entries=[c for c in entries if c['before'] and c['name'] in ('street','overview')]
     if not entries:return
     cols=2 if len(entries)>1 or compare else 1
     w=960 if compare else 880
@@ -84,7 +84,7 @@ def draw_board(entries,compare=False):
             with Image.open(ROOT/name) as im:
                 photo=ImageOps.contain(im.convert('RGB'),(w,h),Image.Resampling.LANCZOS)
             sheet.paste(photo,(x+(w-photo.width)//2,y+(h-photo.height)//2))
-            caption=c['title']+(' · '+('исходный' if j==0 else 'текущий') if compare else '')
+            caption=c['title']+(' · '+('до правки' if j==0 else 'после правки') if compare else '')
             draw.text((x,y+h+8),caption,font=font(22),fill=TEXT)
     save_atomic(sheet,'hero-compare.jpg' if compare else 'contact.jpg')
 

@@ -12,6 +12,8 @@ from materials import all_materials,LIB
 from dressing import dress, line, shell
 from groves import plant_groves
 from working_gear import equip
+from coastal_ground import footings
+from harbour_life import dress_coast
 
 def device(scene):
     scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -110,11 +112,15 @@ def build():
     report=build_quarter(s);recs=report['cameras']
     if isinstance(recs,dict):recs=[dict(v,name=k) for k,v in recs.items()]
     report['cameras']=recs
+    report['foundation_rings']=footings(s,report)
     report['dressing']=dress(s,report)
     report['trees']=plant_groves(s,report)
     report['market_lamp_xyz']=market_lamp(s,report['buildings'])
     report['street_works_xyz']=equip(s,report)
+    report['coastal_relief']=dress_coast(s,report)
     report['materials']=all_materials()
+    from deck_finish import finish
+    finish(s,report)
     lighting(s,recs);report['practical_lamps_xyz']=practical_lamps(s,recs)
     for i,rec in enumerate(recs):
         rec['file']=f'view-{i+1:02d}.jpg'
@@ -122,7 +128,8 @@ def build():
         ob=camera(s,rec['camera_id'],rec['eye'],rec['target'],rec.get('lens',rec.get('lens_mm',30)))
         marker=s.timeline_markers.new(rec['name'],frame=1+i*24);marker.camera=ob
     s.frame_end=1+(len(recs)-1)*24;s.frame_set(1);s.camera=s.objects[recs[0]['camera_id']]
-    s.cycles.samples=36;s.cycles.use_denoising=True;s.cycles.max_bounces=7;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=4;s.cycles.transparent_max_bounces=5
+    s.cycles.samples=64;s.cycles.use_denoising=True;s.cycles.pixel_filter_type='BLACKMAN_HARRIS';s.cycles.filter_width=1.55
+    s.cycles.max_bounces=7;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=4;s.cycles.transparent_max_bounces=7
     report['renderer']=device(s)
     s.render.resolution_x=1440;s.render.resolution_y=900;s.render.resolution_percentage=100
     s.render.image_settings.file_format='JPEG';s.render.image_settings.color_mode='RGB';s.render.image_settings.quality=95;s.render.filepath='//view-01.jpg'
@@ -144,7 +151,7 @@ def render(draft=False):
     rep=json.loads((HERE/'district.json').read_bytes());times={}
     for i,r in enumerate(rep['cameras']):
         s.frame_set(1+i*24);s.camera=s.objects[r['camera_id']]
-        s.render.resolution_percentage=36 if draft else 100;s.cycles.samples=6 if draft else 36
+        s.render.resolution_percentage=36 if draft else 100;s.cycles.samples=8 if draft else 64
         out=HERE/r['file']
         if draft:out=Path(bpy.app.tempdir)/('district-preview-'+r['file'])
         s.render.filepath=str(out);t=time.perf_counter();bpy.ops.render.render(write_still=True);times[r['file']]=round(time.perf_counter()-t,2)

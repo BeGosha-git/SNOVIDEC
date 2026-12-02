@@ -55,6 +55,12 @@ def validate():
     assert evidence['verified_cadastral_ids']==150
     assert evidence['blend_sha256']==checksum(district/'D01.blend')
     assert len(evidence['camera_checks'])==5
+    base=read(district/'baseline.json')
+    assert len(base['cameras'])==evidence['camera_pairs']==5
+    assert base['revision']==evidence['previous_revision']
+    for i,view in enumerate(base['cameras'],1):
+        assert view['sha256']==checksum(district/f'before-{i:02}.jpg')
+    assert evidence['physical_contacts']['buildings']==288
     for view in evidence['camera_checks']:
         assert view['sha256']==checksum(district/view['image'])
     for required in ('before-01.jpg','before-02.jpg','contact.jpg','hero-compare.jpg','STYLE.md'):

@@ -3,9 +3,21 @@
   "device": [
     "NVIDIA GeForce RTX 4060 Laptop GPU"
   ],
-  "blend_sha256": "344d95dd00997c4fccac703e772f840f7915eb28735f52d7c9a3405e5d42b12c",
-  "packed_images": 0,
-  "local_images": 35,
+  "blend_sha256": "40ac5b0886d0eae6b166d0037dd09c57d8cbb1a84d0c9104bf7be4f6cfb8a946",
+  "packed_images": 15,
+  "local_images": 48,
+  "previous_revision": "d3af6603cdbc7c16fe2028c46aa402e015fc7773",
+  "camera_pairs": 5,
+  "physical_contacts": {
+    "buildings": 288,
+    "perimeter_probes": 9406,
+    "minimum_embed_m": 0.32,
+    "minimum_masonry_overlap_m": 0.012,
+    "maximum_terrain_above_floor_m": 0.0396,
+    "highest_terrain_address": "B00320",
+    "cargo_objects": 60,
+    "maximum_cargo_contact_error_m": 0.0
+  },
   "verified_cadastral_ids": 150,
   "materials_mapped": {
     "brass": "brass",
@@ -18,6 +30,9 @@
     "lamp_opal": "lamp_opal",
     "limestone": "limestone",
     "linen": "linen",
+    "needles_green": "морская хвоя",
+    "needles_shade": "морская хвоя",
+    "needles_wind": "морская хвоя",
     "painted_timber": "painted_timber",
     "patina": "patina",
     "plaster": "plaster",
@@ -30,35 +45,41 @@
     "Q_endgrain": "timber",
     "Q_iron": "iron",
     "Q_mortar": "mortar",
+    "Q_painted_roof": "painted_roof",
     "Q_plaza": "cobble",
     "Q_quay": "quay",
     "Q_quay_dark": "quay",
     "Q_reed": "foliage",
+    "Q_roof_tin": "roof_tin",
+    "Q_shopglass": "glass",
     "Q_steps": "steps",
     "Q_tarnish": "brass",
-    "Q_terrain": "terrain",
+    "Q_terrain": "coastal strata",
     "Q_water": "water",
     "Q_wood": "timber",
+    "Q_yard_gravel": "yard_gravel",
+    "Q_yard_rut": "yard_rut",
     "rope": "rope",
     "slate": "slate",
     "stone": "stone",
     "terra": "terra",
     "timber": "timber",
-    "windowlight": "windowlight"
+    "windowlight": "windowlight",
+    "Настил / торцы и волокна": "weathered_planks / продольный раскрой"
   },
   "camera_checks": [
     {
       "name": "street",
       "image": "view-01.jpg",
-      "sha256": "ebaf6438248eac2982d6585aaab6f69e16d1c28d07a1def090374613acd9e041",
-      "eye_to_surface_m": 1.65,
+      "sha256": "92206baea5c4dea0bebf801734d9bb68da1661780436b7301027dbe1ab8dc460",
+      "eye_to_surface_m": 1.649,
       "rgb_white_fraction": 0.0,
-      "rgb_black_fraction": 0.00032
+      "rgb_black_fraction": 9e-05
     },
     {
       "name": "overview",
       "image": "view-02.jpg",
-      "sha256": "6cb2e9fee364ff90f9ea6bb94d4f5d877c922accdbe96b5f889ec8ef40a32c9b",
+      "sha256": "e32e27cd42d3e7bf9e1213e5deb51cbfd762235d38dfb8538cf2b722deb4079f",
       "eye_to_surface_m": 63.804,
       "rgb_white_fraction": 0.0,
       "rgb_black_fraction": 0.0
@@ -66,7 +87,7 @@
     {
       "name": "quay",
       "image": "view-03.jpg",
-      "sha256": "fdafc3797e4dacb48ff25087d81670a93aa8c5a94cb642d51bb844cfccbfae21",
+      "sha256": "fd3ffdc9e5d88056273b63fbd794591895341b681ffb2cfdd1ce59646d50edaa",
       "eye_to_surface_m": 1.65,
       "rgb_white_fraction": 0.0,
       "rgb_black_fraction": 0.0
@@ -74,18 +95,18 @@
     {
       "name": "market",
       "image": "view-04.jpg",
-      "sha256": "f0821840b65fde5a5e9ecbcdf4e97362a5ec07d254c8ec6bca95f0d9635b4236",
-      "eye_to_surface_m": 1.65,
+      "sha256": "725b77be512bcd3dfed17d7015381493912d6dc37184caaabe0d6e5a26afe26a",
+      "eye_to_surface_m": 1.652,
       "rgb_white_fraction": 0.0,
-      "rgb_black_fraction": 0.0028
+      "rgb_black_fraction": 0.00494
     },
     {
       "name": "promenade",
       "image": "view-05.jpg",
-      "sha256": "1c73aebb08f8a77dd2bc4dd11747cfd099297578328d509b2f6f289c2549569d",
+      "sha256": "fb0d3e66bb596026770b877484febd621dd7befa148230741179b9da801fa668",
       "eye_to_surface_m": 1.65,
       "rgb_white_fraction": 0.0,
-      "rgb_black_fraction": 0.0
+      "rgb_black_fraction": 0.00018
     }
   ],
   "benchmark": {
@@ -98,21 +119,21 @@
     "runs": [
       {
         "samples": 12,
-        "seconds": 4.751
+        "seconds": 18.75
       },
       {
         "samples": 36,
-        "seconds": 4.756
+        "seconds": 20.019
       },
       {
         "samples": 12,
-        "seconds": 4.544
+        "seconds": 18.907
       },
       {
         "samples": 36,
-        "seconds": 4.679
+        "seconds": 19.831
       }
     ],
-    "mean_absolute_display_decoded_linear_rgb": 0.00795
+    "mean_absolute_display_decoded_linear_rgb": 0.007501
   }
 }

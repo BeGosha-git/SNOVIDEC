@@ -86,7 +86,7 @@ class Batch:
         mesh.polygons.foreach_set('material_index',self.slots);mesh.polygons.foreach_set('use_smooth',self.smooth)
         ob=bpy.data.objects.new(name,mesh);col.objects.link(ob)
         if bevel:
-            mod=ob.modifiers.new('Worn arrises','BEVEL');mod.width=bevel;mod.segments=2;mod.limit_method='ANGLE';mod.angle_limit=.75
+            mod=ob.modifiers.new('Worn arrises','BEVEL');mod.width=bevel;mod.segments=4;mod.limit_method='ANGLE';mod.angle_limit=.66;mod.harden_normals=True
             n=ob.modifiers.new('Planar faces','WEIGHTED_NORMAL');n.keep_sharp=True
 
 
@@ -128,7 +128,7 @@ def _opening(sh,wood,detail,f,wall,u,base,story,bay,ground,door,shape,lit,ruined
     shoulder=bay/2-rw
     for sign in (-1,1):sh.block(wall,f,u+sign*(rw+shoulder/2),0,z,shoulder,.32,height)
     # Continuous upper wall strip, open to the recessed arch, with real inner soffit.
-    seg=(20 if lod==2 else 12 if lod==1 else 8)
+    seg=(38 if lod==2 else 22 if lod==1 else 12)
     vs=[];fs=[]
     for k in range(seg+1):
         t=math.pi*k/seg;a=_arch(f,u,z,spring,rw,rz,t,0);b=_arch(f,u,z,spring,rw,rz,t,depth)
@@ -310,12 +310,14 @@ def _balcony(items,f,u,z,half,lod):
 
 
 def _wall_drain(items,f,u,eave,level):
-    end=.43
+    end=-.015
     nodes=[f(u,-.18,eave-.04),f(u,-.18,end+.25)]
     for k in range(1,12):
         a=k*math.pi/22;nodes.append(f(u-.20*(1-math.cos(a)),-.18,end+.25-.20*math.sin(a)))
-    nodes.extend([f(u-.35,-.18,end+.05),f(u-.35,.045,end+.05)])
-    items.pipe('patina',nodes,.078 if level=='near' else .063,18 if level=='near' else 10)
+    nodes.extend([f(u-.28,-.20,end+.046),f(u-.31,-.28,end+.029)])
+    items.pipe('patina',nodes,.078 if level=='near' else .063,32 if level=='near' else 18)
+    items.block('stone',f,u-.31,-.30,-.058,.35,.39,.064)
+    for j in range(7):items.block('iron',f,u-.445+j*.045,-.32,-.001,.016,.25,.015)
     for i in range(max(1,int(eave/2.65))):
         z=1.09+i*2.6
         if z>=eave-.3:continue
@@ -429,8 +431,8 @@ def build_facade(building_id,role,width,depth,height,seed=0,detail='near'):
         items.block('brass',ff,u,-.65,z-.17,.23,.23,.05)
         items.block('iron',ff,u,-.65,z-.42,.21,.21,.046)
     # Each house has at most three draw-object groups regardless of the number of openings.
-    sh.finish(name+'_Masonry',col,.006 if detail=='near' else 0)
-    join.finish(name+'_Reveals',col)
+    sh.finish(name+'_Masonry',col,.018 if detail=='near' else .009 if detail=='mid' else 0)
+    join.finish(name+'_Reveals',col,.006 if detail=='near' else 0)
     items.finish(name+'_Hardware',col)
     col['mesh_objects']=len(col.objects);col['storeys']=floor_count
     col['source_address']=entry.get('address','')

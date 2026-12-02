@@ -118,8 +118,21 @@ def dress(scene,report):
         obj=bpy.data.objects.new(name,None);root.objects.link(obj);obj.instance_type='COLLECTION';obj.instance_collection=template
         obj.location=xyz;obj.rotation_euler.z=angle;obj.scale=(scale,)*3;obj.empty_display_size=.15;return obj
     rng=random.Random(2412);plants=[plant(n) for n in (19,21,37)]
+    ground=bpy.context.evaluated_depsgraph_get()
+    def supported(point):
+        for lift in (.91,2.65):
+            for x,y in ((0,0),(.18,0),(-.18,0),(0,.18),(0,-.18),(.39,.27),(-.39,-.27)):
+                start=point+Vector((x,y,lift))
+                hit,surface,normal,_,obj,matrix=scene.ray_cast(ground,start,(0,0,-1),distance=lift+5)
+                if hit and abs(normal.z)>.57 and surface.z<point.z+1.35:
+                    return surface,obj.name,[list(row) for row in matrix]
+        return None
+    plants_placed=0
     for i,p in enumerate(report.get('plant_points',[])):
-        instance('Куст в защищённом кармане',plants[i%3],location(p),rng.random()*TAU,rng.uniform(.52,1.18))
+        contact=supported(location(p))
+        if contact:
+            instance('Куст в защищённом кармане',plants[i%3],contact[0]-Vector((0,0,.024)),rng.random()*TAU,rng.uniform(.52,1.18))
+            plants_placed+=1
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'visual_trials'/'looks'))
     from quayside import _prototype
     cargo=[]
@@ -128,12 +141,18 @@ def dress(scene,report):
         for data,m in parts:
             obj=bpy.data.objects.new(key,data);c.objects.link(obj);obj.matrix_world=Matrix.Translation(-mid)@m
         cargo.append((c,hi.z-lo.z))
+    contacts=[]
     for i,p in enumerate(report.get('prop_points',[])):
         template,height=cargo[i%2];h=(.38 if i%2==0 else .78)*rng.uniform(.9,1.1)
-        instance('Груз у рабочего входа',template,location(p),p.get('yaw',0) if isinstance(p,dict) else rng.random()*TAU,h/height)
+        contact=supported(location(p))
+        if not contact:raise ValueError(('Груз без опоры',p))
+        base,support,matrix=contact
+        ob=instance('Груз у рабочего входа',template,base-Vector((0,0,.003)),p.get('yaw',0) if isinstance(p,dict) else rng.random()*TAU,h/height)
+        contacts.append(dict(object=ob.name,point=list(base),support=support,matrix=matrix))
     for i,p in enumerate(report.get('berth_points',[])):
         c,length=boat(i);o=instance('Шлюпка на швартове',c,location(p),p['yaw'],1)
         bow=location(p)+Vector((math.cos(p['yaw'])*length*.48,math.sin(p['yaw'])*length*.48,.43))
         tie=Vector(p['tie']);line(root,'Швартовный конец',[[bow.lerp(tie,j/16)-Vector((0,0,.18*math.sin(math.pi*j/16))) for j in range(17)]],'rope',.019)
     result={k:len(report.get(k,[])) for k in ('plant_points','prop_points','berth_points')}
+    result['cargo_contacts']=contacts;result['plants_placed']=plants_placed
     result['sea_cells']=water_mesh(scene,report.get('berth_points',[]));return result

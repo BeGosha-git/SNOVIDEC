@@ -7,6 +7,10 @@ HERE=Path(__file__).resolve().parent
 LIB=HERE.parent/'shader_study'/'sources'
 # The period describes the visible area of the scan, not the size of one stone.
 FINISH={
+    'yard_gravel':('coast_sand_rocks_02',2.9,(.22,.18,.13),.78,0),
+    'yard_rut':('brown_mud_rocks_01',2.8,(.135,.091,.063),.57,0),
+    'roof_tin':('rusty_painted_metal',2.7,(.155,.164,.154),.59,.38),
+    'painted_roof':('rusty_painted_metal',2.7,(.16,.267,.234),.52,.46),
     'stone':('rock_face_03',2.30,(.48,.48,.39),.65,.0),
     'limestone':('rock_face_03',2.65,(.67,.59,.43),.71,.0),
     'plaster':('worn_cracked_plaster',3.75,(.57,.57,.49),.79,0),
@@ -37,6 +41,7 @@ ALIASES={'wood':'timber','curb':'steps','plaza':'cobble','soil':'mortar','earth'
 
 def classify(name):
     key=re.sub(r'\.\d{3}$','',name.lower()).removeprefix('q_')
+    if key=='shopglass':return 'glass'
     if key in ALIASES:return ALIASES[key]
     if key in FINISH or key in ('water','windowlight','lamp_opal','foliage','glass','interior'):return key
     return next((k for k in sorted(FINISH,key=len,reverse=True) if key.startswith(k+'_')),None)
@@ -124,6 +129,17 @@ def design(mat,kind):
         oxidized=mapval(weather,.34,.62,.10,.92,(-310,-760))
         worn=mix((.255,.112,.039,1),grain,.68,'MULTIPLY',(80,760))
         surface=mix(worn,surface,oxidized,'MIX',(470,700))
+    if kind=='quay':
+        elev=node('ShaderNodeSeparateXYZ','Отметка прилива',(-880,-840));wire(pos,elev.inputs[0])
+        line=mapval(elev.outputs['Z'],.12,1.28,.88,.0,(-460,-800))
+        surface=mix(surface,(.19,.24,.15,1),line,'MULTIPLY',(450,750))
+        variance=mix(variance,(.28,.28,.28,1),line,'MIX',(240,-60))
+    if kind.startswith('plaster'):
+        coord=node('ShaderNodeTexCoord','Высота местной стены',(-1220,-900))
+        elev=node('ShaderNodeSeparateXYZ','Цоколь, карниз',(-900,-930));wire(coord.outputs['Generated'],elev.inputs[0])
+        low=mapval(elev.outputs['Z'],.02,.28,.82,.01,(-400,-920))
+        deposits=mix((.35,.33,.24,1),(.70,.73,.57,1),weather,'MIX',(200,800))
+        surface=mix(surface,deposits,low,'MULTIPLY',(510,720))
     wire(surface,p.inputs['Base Color'])
     wire(variance,p.inputs['Roughness'])
     if metal:
@@ -135,6 +151,12 @@ def design(mat,kind):
 def all_materials():
     result={}
     for m in list(bpy.data.materials):
+        if m.name.startswith('needles_'):
+            from pinewood import pine_material
+            pine_material(m,m.name);result[m.name]='морская хвоя';continue
         kind=classify(m.name)
-        if kind:design(m,kind);result[m.name]=kind
+        if kind=='terrain':
+            from ground_material import apply_ground
+            m.use_nodes=True;apply_ground(m);result[m.name]='coastal strata'
+        elif kind:design(m,kind);result[m.name]=kind
     return result

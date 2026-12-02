@@ -1,0 +1,60 @@
+[
+  {
+    "asset": "shrub_02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "publisher": "Poly Haven",
+    "license": "CC0-1.0",
+    "source_hashes": {
+      "shrub_02_1k.gltf": "99de0a70fe88ad414615cc8d8e020617c8512e2abfe08b911b153a6fcc40d93e",
+      "textures/shrub_02_arm_1k.jpg": "7186bf604d5c02f873aef6de2346cc06b6fa48f47d054edbef36d2c3772c0890",
+      "textures/shrub_02_nor_gl_1k.jpg": "54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7",
+      "shrub_02.bin": "5c1b79da1cfdbac90599542ccd1f75ba433a3a4d356b1ea03655adb39b0e2c96",
+      "textures/shrub_02_diff_1k.jpg": "9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8"
+    },
+    "geometry_faces": 11200,
+    "sha256": "9f5b52a8a61963f2277cf22c17e7cf36002b9ad5197221e070b6b4b911956c2d"
+  },
+  {
+    "asset": "coast_rocks_02",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "publisher": "Poly Haven",
+    "license": "CC0-1.0",
+    "source_hashes": {
+      "coast_rocks_02_1k.gltf": "493b65e80b120deb6634dd1315add9fafb656616f1e27502494b6878613855c0",
+      "textures/coast_rocks_02_diff_1k.jpg": "a1dc4e2d18679712dbab2e924eb2132a23ba8566b51734078fd2f62c2b78febe",
+      "coast_rocks_02.bin": "ed06872c8d06f415cde38f6093dc555b175e73b54838f8f16c163c9bdfca05be",
+      "textures/coast_rocks_02_arm_1k.jpg": "ea492168ef17e3392974ae1b938f5c2b9297f00299e9450cab504332d8454e66",
+      "textures/coast_rocks_02_nor_gl_1k.jpg": "3d5f52a5e53e18c4e85b7928bfe3ea13b6250831a4a52768700f96ae58a8098a"
+    },
+    "geometry_faces": 12000,
+    "sha256": "cba0ecfa64f6fc4a95d4cff964730d50f097b23a84ba946a064a946ae81fce1e"
+  },
+  {
+    "asset": "tree_small_02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "publisher": "Poly Haven",
+    "license": "CC0-1.0",
+    "source_hashes": {
+      "tree_small_02_1k.gltf": "3062a709614c05b80fdc1e56583998bc3cb1027b0d52f956c8ecfb882ff8ca6d",
+      "textures/tree_small_02_branch_nor_gl_1k.jpg": "a2efae9e7fede259601188cd5cb7e561fc502bd87e04d862a9532b2d8e647a62",
+      "textures/tree_small_02_branch_diff_1k.jpg": "a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb",
+      "textures/tree_small_02_branch_arm_1k.jpg": "8968b46d76c67da09ebbf4eed04b8123c9e0ddf5b55d123968b35b32aa76d27a",
+      "textures/tree_small_02_leaves_nor_gl_1k.jpg": "8c72e04fb23e16ae1df79c01385a638473d1dd4dede3d51e83d70153c129f09b",
+      "textures/tree_small_02_leaves_diff_1k.jpg": "261e7d7a5ac7d2e16ea8823ff8510be8f3f615999724232994039ad2885e5c36",
+      "textures/tree_small_02_leaves_arm_1k.jpg": "71f81374daf5a8f3e6eb2c694264a1769fdb0bea508178e4105618eecea83c3e",
+      "textures/tree_small_02_nor_gl_1k.jpg": "9c83be074c950ea1b94c732c0c0291b53b9ba357f932d378bafe3ca3b4418871",
+      "textures/tree_small_02_diff_1k.jpg": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404",
+      "textures/tree_small_02_arm_1k.jpg": "891c5a1bb124292984b01558e9f2b0302d27d2fa3ccf9dfc6c34f9ea4ca24e6c",
+      "tree_small_02.bin": "8da6c3c389ad8748286d1b7488cd827f75ebdad9d8f59ef7dfb0916df5edc634"
+    },
+    "geometry_faces": 42885,
+    "sha256": "e86fe24936c7e8b0db8900b93b4c17bd3e4144b8e68c69f4d295af8df206c41c"
+  }
+]

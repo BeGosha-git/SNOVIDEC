@@ -66,5 +66,73 @@
       "rough": "17e6a4cab6d42576ce0bffecc53ba364d18a40b5d941471273b947e6f347a3b5",
       "height": "350df3c04eeb9a8eee0c4164d5887c79b4d17a21006b8ee77dec928b15fadd66"
     }
+  },
+  {
+    "id": "aerial_grass_rock",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "size_cm": [
+      15000,
+      15000
+    ],
+    "sha256": {
+      "color": "1a2ddfa4652adbe00447b940c40019d46f4b88245bc1b341cdf622c2110b7bc5",
+      "rough": "fc0fff40e3378f2f54d225db6e3e566a8563bb2c143eef0f09b543c9d4698776",
+      "height": "402db9334208ac6b505e4aa955ee9564d04073e5507b49adfc84282c26181dc8"
+    }
+  },
+  {
+    "id": "brown_mud_rocks_01",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "size_cm": [
+      1299.996018409729,
+      1299.996018409729
+    ],
+    "sha256": {
+      "color": "aa4b314c8e488c2d3d0db399e1023420ffb2198293f7ed07441bde7e70c8c57e",
+      "rough": "7e3be7bd34556f174a4a201ad4735873c575a60dd9a5a7032e160a169c5428ac",
+      "height": "d0fa5d1baeeb62c54eb99a05947336b9fd91e19d7ce9a58c8dcc2c6c807622d4"
+    }
+  },
+  {
+    "id": "coast_sand_rocks_02",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "size_cm": [
+      15000,
+      15000
+    ],
+    "sha256": {
+      "color": "98a8850f24cba18e4c99e46c56f5675f910809ee7f75df3e8587ec9e27088ed6",
+      "rough": "1751909cb470fb6cb2a7e01b2dfb9e009088a0dafa5ea6fba43fb5a1215ec6fa",
+      "height": "109dfa81b1085e1b1d32ba740c0efb04b06e0b497925ef8e58e9c3c0e6753617"
+    }
+  },
+  {
+    "id": "rocky_terrain_02",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "size_cm": [
+      90000,
+      90000
+    ],
+    "sha256": {
+      "color": "9b042fe0618ffbc3650592456d7d8d265ba9a1cb5ce802f5f1d86b7ee79508a1",
+      "rough": "89f3c7b9e467160a821cbac32a1fdfd75f13cb87c9deeb22099d16677a711126",
+      "height": "84a544dad4d12da56962297dbc7c64813c918ca4942cc8b71b5a18799e454c24"
+    }
   }
 ]

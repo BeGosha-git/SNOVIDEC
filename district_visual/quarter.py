@@ -63,6 +63,8 @@ class _Batch:
     def prism(self,g,m,pts,depth):
         self.between(g,m,[p-V((0,0,depth)) for p in pts],pts)
     def between(self,g,m,low,high):
+        if len(high)>=3 and (high[1]-high[0]).cross(high[2]-high[0]).z<0:
+            low=list(reversed(low));high=list(reversed(high))
         n=len(low);self.mesh(g,m,low+high,[tuple(reversed(range(n))),tuple(range(n,2*n))]+[(i,(i+1)%n,(i+1)%n+n,i+n) for i in range(n)])
     def tube(self,g,m,points,r,n=10):
         pts=[V(p) for p in points];rings=[];old=None
@@ -218,10 +220,8 @@ def _roadstrip(batch,e,around,junctions,near_views):
             if stair:
                 top=max(level0,level1);p0=lp.copy();p1=p.copy();p0.z=top;p1.z=top
                 corners=[p0-ls*wide,p0+ls*wide,p1+side*wide,p1-side*wide]
-                batch.prism(g,'Q_steps',corners,max(.055,abs(level1-level0)+.035))
-                higher=p0 if level1>level0 else p1;ns=ls if level1>level0 else side
-                band=.065
-                batch.face(g,'Q_curb',[higher-ns*wide+up*.002,higher+ns*wide+up*.002,higher+ns*wide+along*(band if level1>level0 else -band)+up*.002,higher-ns*wide+along*(band if level1>level0 else -band)+up*.002])
+                from coastal_ground import tread
+                tread(batch,g,corners,i,abs(level1-level0),width)
             elif is_pier:
                 ng=max(1,math.ceil(_xy(p-lp).length/.22))
                 for j in range(ng):
@@ -490,6 +490,15 @@ def build_quarter(scene):
     edges=_edge_set(city['streets']);around,nodes,nearest=_contacts(edges)
     land_z=_surface(edges,houses);batch=_Batch(scene);up=V((0,0,1))
     fits={h['id']:_fit(h) for h in houses}
+    upper=[h for h in city['buildings'] if h['district_id']=='D02' and (h['street_id']=='S002' or int(h['id'][1:])%3!=1) or (h['district_id']=='D03' and int(h['id'][1:])%4==0)]
+    shelves=[]
+    for h in houses+upper:
+        poly,_,_,_,mid,_,_=_fit(h)
+        radius=max(_xy(p-mid).length for p in poly)
+        shelves.append((mid,radius))
+    sites=kdtree.KDTree(len(shelves))
+    for idx,(mid,radius) in enumerate(shelves):sites.insert((mid.x,mid.y,0),idx)
+    sites.balance()
     sr={i:['D01 / 02 Streets / '+i] for i in sorted({e['street_id'] for e in edges})}
     polylist=[(h['id'],fits[h['id']][0]) for h in houses]
     def near_plot(p,exclude=''):
@@ -529,36 +538,46 @@ def build_quarter(scene):
         n=math.ceil(_xy(b-a).length/(9 if j in (0,len(shore)-2) else 3.1))
         shore_curve.extend(a.lerp(b,i/n) for i in range(n))
     shore_curve.append(shore[-1])
-    offsets=[-23,-15,-8,-2.7,0,1.6,3,4.6]+list(range(7,265,4))+list(range(269,730,11))+list(range(736,1380,28))
+    offsets=[-23,-15,-8,-5.8,-4.6,-3.7,-2.7,0,1.6,3,4.6]+list(range(7,265,4))+list(range(269,730,9))+list(range(736,1530,13))
     # Parallel cross-sections cannot cross on the inside of a bend. The distant
     # mountain terraces use elevations from the upper districts of the same survey.
     far_survey=[{**e,'points':[_local(p) for p in e['polyline_xyz']]} for street in city['streets'] for e in street['segments'] if e['type']!='pier']
     uphill_z=_surface(far_survey,city['buildings'])
     land_normal=_right(arc[-1]-arc[0])
-    verts=[]
+    verts=[];ground_masks=[]
+    from coastal_ground import uplands, smoothstep
     for i,p in enumerate(shore_curve):
         outside=max(0.,(arc[0]-p).dot(_xy(arc[1]-arc[0]).normalized()),(p-arc[-1]).dot(_xy(arc[-1]-arc[-2]).normalized()))
         wild=min(1.,outside/35.)
         for off in offsets:
             pos=p+land_normal*off
+            path_weight=0.
             if off<6:zz=p.z-.22
             else:
                 survey=land_z(pos);dist,foot,e=nearest(pos)
                 # Terrain sits below the road deck; room for grade transitions and drains.
                 cut=.22+.045*min(6,abs(foot.z-survey))+(.13 if e['type']=='stairs' else 0)
                 blend=min(1,max(0,(dist-e['width_m']*.5)/12))
+                path_weight=1-smoothstep((dist-e['width_m']*.5)/6.)
                 zz=(1-blend)*foot.z+blend*survey-cut
                 zz+=blend*.20*math.sin(pos.x*.036)*math.sin(pos.y*.051)
-                if off>235:
-                    w=min(1,(off-235)/40);zz=(1-w)*zz+w*(uphill_z(pos)-.26)
-                if off>650:
-                    rise=min(1,(off-650)/620)
-                    zz+=rise*(52+28*math.sin(pos.x*.0031)+22*math.cos(pos.y*.0066))
-            if off<-2.7:zz=min(zz,-1.7-(abs(off)-2.7)*.13)
+                if off>100:
+                    w=smoothstep((off-100)/115)*smoothstep(dist/32)
+                    zz=(1-w)*zz+w*(uphill_z(pos)-.26)
+                zz+=uplands(pos,off)
+            if off < -3.69:zz=min(zz,-1.8-(abs(off)-3.69)*.14)
             if wild and off<30:
                 tide=max(-1.6,min(2.6,-.30+(off+3)*.117+.13*math.sin(pos.x*.117)+.14*math.sin(pos.y*.056)))
                 zz=zz*(1-wild)+tide*wild
+            if off>6:
+                # Keep the native surveyed floor clear even at the edge of an uphill parcel.
+                for _,idx,dd in sites.find_n((pos.x,pos.y,0),4):
+                    mid,radius=shelves[idx]
+                    if zz>mid.z-.23 and dd<radius+20:
+                        w=smoothstep((dd-radius-4)/16)
+                        zz=min(zz,(mid.z-.23)*(1-w)+zz*w)
             pos.z=zz;verts.append(pos)
+            ground_masks.append((min(1,max(0,(off+3)/15)),path_weight,smoothstep((off-210)/240)))
     nc=len(offsets)
     batch.mesh('D01 / 00 Land','Q_terrain',verts,[(i*nc+j,i*nc+j+1,(i+1)*nc+j+1,(i+1)*nc+j) for i in range(len(shore_curve)-1) for j in range(nc-1)])
     # Water is continuous to the horizon, also below the piers and their piles.
@@ -703,12 +722,15 @@ def build_quarter(scene):
     gardens,garden_plants=_service_gardens(batch,houses,fits,land_z,nearest,near_plot,door_links,(square,radius))
     plants.extend(garden_plants)
     # Real roof silhouettes beyond the upper edge are selected from D02. Background identity is recorded separately.
-    upper=[h for h in city['buildings'] if h['district_id']=='D02' and (h['street_id']=='S002' or int(h['id'][1:])%3!=1) or (h['district_id']=='D03' and int(h['id'][1:])%4==0)]
     for h in upper:
         poly,front,axis,ins,mid,w,d=_fit(h);src=build_facade(h['id'],h['kind_ru'],w,d,h['roof_z_m']-h['base_z_m'],int(h['id'][1:]),'far')
         ob=bpy.data.objects.new(h['id']+' · нагорная сторона',None);ob.instance_type='COLLECTION';ob.instance_collection=src;ob.location=mid;ob.rotation_euler.z=math.atan2(axis.y,axis.x);ob['source_id']=h['id'];batch.col(h['district_id']+' / uphill background').objects.link(ob)
         batch.between(h['district_id']+' / skyline foundations','Q_quay_dark',[p-up*2.5 for p in poly],[p-up*.03 for p in poly])
     batch.flush()
+    land=next(o for o in scene.objects if o.name.endswith(' / Q_terrain'))
+    for idx,name in enumerate(('coast_inland','worn_path','high_country')):
+        layer=land.data.attributes.new(name,'FLOAT','POINT')
+        layer.data.foreach_set('value',[v[idx] for v in ground_masks])
     # Verify reachability using the original node labels and actual retained edge subset.
     seen=set();todo=deque([next(iter(around))])
     while todo:

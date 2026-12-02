@@ -11302,54 +11302,109 @@
    "sha256": "2532d7aa3eae5c7b9220d62d6a476a40d0818440cca326787ad5d3f20d8b9322"
   },
   {
+   "path": "district_visual/baseline.json",
+   "bytes": 1713,
+   "sha256": "dd9dfcf2840449f59f59e024106b5077f9d1bd7dbb8f5f5a0d2437c4ee6bb05c"
+  },
+  {
    "path": "district_visual/before-01.jpg",
-   "bytes": 294664,
-   "sha256": "45820b2af0b6ca33953b6b26b1986607072e7db988ff4bd154a7079c53b94ef2"
+   "bytes": 303473,
+   "sha256": "ebaf6438248eac2982d6585aaab6f69e16d1c28d07a1def090374613acd9e041"
   },
   {
    "path": "district_visual/before-02.jpg",
-   "bytes": 294609,
-   "sha256": "8aa7f9b79d92fb1c46cca8f131e90c1ca671a9d6ba8b83e3f613547aad099d39"
+   "bytes": 344705,
+   "sha256": "6cb2e9fee364ff90f9ea6bb94d4f5d877c922accdbe96b5f889ec8ef40a32c9b"
+  },
+  {
+   "path": "district_visual/before-03.jpg",
+   "bytes": 240668,
+   "sha256": "fdafc3797e4dacb48ff25087d81670a93aa8c5a94cb642d51bb844cfccbfae21"
+  },
+  {
+   "path": "district_visual/before-04.jpg",
+   "bytes": 235919,
+   "sha256": "f0821840b65fde5a5e9ecbcdf4e97362a5ec07d254c8ec6bca95f0d9635b4236"
+  },
+  {
+   "path": "district_visual/before-05.jpg",
+   "bytes": 323294,
+   "sha256": "1c73aebb08f8a77dd2bc4dd11747cfd099297578328d509b2f6f289c2549569d"
   },
   {
    "path": "district_visual/before.py",
-   "bytes": 1271,
-   "sha256": "fd3ed5f71cc61e0b388cc879031096f2081eb8bdeb6d3417ecf3c0fbea168f99"
+   "bytes": 826,
+   "sha256": "16c4c5cb3793b80d123c16a9f12b126b5c81b092363bfe51e0e757ab1cd48b32"
   },
   {
    "path": "district_visual/build.py",
-   "bytes": 11511,
-   "sha256": "beef2eeb7ed03e93aacf53b9e5c3f97fafc473ac348738f640410533e58a9996"
+   "bytes": 11817,
+   "sha256": "0121a6ef67eef2bd99e91136d61ec9f2fa34471366940ee8eb8be539fabe4ebd"
   },
   {
    "path": "district_visual/check.py",
-   "bytes": 4796,
-   "sha256": "35d1a35d21ba317231d13ec4db661ee8c45a96c0aad389411146c3b0db22f395"
+   "bytes": 7487,
+   "sha256": "3d60ceb6ecb962939cba7d861d5caaea1bcd9d345a247c352844d49366e5123f"
+  },
+  {
+   "path": "district_visual/coastal_ground.py",
+   "bytes": 5440,
+   "sha256": "ac2590e6faa7a67db2b6a83c7b7f14028648c1dfa992a8699ff12547eac43761"
+  },
+  {
+   "path": "district_visual/coastal_scans/catalog.json",
+   "bytes": 3209,
+   "sha256": "829df31c32071b7a0a303aa942c8e2c0c3a6fb8a53e476b0f4bbe62d94ef79b5"
+  },
+  {
+   "path": "district_visual/coastal_scans/coast_rocks_02.glb",
+   "bytes": 3058232,
+   "sha256": "cba0ecfa64f6fc4a95d4cff964730d50f097b23a84ba946a064a946ae81fce1e"
+  },
+  {
+   "path": "district_visual/coastal_scans/shrub_02.glb",
+   "bytes": 2442620,
+   "sha256": "9f5b52a8a61963f2277cf22c17e7cf36002b9ad5197221e070b6b4b911956c2d"
+  },
+  {
+   "path": "district_visual/coastal_scans/tree_small_02.glb",
+   "bytes": 11027028,
+   "sha256": "e86fe24936c7e8b0db8900b93b4c17bd3e4144b8e68c69f4d295af8df206c41c"
   },
   {
    "path": "district_visual/contact.jpg",
-   "bytes": 756486,
-   "sha256": "f008cf8cf48487d44d9e5eef261630cadd6eb5682da18ca215f52de18e9a8266"
+   "bytes": 858505,
+   "sha256": "6ceb4b309e786f1acd0a9c9936b886539b7e23cb8aad00a9b222924d8c889c4c"
   },
   {
    "path": "district_visual/D01.blend",
-   "bytes": 50386759,
-   "sha256": "344d95dd00997c4fccac703e772f840f7915eb28735f52d7c9a3405e5d42b12c"
+   "bytes": 78047001,
+   "sha256": "40ac5b0886d0eae6b166d0037dd09c57d8cbb1a84d0c9104bf7be4f6cfb8a946"
+  },
+  {
+   "path": "district_visual/deck_finish.py",
+   "bytes": 4762,
+   "sha256": "485c24bd8cd78a28c82a2a6e3622c310f43df8d7a11ce96593f1f0030e1be2f6"
   },
   {
    "path": "district_visual/district.json",
-   "bytes": 274834,
-   "sha256": "1af91e78edc3ddfe3f18dc041ad7c8b0c7caee10453f7755f35662a5075cc2d5"
+   "bytes": 335858,
+   "sha256": "4308ed129e80e257ecbd7126d97ff46aa06b98151269ad6a888da6e4afd36ecc"
   },
   {
    "path": "district_visual/dressing.py",
-   "bytes": 8902,
-   "sha256": "577fdb98ca8e4e18abbc78351d5b0f730db2daf1cbee5a609427a4ad4611c7ec"
+   "bytes": 9892,
+   "sha256": "21ad4be1f725deb49cc4ee8cab3e463cc360c8528a9406f7315c723e2761e9d4"
   },
   {
    "path": "district_visual/facades.py",
-   "bytes": 36061,
-   "sha256": "2aff86dc5014d3e07613c9914d23a796814f91120138453c10c64433682f7e95"
+   "bytes": 36289,
+   "sha256": "3ac35f6a0c725c76be532e384f72df57020cc06a385f1a0044cb95bca5319bc6"
+  },
+  {
+   "path": "district_visual/ground_material.py",
+   "bytes": 4248,
+   "sha256": "e22695ef308fea9d8ce5ee010b09d637464d23fd32f8e8b928a6b92bbab8bd1e"
   },
   {
    "path": "district_visual/groves.py",
@@ -11357,39 +11412,64 @@
    "sha256": "7fb43707b51717d089d94a970ee6563b698d8520baa9f401b811558cae64888d"
   },
   {
+   "path": "district_visual/harbour_life.py",
+   "bytes": 10592,
+   "sha256": "324e7b8bca57abcf51b959d14b85e1e348fe4ceea06e203608b498642db05017"
+  },
+  {
    "path": "district_visual/hero-compare.jpg",
-   "bytes": 740778,
-   "sha256": "78f29089d24a90cf8e1511568c8dc8870fa396acfaedba3660a7eb250d9ca1a5"
+   "bytes": 836193,
+   "sha256": "ae06cc5533f5e8797332f0886ddaf1d3a31d1eb269c7ca3dd36af12a400a8fa6"
   },
   {
    "path": "district_visual/index.html",
-   "bytes": 9010,
-   "sha256": "0cec7132b262c6b21c381d9c107ea1121065f6c34bf8967d219457e085206843"
+   "bytes": 9043,
+   "sha256": "7931bff871b9cf51d151ec62eb28f30ec579a456294a5bc559b599145a8e4616"
   },
   {
    "path": "district_visual/materials.py",
-   "bytes": 8998,
-   "sha256": "70ab1e80229e8bcaafe84cd204f69cdceb1a4b064d693d5ab999bcaab890ad89"
+   "bytes": 10454,
+   "sha256": "27a73ae0aea08341adda4c1a13145440aafcc94e7fe598a0f2b8cc404349943c"
+  },
+  {
+   "path": "district_visual/pinewood.py",
+   "bytes": 4138,
+   "sha256": "0dd75754038704737aa3e04d2399986f179164672c0444886d275d4cea5d4afa"
   },
   {
    "path": "district_visual/quarter.py",
-   "bytes": 47045,
-   "sha256": "7b3aa4f37bbad9cce94e77d3cf6113900fbdde05d9aaa671ecef0ea9acc33ddd"
+   "bytes": 48070,
+   "sha256": "df2fec585c1f7fbbb1fcee31d639461205b48cc03a6e37e18d8a286dcf330ccf"
   },
   {
    "path": "district_visual/README.md",
-   "bytes": 7746,
-   "sha256": "674f1a7836e1f8c86effb1572c4cf5812eceb3a4fed7bd5c75c48da6dc2255ba"
+   "bytes": 10560,
+   "sha256": "a1eeb5f5e3de0d36bbc73de46b7f7e4eaf78d180c7b4f2f0793d97c9eb6ac1c9"
   },
   {
    "path": "district_visual/render-times.json",
    "bytes": 127,
-   "sha256": "9a9dc79c0d038ef254d8213168a300af4b4d13de3ce4b90c89a768ab89ff4157"
+   "sha256": "48209fa677cd2cb6216207c50c061019efa70380596326823550f42f649547c1"
   },
   {
    "path": "district_visual/review.py",
-   "bytes": 5689,
-   "sha256": "1d87469b660fd4648de74ac3c2579c0a910e3ebe0bdb95aa6726ebd9550ddf64"
+   "bytes": 5738,
+   "sha256": "d3d0c901f7e9ed128557129c19cee31c978a823f53486dc2d5680a704666028c"
+  },
+  {
+   "path": "district_visual/sources/aerial_grass_rock/color.jpg",
+   "bytes": 2624635,
+   "sha256": "1a2ddfa4652adbe00447b940c40019d46f4b88245bc1b341cdf622c2110b7bc5"
+  },
+  {
+   "path": "district_visual/sources/aerial_grass_rock/height.jpg",
+   "bytes": 530342,
+   "sha256": "402db9334208ac6b505e4aa955ee9564d04073e5507b49adfc84282c26181dc8"
+  },
+  {
+   "path": "district_visual/sources/aerial_grass_rock/rough.jpg",
+   "bytes": 1495844,
+   "sha256": "fc0fff40e3378f2f54d225db6e3e566a8563bb2c143eef0f09b543c9d4698776"
   },
   {
    "path": "district_visual/sources/blue_plaster_weathered/color.jpg",
@@ -11407,9 +11487,54 @@
    "sha256": "7a126bd5b8edb2d8ef3f053cbb184bc924c9f2b208a2e6dd31d9faa4870c65f2"
   },
   {
+   "path": "district_visual/sources/brown_mud_rocks_01/color.jpg",
+   "bytes": 3144138,
+   "sha256": "aa4b314c8e488c2d3d0db399e1023420ffb2198293f7ed07441bde7e70c8c57e"
+  },
+  {
+   "path": "district_visual/sources/brown_mud_rocks_01/height.jpg",
+   "bytes": 635930,
+   "sha256": "d0fa5d1baeeb62c54eb99a05947336b9fd91e19d7ce9a58c8dcc2c6c807622d4"
+  },
+  {
+   "path": "district_visual/sources/brown_mud_rocks_01/rough.jpg",
+   "bytes": 2676813,
+   "sha256": "7e3be7bd34556f174a4a201ad4735873c575a60dd9a5a7032e160a169c5428ac"
+  },
+  {
    "path": "district_visual/sources/catalog.json",
-   "bytes": 1964,
-   "sha256": "aefa2b5a541e23279827195b6f76424b75f9940043a61751d01e0a9887752242"
+   "bytes": 3898,
+   "sha256": "32105e6c841fd2b4e80108f0d43f93123d26fdc0866f6626fd585d2e609c59f1"
+  },
+  {
+   "path": "district_visual/sources/coast_sand_rocks_02/color.jpg",
+   "bytes": 2905160,
+   "sha256": "98a8850f24cba18e4c99e46c56f5675f910809ee7f75df3e8587ec9e27088ed6"
+  },
+  {
+   "path": "district_visual/sources/coast_sand_rocks_02/height.jpg",
+   "bytes": 1044275,
+   "sha256": "109dfa81b1085e1b1d32ba740c0efb04b06e0b497925ef8e58e9c3c0e6753617"
+  },
+  {
+   "path": "district_visual/sources/coast_sand_rocks_02/rough.jpg",
+   "bytes": 2218518,
+   "sha256": "1751909cb470fb6cb2a7e01b2dfb9e009088a0dafa5ea6fba43fb5a1215ec6fa"
+  },
+  {
+   "path": "district_visual/sources/rocky_terrain_02/color.jpg",
+   "bytes": 3232826,
+   "sha256": "9b042fe0618ffbc3650592456d7d8d265ba9a1cb5ce802f5f1d86b7ee79508a1"
+  },
+  {
+   "path": "district_visual/sources/rocky_terrain_02/height.jpg",
+   "bytes": 759583,
+   "sha256": "84a544dad4d12da56962297dbc7c64813c918ca4942cc8b71b5a18799e454c24"
+  },
+  {
+   "path": "district_visual/sources/rocky_terrain_02/rough.jpg",
+   "bytes": 1589303,
+   "sha256": "89f3c7b9e467160a821cbac32a1fdfd75f13cb87c9deeb22099d16677a711126"
   },
   {
    "path": "district_visual/sources/roof_slates_02/color.jpg",
@@ -11463,33 +11588,33 @@
   },
   {
    "path": "district_visual/verification.json",
-   "bytes": 3141,
-   "sha256": "b4c7224eccfa15d7f26e3cbbe9bf3dee475829df9a79dee2cd8d05d9492984cc"
+   "bytes": 3984,
+   "sha256": "d093baa9a525db0d6f4dfee259aad72bbbad5cf69ca0f471381b3f5e3c6bae22"
   },
   {
    "path": "district_visual/view-01.jpg",
-   "bytes": 303473,
-   "sha256": "ebaf6438248eac2982d6585aaab6f69e16d1c28d07a1def090374613acd9e041"
+   "bytes": 302306,
+   "sha256": "92206baea5c4dea0bebf801734d9bb68da1661780436b7301027dbe1ab8dc460"
   },
   {
    "path": "district_visual/view-02.jpg",
-   "bytes": 344705,
-   "sha256": "6cb2e9fee364ff90f9ea6bb94d4f5d877c922accdbe96b5f889ec8ef40a32c9b"
+   "bytes": 468691,
+   "sha256": "e32e27cd42d3e7bf9e1213e5deb51cbfd762235d38dfb8538cf2b722deb4079f"
   },
   {
    "path": "district_visual/view-03.jpg",
-   "bytes": 240668,
-   "sha256": "fdafc3797e4dacb48ff25087d81670a93aa8c5a94cb642d51bb844cfccbfae21"
+   "bytes": 300366,
+   "sha256": "fd3ffdc9e5d88056273b63fbd794591895341b681ffb2cfdd1ce59646d50edaa"
   },
   {
    "path": "district_visual/view-04.jpg",
-   "bytes": 235919,
-   "sha256": "f0821840b65fde5a5e9ecbcdf4e97362a5ec07d254c8ec6bca95f0d9635b4236"
+   "bytes": 233442,
+   "sha256": "725b77be512bcd3dfed17d7015381493912d6dc37184caaabe0d6e5a26afe26a"
   },
   {
    "path": "district_visual/view-05.jpg",
-   "bytes": 323294,
-   "sha256": "1c73aebb08f8a77dd2bc4dd11747cfd099297578328d509b2f6f289c2549569d"
+   "bytes": 366621,
+   "sha256": "fb0d3e66bb596026770b877484febd621dd7befa148230741179b9da801fa668"
   },
   {
    "path": "district_visual/working_gear.py",
@@ -13598,8 +13723,8 @@
   },
   {
    "path": "tools/delivery.py",
-   "bytes": 5954,
-   "sha256": "41dbe27089d995428936cf28831c54c63368409043790054bb9306e69b24c2ea"
+   "bytes": 6292,
+   "sha256": "720181d13718a03c72a7d78a4862ff3687cab7a1f880cb890401c22117440ced"
   },
   {
    "path": "tools/districts.py",

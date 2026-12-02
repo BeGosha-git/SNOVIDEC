@@ -18030,15 +18030,3848 @@
   "foreshore_works": 16,
   "enclosed_service_yards": 38
  },
+ "foundation_rings": [
+  {
+   "id": "B00001",
+   "base_z": 6.8644,
+   "ring_size": 24,
+   "first_vertex": 0
+  },
+  {
+   "id": "B00002",
+   "base_z": 8.3223,
+   "ring_size": 26,
+   "first_vertex": 48
+  },
+  {
+   "id": "B00003",
+   "base_z": 9.8311,
+   "ring_size": 32,
+   "first_vertex": 100
+  },
+  {
+   "id": "B00004",
+   "base_z": 11.3901,
+   "ring_size": 40,
+   "first_vertex": 164
+  },
+  {
+   "id": "B00005",
+   "base_z": 12.9218,
+   "ring_size": 40,
+   "first_vertex": 244
+  },
+  {
+   "id": "B00006",
+   "base_z": 14.3697,
+   "ring_size": 36,
+   "first_vertex": 324
+  },
+  {
+   "id": "B00007",
+   "base_z": 15.8501,
+   "ring_size": 30,
+   "first_vertex": 396
+  },
+  {
+   "id": "B00008",
+   "base_z": 16.9227,
+   "ring_size": 30,
+   "first_vertex": 456
+  },
+  {
+   "id": "B00009",
+   "base_z": 16.9273,
+   "ring_size": 34,
+   "first_vertex": 516
+  },
+  {
+   "id": "B00010",
+   "base_z": 16.9318,
+   "ring_size": 40,
+   "first_vertex": 584
+  },
+  {
+   "id": "B00011",
+   "base_z": 16.9364,
+   "ring_size": 36,
+   "first_vertex": 664
+  },
+  {
+   "id": "B00012",
+   "base_z": 16.9406,
+   "ring_size": 28,
+   "first_vertex": 736
+  },
+  {
+   "id": "B00013",
+   "base_z": 16.945,
+   "ring_size": 28,
+   "first_vertex": 792
+  },
+  {
+   "id": "B00014",
+   "base_z": 15.8011,
+   "ring_size": 28,
+   "first_vertex": 848
+  },
+  {
+   "id": "B00015",
+   "base_z": 14.1662,
+   "ring_size": 34,
+   "first_vertex": 904
+  },
+  {
+   "id": "B00016",
+   "base_z": 12.4049,
+   "ring_size": 42,
+   "first_vertex": 972
+  },
+  {
+   "id": "B00017",
+   "base_z": 10.672,
+   "ring_size": 42,
+   "first_vertex": 1056
+  },
+  {
+   "id": "B00018",
+   "base_z": 9.0669,
+   "ring_size": 40,
+   "first_vertex": 1140
+  },
+  {
+   "id": "B00019",
+   "base_z": 7.386,
+   "ring_size": 36,
+   "first_vertex": 1220
+  },
+  {
+   "id": "B00020",
+   "base_z": 6.0505,
+   "ring_size": 32,
+   "first_vertex": 1292
+  },
+  {
+   "id": "B00021",
+   "base_z": 5.9916,
+   "ring_size": 40,
+   "first_vertex": 1356
+  },
+  {
+   "id": "B00022",
+   "base_z": 5.9322,
+   "ring_size": 40,
+   "first_vertex": 1436
+  },
+  {
+   "id": "B00023",
+   "base_z": 5.8668,
+   "ring_size": 34,
+   "first_vertex": 1516
+  },
+  {
+   "id": "B00024",
+   "base_z": 5.8087,
+   "ring_size": 28,
+   "first_vertex": 1584
+  },
+  {
+   "id": "B00025",
+   "base_z": 5.7495,
+   "ring_size": 24,
+   "first_vertex": 1640
+  },
+  {
+   "id": "B00920",
+   "base_z": 8.7452,
+   "ring_size": 24,
+   "first_vertex": 1688
+  },
+  {
+   "id": "B00921",
+   "base_z": 11.295,
+   "ring_size": 24,
+   "first_vertex": 1736
+  },
+  {
+   "id": "B00922",
+   "base_z": 14.075,
+   "ring_size": 26,
+   "first_vertex": 1784
+  },
+  {
+   "id": "B00923",
+   "base_z": 8.9709,
+   "ring_size": 28,
+   "first_vertex": 1836
+  },
+  {
+   "id": "B00924",
+   "base_z": 11.506,
+   "ring_size": 26,
+   "first_vertex": 1892
+  },
+  {
+   "id": "B00925",
+   "base_z": 14.3895,
+   "ring_size": 24,
+   "first_vertex": 1944
+  },
+  {
+   "id": "B00026",
+   "base_z": 7.4124,
+   "ring_size": 30,
+   "first_vertex": 1992
+  },
+  {
+   "id": "B00027",
+   "base_z": 9.0844,
+   "ring_size": 30,
+   "first_vertex": 2052
+  },
+  {
+   "id": "B00028",
+   "base_z": 10.673,
+   "ring_size": 38,
+   "first_vertex": 2112
+  },
+  {
+   "id": "B00029",
+   "base_z": 12.3132,
+   "ring_size": 42,
+   "first_vertex": 2188
+  },
+  {
+   "id": "B00030",
+   "base_z": 13.9857,
+   "ring_size": 40,
+   "first_vertex": 2272
+  },
+  {
+   "id": "B00031",
+   "base_z": 15.7188,
+   "ring_size": 34,
+   "first_vertex": 2352
+  },
+  {
+   "id": "B00032",
+   "base_z": 16.801,
+   "ring_size": 34,
+   "first_vertex": 2420
+  },
+  {
+   "id": "B00033",
+   "base_z": 16.571,
+   "ring_size": 40,
+   "first_vertex": 2488
+  },
+  {
+   "id": "B00034",
+   "base_z": 16.3521,
+   "ring_size": 36,
+   "first_vertex": 2568
+  },
+  {
+   "id": "B00035",
+   "base_z": 16.1273,
+   "ring_size": 30,
+   "first_vertex": 2640
+  },
+  {
+   "id": "B00036",
+   "base_z": 15.8949,
+   "ring_size": 26,
+   "first_vertex": 2700
+  },
+  {
+   "id": "B00037",
+   "base_z": 14.6303,
+   "ring_size": 26,
+   "first_vertex": 2752
+  },
+  {
+   "id": "B00038",
+   "base_z": 12.937,
+   "ring_size": 30,
+   "first_vertex": 2804
+  },
+  {
+   "id": "B00039",
+   "base_z": 11.2548,
+   "ring_size": 32,
+   "first_vertex": 2864
+  },
+  {
+   "id": "B00040",
+   "base_z": 9.5818,
+   "ring_size": 40,
+   "first_vertex": 2928
+  },
+  {
+   "id": "B00041",
+   "base_z": 7.8389,
+   "ring_size": 42,
+   "first_vertex": 3008
+  },
+  {
+   "id": "B00042",
+   "base_z": 6.1811,
+   "ring_size": 38,
+   "first_vertex": 3092
+  },
+  {
+   "id": "B00043",
+   "base_z": 5.1106,
+   "ring_size": 46,
+   "first_vertex": 3168
+  },
+  {
+   "id": "B00044",
+   "base_z": 5.3774,
+   "ring_size": 44,
+   "first_vertex": 3260
+  },
+  {
+   "id": "B00045",
+   "base_z": 5.6132,
+   "ring_size": 30,
+   "first_vertex": 3348
+  },
+  {
+   "id": "B00046",
+   "base_z": 5.7939,
+   "ring_size": 28,
+   "first_vertex": 3408
+  },
+  {
+   "id": "B00047",
+   "base_z": 5.9768,
+   "ring_size": 24,
+   "first_vertex": 3464
+  },
+  {
+   "id": "B00141",
+   "base_z": 18.1828,
+   "ring_size": 28,
+   "first_vertex": 3512
+  },
+  {
+   "id": "B00163",
+   "base_z": 16.7898,
+   "ring_size": 22,
+   "first_vertex": 3568
+  },
+  {
+   "id": "B00926",
+   "base_z": 8.4795,
+   "ring_size": 28,
+   "first_vertex": 3612
+  },
+  {
+   "id": "B00927",
+   "base_z": 10.9797,
+   "ring_size": 22,
+   "first_vertex": 3668
+  },
+  {
+   "id": "B00928",
+   "base_z": 13.6473,
+   "ring_size": 28,
+   "first_vertex": 3712
+  },
+  {
+   "id": "B00929",
+   "base_z": 8.1302,
+   "ring_size": 26,
+   "first_vertex": 3768
+  },
+  {
+   "id": "B00930",
+   "base_z": 10.6653,
+   "ring_size": 28,
+   "first_vertex": 3820
+  },
+  {
+   "id": "B00931",
+   "base_z": 13.2004,
+   "ring_size": 24,
+   "first_vertex": 3876
+  },
+  {
+   "id": "B00048",
+   "base_z": 6.1589,
+   "ring_size": 24,
+   "first_vertex": 3924
+  },
+  {
+   "id": "B00049",
+   "base_z": 7.8091,
+   "ring_size": 28,
+   "first_vertex": 3972
+  },
+  {
+   "id": "B00050",
+   "base_z": 9.522,
+   "ring_size": 32,
+   "first_vertex": 4028
+  },
+  {
+   "id": "B00051",
+   "base_z": 11.2188,
+   "ring_size": 38,
+   "first_vertex": 4092
+  },
+  {
+   "id": "B00052",
+   "base_z": 12.9061,
+   "ring_size": 42,
+   "first_vertex": 4168
+  },
+  {
+   "id": "B00053",
+   "base_z": 14.5901,
+   "ring_size": 40,
+   "first_vertex": 4252
+  },
+  {
+   "id": "B00054",
+   "base_z": 16.0358,
+   "ring_size": 36,
+   "first_vertex": 4332
+  },
+  {
+   "id": "B00055",
+   "base_z": 16.4423,
+   "ring_size": 36,
+   "first_vertex": 4404
+  },
+  {
+   "id": "B00056",
+   "base_z": 16.8405,
+   "ring_size": 34,
+   "first_vertex": 4476
+  },
+  {
+   "id": "B00057",
+   "base_z": 17.2545,
+   "ring_size": 26,
+   "first_vertex": 4544
+  },
+  {
+   "id": "B00058",
+   "base_z": 17.6776,
+   "ring_size": 26,
+   "first_vertex": 4596
+  },
+  {
+   "id": "B00059",
+   "base_z": 18.0904,
+   "ring_size": 22,
+   "first_vertex": 4648
+  },
+  {
+   "id": "B00060",
+   "base_z": 17.1435,
+   "ring_size": 24,
+   "first_vertex": 4692
+  },
+  {
+   "id": "B00061",
+   "base_z": 15.4126,
+   "ring_size": 26,
+   "first_vertex": 4740
+  },
+  {
+   "id": "B00062",
+   "base_z": 13.7176,
+   "ring_size": 28,
+   "first_vertex": 4792
+  },
+  {
+   "id": "B00063",
+   "base_z": 12.0982,
+   "ring_size": 32,
+   "first_vertex": 4848
+  },
+  {
+   "id": "B00064",
+   "base_z": 10.4741,
+   "ring_size": 38,
+   "first_vertex": 4912
+  },
+  {
+   "id": "B00065",
+   "base_z": 8.7784,
+   "ring_size": 40,
+   "first_vertex": 4988
+  },
+  {
+   "id": "B00066",
+   "base_z": 7.0722,
+   "ring_size": 36,
+   "first_vertex": 5068
+  },
+  {
+   "id": "B00067",
+   "base_z": 5.6608,
+   "ring_size": 36,
+   "first_vertex": 5140
+  },
+  {
+   "id": "B00068",
+   "base_z": 5.5345,
+   "ring_size": 36,
+   "first_vertex": 5212
+  },
+  {
+   "id": "B00069",
+   "base_z": 5.4114,
+   "ring_size": 32,
+   "first_vertex": 5284
+  },
+  {
+   "id": "B00070",
+   "base_z": 5.2656,
+   "ring_size": 26,
+   "first_vertex": 5348
+  },
+  {
+   "id": "B00071",
+   "base_z": 5.1361,
+   "ring_size": 22,
+   "first_vertex": 5400
+  },
+  {
+   "id": "B00072",
+   "base_z": 5.0131,
+   "ring_size": 18,
+   "first_vertex": 5444
+  },
+  {
+   "id": "B00094",
+   "base_z": 5.8258,
+   "ring_size": 22,
+   "first_vertex": 5480
+  },
+  {
+   "id": "B00164",
+   "base_z": 17.0005,
+   "ring_size": 20,
+   "first_vertex": 5524
+  },
+  {
+   "id": "B00186",
+   "base_z": 16.4259,
+   "ring_size": 26,
+   "first_vertex": 5564
+  },
+  {
+   "id": "B00187",
+   "base_z": 16.0191,
+   "ring_size": 20,
+   "first_vertex": 5616
+  },
+  {
+   "id": "B00932",
+   "base_z": 8.5317,
+   "ring_size": 26,
+   "first_vertex": 5656
+  },
+  {
+   "id": "B00933",
+   "base_z": 11.2186,
+   "ring_size": 22,
+   "first_vertex": 5708
+  },
+  {
+   "id": "B00934",
+   "base_z": 13.7537,
+   "ring_size": 22,
+   "first_vertex": 5752
+  },
+  {
+   "id": "B00935",
+   "base_z": 9.0784,
+   "ring_size": 22,
+   "first_vertex": 5796
+  },
+  {
+   "id": "B00936",
+   "base_z": 11.6135,
+   "ring_size": 22,
+   "first_vertex": 5840
+  },
+  {
+   "id": "B00937",
+   "base_z": 14.379,
+   "ring_size": 28,
+   "first_vertex": 5884
+  },
+  {
+   "id": "B00073",
+   "base_z": 7.1723,
+   "ring_size": 26,
+   "first_vertex": 5940
+  },
+  {
+   "id": "B00074",
+   "base_z": 9.0852,
+   "ring_size": 30,
+   "first_vertex": 5992
+  },
+  {
+   "id": "B00075",
+   "base_z": 11.0364,
+   "ring_size": 34,
+   "first_vertex": 6052
+  },
+  {
+   "id": "B00076",
+   "base_z": 13.0686,
+   "ring_size": 42,
+   "first_vertex": 6120
+  },
+  {
+   "id": "B00077",
+   "base_z": 15.0798,
+   "ring_size": 42,
+   "first_vertex": 6204
+  },
+  {
+   "id": "B00078",
+   "base_z": 17.0083,
+   "ring_size": 36,
+   "first_vertex": 6288
+  },
+  {
+   "id": "B00079",
+   "base_z": 18.3145,
+   "ring_size": 36,
+   "first_vertex": 6360
+  },
+  {
+   "id": "B00080",
+   "base_z": 18.2678,
+   "ring_size": 42,
+   "first_vertex": 6432
+  },
+  {
+   "id": "B00081",
+   "base_z": 18.2187,
+   "ring_size": 44,
+   "first_vertex": 6516
+  },
+  {
+   "id": "B00082",
+   "base_z": 18.1688,
+   "ring_size": 46,
+   "first_vertex": 6604
+  },
+  {
+   "id": "B00086",
+   "base_z": 13.2719,
+   "ring_size": 44,
+   "first_vertex": 6696
+  },
+  {
+   "id": "B00087",
+   "base_z": 11.3829,
+   "ring_size": 40,
+   "first_vertex": 6784
+  },
+  {
+   "id": "B00088",
+   "base_z": 9.6516,
+   "ring_size": 42,
+   "first_vertex": 6864
+  },
+  {
+   "id": "B00089",
+   "base_z": 7.9067,
+   "ring_size": 42,
+   "first_vertex": 6948
+  },
+  {
+   "id": "B00090",
+   "base_z": 6.4402,
+   "ring_size": 24,
+   "first_vertex": 7032
+  },
+  {
+   "id": "B00091",
+   "base_z": 6.2537,
+   "ring_size": 44,
+   "first_vertex": 7080
+  },
+  {
+   "id": "B00092",
+   "base_z": 6.0775,
+   "ring_size": 36,
+   "first_vertex": 7168
+  },
+  {
+   "id": "B00093",
+   "base_z": 5.9492,
+   "ring_size": 38,
+   "first_vertex": 7240
+  },
+  {
+   "id": "B00938",
+   "base_z": 9.7429,
+   "ring_size": 30,
+   "first_vertex": 7316
+  },
+  {
+   "id": "B00939",
+   "base_z": 12.4355,
+   "ring_size": 26,
+   "first_vertex": 7376
+  },
+  {
+   "id": "B00940",
+   "base_z": 15.201,
+   "ring_size": 26,
+   "first_vertex": 7428
+  },
+  {
+   "id": "B00941",
+   "base_z": 9.6898,
+   "ring_size": 30,
+   "first_vertex": 7480
+  },
+  {
+   "id": "B00942",
+   "base_z": 12.2634,
+   "ring_size": 28,
+   "first_vertex": 7540
+  },
+  {
+   "id": "B00943",
+   "base_z": 15.1633,
+   "ring_size": 30,
+   "first_vertex": 7596
+  },
+  {
+   "id": "B00083",
+   "base_z": 18.1206,
+   "ring_size": 34,
+   "first_vertex": 7656
+  },
+  {
+   "id": "B00084",
+   "base_z": 16.8141,
+   "ring_size": 22,
+   "first_vertex": 7724
+  },
+  {
+   "id": "B00085",
+   "base_z": 15.0653,
+   "ring_size": 44,
+   "first_vertex": 7768
+  },
+  {
+   "id": "B00095",
+   "base_z": 7.8237,
+   "ring_size": 34,
+   "first_vertex": 7856
+  },
+  {
+   "id": "B00096",
+   "base_z": 9.6011,
+   "ring_size": 44,
+   "first_vertex": 7924
+  },
+  {
+   "id": "B00097",
+   "base_z": 11.4069,
+   "ring_size": 46,
+   "first_vertex": 8012
+  },
+  {
+   "id": "B00098",
+   "base_z": 13.2738,
+   "ring_size": 36,
+   "first_vertex": 8104
+  },
+  {
+   "id": "B00099",
+   "base_z": 15.1399,
+   "ring_size": 32,
+   "first_vertex": 8176
+  },
+  {
+   "id": "B00100",
+   "base_z": 16.872,
+   "ring_size": 32,
+   "first_vertex": 8240
+  },
+  {
+   "id": "B00101",
+   "base_z": 18.041,
+   "ring_size": 22,
+   "first_vertex": 8304
+  },
+  {
+   "id": "B00102",
+   "base_z": 17.9591,
+   "ring_size": 34,
+   "first_vertex": 8348
+  },
+  {
+   "id": "B00103",
+   "base_z": 17.8784,
+   "ring_size": 38,
+   "first_vertex": 8416
+  },
+  {
+   "id": "B00104",
+   "base_z": 17.8032,
+   "ring_size": 44,
+   "first_vertex": 8492
+  },
+  {
+   "id": "B00105",
+   "base_z": 17.7242,
+   "ring_size": 34,
+   "first_vertex": 8580
+  },
+  {
+   "id": "B00106",
+   "base_z": 16.4987,
+   "ring_size": 22,
+   "first_vertex": 8648
+  },
+  {
+   "id": "B00107",
+   "base_z": 14.7602,
+   "ring_size": 44,
+   "first_vertex": 8692
+  },
+  {
+   "id": "B00108",
+   "base_z": 13.0374,
+   "ring_size": 46,
+   "first_vertex": 8780
+  },
+  {
+   "id": "B00109",
+   "base_z": 11.4037,
+   "ring_size": 40,
+   "first_vertex": 8872
+  },
+  {
+   "id": "B00110",
+   "base_z": 9.7455,
+   "ring_size": 42,
+   "first_vertex": 8952
+  },
+  {
+   "id": "B00111",
+   "base_z": 8.0175,
+   "ring_size": 40,
+   "first_vertex": 9036
+  },
+  {
+   "id": "B00112",
+   "base_z": 6.69,
+   "ring_size": 20,
+   "first_vertex": 9116
+  },
+  {
+   "id": "B00113",
+   "base_z": 6.6519,
+   "ring_size": 38,
+   "first_vertex": 9156
+  },
+  {
+   "id": "B00114",
+   "base_z": 6.6101,
+   "ring_size": 40,
+   "first_vertex": 9232
+  },
+  {
+   "id": "B00115",
+   "base_z": 6.572,
+   "ring_size": 26,
+   "first_vertex": 9312
+  },
+  {
+   "id": "B00944",
+   "base_z": 9.5175,
+   "ring_size": 30,
+   "first_vertex": 9364
+  },
+  {
+   "id": "B00945",
+   "base_z": 12.1622,
+   "ring_size": 22,
+   "first_vertex": 9424
+  },
+  {
+   "id": "B00946",
+   "base_z": 14.9278,
+   "ring_size": 26,
+   "first_vertex": 9468
+  },
+  {
+   "id": "B00947",
+   "base_z": 9.5066,
+   "ring_size": 26,
+   "first_vertex": 9520
+  },
+  {
+   "id": "B00948",
+   "base_z": 12.3801,
+   "ring_size": 26,
+   "first_vertex": 9572
+  },
+  {
+   "id": "B00949",
+   "base_z": 15.0232,
+   "ring_size": 24,
+   "first_vertex": 9624
+  },
+  {
+   "id": "B00116",
+   "base_z": 18.1643,
+   "ring_size": 28,
+   "first_vertex": 9672
+  },
+  {
+   "id": "B00117",
+   "base_z": 19.9006,
+   "ring_size": 36,
+   "first_vertex": 9728
+  },
+  {
+   "id": "B00119",
+   "base_z": 23.3717,
+   "ring_size": 42,
+   "first_vertex": 9800
+  },
+  {
+   "id": "B00120",
+   "base_z": 25.1353,
+   "ring_size": 44,
+   "first_vertex": 9884
+  },
+  {
+   "id": "B00122",
+   "base_z": 28.5824,
+   "ring_size": 24,
+   "first_vertex": 9972
+  },
+  {
+   "id": "B00123",
+   "base_z": 29.779,
+   "ring_size": 22,
+   "first_vertex": 10020
+  },
+  {
+   "id": "B00125",
+   "base_z": 29.5983,
+   "ring_size": 42,
+   "first_vertex": 10064
+  },
+  {
+   "id": "B00126",
+   "base_z": 29.5092,
+   "ring_size": 42,
+   "first_vertex": 10148
+  },
+  {
+   "id": "B00128",
+   "base_z": 28.1959,
+   "ring_size": 22,
+   "first_vertex": 10232
+  },
+  {
+   "id": "B00129",
+   "base_z": 26.5636,
+   "ring_size": 38,
+   "first_vertex": 10276
+  },
+  {
+   "id": "B00131",
+   "base_z": 23.167,
+   "ring_size": 38,
+   "first_vertex": 10352
+  },
+  {
+   "id": "B00132",
+   "base_z": 21.5581,
+   "ring_size": 38,
+   "first_vertex": 10428
+  },
+  {
+   "id": "B00134",
+   "base_z": 18.1708,
+   "ring_size": 34,
+   "first_vertex": 10504
+  },
+  {
+   "id": "B00135",
+   "base_z": 16.9453,
+   "ring_size": 22,
+   "first_vertex": 10572
+  },
+  {
+   "id": "B00136",
+   "base_z": 16.941,
+   "ring_size": 34,
+   "first_vertex": 10616
+  },
+  {
+   "id": "B00137",
+   "base_z": 16.9365,
+   "ring_size": 38,
+   "first_vertex": 10684
+  },
+  {
+   "id": "B00138",
+   "base_z": 16.9314,
+   "ring_size": 34,
+   "first_vertex": 10760
+  },
+  {
+   "id": "B00139",
+   "base_z": 16.9269,
+   "ring_size": 40,
+   "first_vertex": 10828
+  },
+  {
+   "id": "B00140",
+   "base_z": 16.9226,
+   "ring_size": 18,
+   "first_vertex": 10908
+  },
+  {
+   "id": "B00143",
+   "base_z": 21.4169,
+   "ring_size": 34,
+   "first_vertex": 10944
+  },
+  {
+   "id": "B00144",
+   "base_z": 23.1282,
+   "ring_size": 38,
+   "first_vertex": 11012
+  },
+  {
+   "id": "B00146",
+   "base_z": 26.5423,
+   "ring_size": 40,
+   "first_vertex": 11088
+  },
+  {
+   "id": "B00147",
+   "base_z": 28.2411,
+   "ring_size": 30,
+   "first_vertex": 11168
+  },
+  {
+   "id": "B00149",
+   "base_z": 29.0883,
+   "ring_size": 38,
+   "first_vertex": 11228
+  },
+  {
+   "id": "B00150",
+   "base_z": 28.9288,
+   "ring_size": 36,
+   "first_vertex": 11304
+  },
+  {
+   "id": "B00152",
+   "base_z": 28.6115,
+   "ring_size": 22,
+   "first_vertex": 11376
+  },
+  {
+   "id": "B00153",
+   "base_z": 27.2891,
+   "ring_size": 24,
+   "first_vertex": 11420
+  },
+  {
+   "id": "B00155",
+   "base_z": 23.9647,
+   "ring_size": 38,
+   "first_vertex": 11468
+  },
+  {
+   "id": "B00156",
+   "base_z": 22.2267,
+   "ring_size": 34,
+   "first_vertex": 11544
+  },
+  {
+   "id": "B00158",
+   "base_z": 18.8112,
+   "ring_size": 32,
+   "first_vertex": 11612
+  },
+  {
+   "id": "B00159",
+   "base_z": 17.0698,
+   "ring_size": 34,
+   "first_vertex": 11676
+  },
+  {
+   "id": "B00160",
+   "base_z": 15.9307,
+   "ring_size": 28,
+   "first_vertex": 11744
+  },
+  {
+   "id": "B00161",
+   "base_z": 16.2071,
+   "ring_size": 22,
+   "first_vertex": 11800
+  },
+  {
+   "id": "B00162",
+   "base_z": 16.5133,
+   "ring_size": 48,
+   "first_vertex": 11844
+  },
+  {
+   "id": "B00165",
+   "base_z": 18.7536,
+   "ring_size": 36,
+   "first_vertex": 11940
+  },
+  {
+   "id": "B00167",
+   "base_z": 22.103,
+   "ring_size": 32,
+   "first_vertex": 12012
+  },
+  {
+   "id": "B00168",
+   "base_z": 23.8472,
+   "ring_size": 26,
+   "first_vertex": 12076
+  },
+  {
+   "id": "B00170",
+   "base_z": 27.3611,
+   "ring_size": 26,
+   "first_vertex": 12128
+  },
+  {
+   "id": "B00171",
+   "base_z": 28.8894,
+   "ring_size": 40,
+   "first_vertex": 12180
+  },
+  {
+   "id": "B00173",
+   "base_z": 30.0558,
+   "ring_size": 36,
+   "first_vertex": 12260
+  },
+  {
+   "id": "B00176",
+   "base_z": 30.4506,
+   "ring_size": 28,
+   "first_vertex": 12332
+  },
+  {
+   "id": "B00177",
+   "base_z": 28.674,
+   "ring_size": 24,
+   "first_vertex": 12388
+  },
+  {
+   "id": "B00179",
+   "base_z": 25.0921,
+   "ring_size": 42,
+   "first_vertex": 12436
+  },
+  {
+   "id": "B00180",
+   "base_z": 23.2107,
+   "ring_size": 38,
+   "first_vertex": 12520
+  },
+  {
+   "id": "B00182",
+   "base_z": 19.5869,
+   "ring_size": 30,
+   "first_vertex": 12596
+  },
+  {
+   "id": "B00183",
+   "base_z": 17.9944,
+   "ring_size": 32,
+   "first_vertex": 12656
+  },
+  {
+   "id": "B00184",
+   "base_z": 17.3943,
+   "ring_size": 28,
+   "first_vertex": 12720
+  },
+  {
+   "id": "B00185",
+   "base_z": 16.821,
+   "ring_size": 28,
+   "first_vertex": 12776
+  },
+  {
+   "id": "B00188",
+   "base_z": 19.8088,
+   "ring_size": 24,
+   "first_vertex": 12832
+  },
+  {
+   "id": "B00189",
+   "base_z": 21.9143,
+   "ring_size": 42,
+   "first_vertex": 12880
+  },
+  {
+   "id": "B00191",
+   "base_z": 26.112,
+   "ring_size": 40,
+   "first_vertex": 12964
+  },
+  {
+   "id": "B00192",
+   "base_z": 28.1812,
+   "ring_size": 48,
+   "first_vertex": 13044
+  },
+  {
+   "id": "B00194",
+   "base_z": 31.6553,
+   "ring_size": 28,
+   "first_vertex": 13140
+  },
+  {
+   "id": "B00195",
+   "base_z": 31.5917,
+   "ring_size": 40,
+   "first_vertex": 13196
+  },
+  {
+   "id": "B00197",
+   "base_z": 31.46,
+   "ring_size": 34,
+   "first_vertex": 13276
+  },
+  {
+   "id": "B00198",
+   "base_z": 31.3983,
+   "ring_size": 42,
+   "first_vertex": 13344
+  },
+  {
+   "id": "B00200",
+   "base_z": 30.0717,
+   "ring_size": 28,
+   "first_vertex": 13428
+  },
+  {
+   "id": "B00201",
+   "base_z": 28.3466,
+   "ring_size": 24,
+   "first_vertex": 13484
+  },
+  {
+   "id": "B00203",
+   "base_z": 24.7154,
+   "ring_size": 42,
+   "first_vertex": 13532
+  },
+  {
+   "id": "B00204",
+   "base_z": 23.0133,
+   "ring_size": 46,
+   "first_vertex": 13616
+  },
+  {
+   "id": "B00206",
+   "base_z": 19.3201,
+   "ring_size": 28,
+   "first_vertex": 13708
+  },
+  {
+   "id": "B00207",
+   "base_z": 18.1162,
+   "ring_size": 24,
+   "first_vertex": 13764
+  },
+  {
+   "id": "B00208",
+   "base_z": 18.1546,
+   "ring_size": 34,
+   "first_vertex": 13812
+  },
+  {
+   "id": "B00209",
+   "base_z": 18.1936,
+   "ring_size": 42,
+   "first_vertex": 13880
+  },
+  {
+   "id": "B00210",
+   "base_z": 18.2407,
+   "ring_size": 38,
+   "first_vertex": 13964
+  },
+  {
+   "id": "B00211",
+   "base_z": 18.2796,
+   "ring_size": 44,
+   "first_vertex": 14040
+  },
+  {
+   "id": "B00212",
+   "base_z": 18.3179,
+   "ring_size": 32,
+   "first_vertex": 14128
+  },
+  {
+   "id": "B00213",
+   "base_z": 19.3377,
+   "ring_size": 32,
+   "first_vertex": 14192
+  },
+  {
+   "id": "B00215",
+   "base_z": 22.963,
+   "ring_size": 40,
+   "first_vertex": 14256
+  },
+  {
+   "id": "B00216",
+   "base_z": 24.7529,
+   "ring_size": 46,
+   "first_vertex": 14336
+  },
+  {
+   "id": "B00218",
+   "base_z": 28.2128,
+   "ring_size": 44,
+   "first_vertex": 14428
+  },
+  {
+   "id": "B00219",
+   "base_z": 30.0142,
+   "ring_size": 28,
+   "first_vertex": 14516
+  },
+  {
+   "id": "B00221",
+   "base_z": 31.0723,
+   "ring_size": 46,
+   "first_vertex": 14572
+  },
+  {
+   "id": "B00222",
+   "base_z": 30.9265,
+   "ring_size": 44,
+   "first_vertex": 14664
+  },
+  {
+   "id": "B00224",
+   "base_z": 30.6419,
+   "ring_size": 36,
+   "first_vertex": 14752
+  },
+  {
+   "id": "B00225",
+   "base_z": 29.193,
+   "ring_size": 24,
+   "first_vertex": 14824
+  },
+  {
+   "id": "B00227",
+   "base_z": 25.2685,
+   "ring_size": 40,
+   "first_vertex": 14872
+  },
+  {
+   "id": "B00228",
+   "base_z": 23.2365,
+   "ring_size": 40,
+   "first_vertex": 14952
+  },
+  {
+   "id": "B00230",
+   "base_z": 19.022,
+   "ring_size": 36,
+   "first_vertex": 15032
+  },
+  {
+   "id": "B00231",
+   "base_z": 17.7306,
+   "ring_size": 22,
+   "first_vertex": 15104
+  },
+  {
+   "id": "B00232",
+   "base_z": 17.828,
+   "ring_size": 44,
+   "first_vertex": 15148
+  },
+  {
+   "id": "B00233",
+   "base_z": 17.919,
+   "ring_size": 36,
+   "first_vertex": 15236
+  },
+  {
+   "id": "B00234",
+   "base_z": 17.9852,
+   "ring_size": 36,
+   "first_vertex": 15308
+  },
+  {
+   "id": "B00235",
+   "base_z": 18.0523,
+   "ring_size": 22,
+   "first_vertex": 15380
+  },
+  {
+   "id": "B00281",
+   "base_z": 29.0513,
+   "ring_size": 36,
+   "first_vertex": 15424
+  },
+  {
+   "id": "B00282",
+   "base_z": 29.2492,
+   "ring_size": 34,
+   "first_vertex": 15496
+  },
+  {
+   "id": "B00327",
+   "base_z": 30.6364,
+   "ring_size": 24,
+   "first_vertex": 15564
+  },
+  {
+   "id": "B00950",
+   "base_z": 20.4342,
+   "ring_size": 30,
+   "first_vertex": 15612
+  },
+  {
+   "id": "B00951",
+   "base_z": 23.4615,
+   "ring_size": 24,
+   "first_vertex": 15672
+  },
+  {
+   "id": "B00953",
+   "base_z": 20.3837,
+   "ring_size": 30,
+   "first_vertex": 15720
+  },
+  {
+   "id": "B00954",
+   "base_z": 23.5354,
+   "ring_size": 22,
+   "first_vertex": 15780
+  },
+  {
+   "id": "B00956",
+   "base_z": 19.7517,
+   "ring_size": 26,
+   "first_vertex": 15824
+  },
+  {
+   "id": "B00957",
+   "base_z": 22.6756,
+   "ring_size": 24,
+   "first_vertex": 15876
+  },
+  {
+   "id": "B00959",
+   "base_z": 19.2987,
+   "ring_size": 26,
+   "first_vertex": 15924
+  },
+  {
+   "id": "B00960",
+   "base_z": 22.3287,
+   "ring_size": 26,
+   "first_vertex": 15976
+  },
+  {
+   "id": "B00962",
+   "base_z": 19.9087,
+   "ring_size": 26,
+   "first_vertex": 16028
+  },
+  {
+   "id": "B00963",
+   "base_z": 22.984,
+   "ring_size": 24,
+   "first_vertex": 16080
+  },
+  {
+   "id": "B00965",
+   "base_z": 20.5366,
+   "ring_size": 26,
+   "first_vertex": 16128
+  },
+  {
+   "id": "B00966",
+   "base_z": 23.703,
+   "ring_size": 26,
+   "first_vertex": 16180
+  },
+  {
+   "id": "B00968",
+   "base_z": 21.6293,
+   "ring_size": 30,
+   "first_vertex": 16232
+  },
+  {
+   "id": "B00969",
+   "base_z": 24.9453,
+   "ring_size": 30,
+   "first_vertex": 16292
+  },
+  {
+   "id": "B00971",
+   "base_z": 21.5236,
+   "ring_size": 28,
+   "first_vertex": 16352
+  },
+  {
+   "id": "B00972",
+   "base_z": 24.825,
+   "ring_size": 26,
+   "first_vertex": 16408
+  },
+  {
+   "id": "B00974",
+   "base_z": 21.1382,
+   "ring_size": 28,
+   "first_vertex": 16460
+  },
+  {
+   "id": "B00975",
+   "base_z": 24.4166,
+   "ring_size": 26,
+   "first_vertex": 16516
+  },
+  {
+   "id": "B00977",
+   "base_z": 21.1053,
+   "ring_size": 24,
+   "first_vertex": 16568
+  },
+  {
+   "id": "B00978",
+   "base_z": 24.3809,
+   "ring_size": 28,
+   "first_vertex": 16616
+  },
+  {
+   "id": "B00236",
+   "base_z": 31.3368,
+   "ring_size": 44,
+   "first_vertex": 16672
+  },
+  {
+   "id": "B00240",
+   "base_z": 39.8031,
+   "ring_size": 46,
+   "first_vertex": 16760
+  },
+  {
+   "id": "B00244",
+   "base_z": 45.2552,
+   "ring_size": 46,
+   "first_vertex": 16852
+  },
+  {
+   "id": "B00248",
+   "base_z": 43.1259,
+   "ring_size": 28,
+   "first_vertex": 16944
+  },
+  {
+   "id": "B00252",
+   "base_z": 33.4127,
+   "ring_size": 42,
+   "first_vertex": 17000
+  },
+  {
+   "id": "B00256",
+   "base_z": 29.5558,
+   "ring_size": 26,
+   "first_vertex": 17084
+  },
+  {
+   "id": "B00260",
+   "base_z": 32.5001,
+   "ring_size": 36,
+   "first_vertex": 17136
+  },
+  {
+   "id": "B00264",
+   "base_z": 39.7895,
+   "ring_size": 34,
+   "first_vertex": 17208
+  },
+  {
+   "id": "B00268",
+   "base_z": 44.6047,
+   "ring_size": 42,
+   "first_vertex": 17276
+  },
+  {
+   "id": "B00272",
+   "base_z": 41.1988,
+   "ring_size": 32,
+   "first_vertex": 17360
+  },
+  {
+   "id": "B00276",
+   "base_z": 33.5903,
+   "ring_size": 30,
+   "first_vertex": 17424
+  },
+  {
+   "id": "B00280",
+   "base_z": 28.8343,
+   "ring_size": 44,
+   "first_vertex": 17484
+  },
+  {
+   "id": "B00284",
+   "base_z": 35.2586,
+   "ring_size": 38,
+   "first_vertex": 17572
+  },
+  {
+   "id": "B00288",
+   "base_z": 44.1149,
+   "ring_size": 38,
+   "first_vertex": 17648
+  },
+  {
+   "id": "B00292",
+   "base_z": 47.2717,
+   "ring_size": 42,
+   "first_vertex": 17724
+  },
+  {
+   "id": "B00296",
+   "base_z": 43.3884,
+   "ring_size": 34,
+   "first_vertex": 17808
+  },
+  {
+   "id": "B00300",
+   "base_z": 34.9147,
+   "ring_size": 36,
+   "first_vertex": 17876
+  },
+  {
+   "id": "B00304",
+   "base_z": 31.4586,
+   "ring_size": 42,
+   "first_vertex": 17948
+  },
+  {
+   "id": "B00308",
+   "base_z": 32.6422,
+   "ring_size": 32,
+   "first_vertex": 18032
+  },
+  {
+   "id": "B00312",
+   "base_z": 41.1455,
+   "ring_size": 36,
+   "first_vertex": 18096
+  },
+  {
+   "id": "B00316",
+   "base_z": 46.6854,
+   "ring_size": 34,
+   "first_vertex": 18168
+  },
+  {
+   "id": "B00320",
+   "base_z": 44.9592,
+   "ring_size": 20,
+   "first_vertex": 18236
+  },
+  {
+   "id": "B00324",
+   "base_z": 36.3629,
+   "ring_size": 44,
+   "first_vertex": 18276
+  },
+  {
+   "id": "B00328",
+   "base_z": 30.7515,
+   "ring_size": 30,
+   "first_vertex": 18364
+  },
+  {
+   "id": "B00332",
+   "base_z": 31.2277,
+   "ring_size": 30,
+   "first_vertex": 18424
+  },
+  {
+   "id": "B00980",
+   "base_z": 33.8998,
+   "ring_size": 24,
+   "first_vertex": 18484
+  },
+  {
+   "id": "B00984",
+   "base_z": 37.7151,
+   "ring_size": 30,
+   "first_vertex": 18532
+  },
+  {
+   "id": "B00988",
+   "base_z": 40.5874,
+   "ring_size": 30,
+   "first_vertex": 18592
+  },
+  {
+   "id": "B00992",
+   "base_z": 35.6041,
+   "ring_size": 28,
+   "first_vertex": 18652
+  },
+  {
+   "id": "B00996",
+   "base_z": 39.5865,
+   "ring_size": 28,
+   "first_vertex": 18708
+  },
+  {
+   "id": "B01000",
+   "base_z": 42.3808,
+   "ring_size": 24,
+   "first_vertex": 18764
+  }
+ ],
  "dressing": {
   "plant_points": 242,
   "prop_points": 60,
   "berth_points": 3,
+  "cargo_contacts": [
+   {
+    "object": "Груз у рабочего входа",
+    "point": [
+     124.26229095458984,
+     -253.8733673095703,
+     2.968555450439453
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.001",
+    "point": [
+     117.62246704101562,
+     -248.2455291748047,
+     2.968555450439453
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.002",
+    "point": [
+     89.59516143798828,
+     -209.93914794921875,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.003",
+    "point": [
+     85.20115661621094,
+     -206.21484375,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.004",
+    "point": [
+     21.442670822143555,
+     -155.1450958251953,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.005",
+    "point": [
+     16.365650177001953,
+     -148.07518005371094,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.006",
+    "point": [
+     -6.338490009307861,
+     -97.42920684814453,
+     4.071517467498779
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.007",
+    "point": [
+     -9.698280334472656,
+     -92.7506103515625,
+     4.071517467498779
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.008",
+    "point": [
+     -72.06755065917969,
+     -19.761140823364258,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.009",
+    "point": [
+     -76.60698699951172,
+     -12.334630012512207,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.010",
+    "point": [
+     -98.02237701416016,
+     43.98405075073242,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.011",
+    "point": [
+     -101.02642822265625,
+     48.898651123046875,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.012",
+    "point": [
+     -169.92068481445312,
+     118.58528137207031,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.013",
+    "point": [
+     -176.60281372070312,
+     124.16281127929688,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.014",
+    "point": [
+     -206.40985107421875,
+     163.50123596191406,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.015",
+    "point": [
+     -210.83184814453125,
+     167.19224548339844,
+     2.8999998569488525
+    ],
+    "support": "D01 / 09 Port works / Q_plaza",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.016",
+    "point": [
+     25.2479305267334,
+     -212.69375610351562,
+     2.9848875999450684
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.017",
+    "point": [
+     9.430410385131836,
+     -219.82431030273438,
+     2.9580612182617188
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.018",
+    "point": [
+     -6.158539772033691,
+     -256.6213684082031,
+     2.888313055038452
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.019",
+    "point": [
+     -160.54464721679688,
+     68.22168731689453,
+     2.985027551651001
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.020",
+    "point": [
+     -176.36639404296875,
+     61.10055923461914,
+     2.9582977294921875
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.021",
+    "point": [
+     -191.9772186279297,
+     24.312789916992188,
+     2.8887996673583984
+    ],
+    "support": "D01 / 02 Streets / S017 / Q_wood",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.022",
+    "point": [
+     182.9660186767578,
+     -139.07296752929688,
+     9.808099746704102
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.023",
+    "point": [
+     210.71957397460938,
+     -95.76319885253906,
+     14.346699714660645
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.024",
+    "point": [
+     188.79493713378906,
+     -58.80250930786133,
+     16.904300689697266
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.025",
+    "point": [
+     156.06463623046875,
+     -25.03459930419922,
+     16.917600631713867
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.026",
+    "point": [
+     118.73320007324219,
+     -42.930049896240234,
+     14.143199920654297
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.027",
+    "point": [
+     88.49141693115234,
+     -94.82967376708984,
+     9.043899536132812
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.028",
+    "point": [
+     96.55457305908203,
+     -126.35128021240234,
+     5.968599796295166
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.029",
+    "point": [
+     144.0421142578125,
+     -173.71298217773438,
+     5.785699844360352
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.030",
+    "point": [
+     87.24211883544922,
+     -72.43250274658203,
+     9.061400413513184
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.031",
+    "point": [
+     118.35652160644531,
+     -23.920040130615234,
+     13.962699890136719
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.032",
+    "point": [
+     112.88091278076172,
+     10.330240249633789,
+     16.54800033569336
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.033",
+    "point": [
+     77.32758331298828,
+     70.17809295654297,
+     15.871899604797363
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.034",
+    "point": [
+     62.910640716552734,
+     59.09128189086914,
+     14.6072998046875
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.035",
+    "point": [
+     50.44662857055664,
+     39.10919189453125,
+     12.913999557495117
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.036",
+    "point": [
+     39.90721893310547,
+     20.86488914489746,
+     11.231800079345703
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.037",
+    "point": [
+     39.14632034301758,
+     15.871910095214844,
+     9.558799743652344
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.038",
+    "point": [
+     6.052189826965332,
+     -30.83540916442871,
+     6.158100128173828
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.039",
+    "point": [
+     9.179699897766113,
+     -36.89065933227539,
+     5.087600231170654
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.040",
+    "point": [
+     30.82893943786621,
+     -75.64070892333984,
+     5.354400157928467
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.041",
+    "point": [
+     41.12599182128906,
+     -86.365478515625,
+     5.590199947357178
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.042",
+    "point": [
+     9.831549644470215,
+     -9.848620414733887,
+     6.135900020599365
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.043",
+    "point": [
+     20.80845069885254,
+     10.90723991394043,
+     7.786099910736084
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.044",
+    "point": [
+     31.819120407104492,
+     30.97191047668457,
+     9.49899959564209
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.045",
+    "point": [
+     41.211219787597656,
+     51.26005172729492,
+     11.195799827575684
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.046",
+    "point": [
+     65.37705993652344,
+     86.17143249511719,
+     16.012800216674805
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.047",
+    "point": [
+     49.140621185302734,
+     146.8212890625,
+     17.23150062561035
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.048",
+    "point": [
+     21.66242027282715,
+     169.9767608642578,
+     17.120500564575195
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.049",
+    "point": [
+     -7.8545098304748535,
+     119.656982421875,
+     12.075200080871582
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.050",
+    "point": [
+     -39.896419525146484,
+     76.66490173339844,
+     7.049200057983398
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.051",
+    "point": [
+     -22.984899520874023,
+     29.44795036315918,
+     5.388400077819824
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.052",
+    "point": [
+     -14.912240028381348,
+     10.973660469055176,
+     5.242599964141846
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.053",
+    "point": [
+     -8.709369659423828,
+     -7.773079872131348,
+     5.113100051879883
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.054",
+    "point": [
+     -2.5836501121520996,
+     -22.391630172729492,
+     4.990099906921387
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.055",
+    "point": [
+     -14.28279972076416,
+     139.803466796875,
+     11.013400077819824
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.056",
+    "point": [
+     23.704259872436523,
+     188.04336547851562,
+     16.985300064086914
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.057",
+    "point": [
+     -11.668140411376953,
+     240.705322265625,
+     18.19569969177246
+    ],
+    "support": "D01 / 06 Retaining foundations / Q_quay_dark",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.058",
+    "point": [
+     34.679771423339844,
+     -179.86997985839844,
+     2.766970157623291
+    ],
+    "support": "D01 / 00 Land / Q_terrain",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "object": "Груз у рабочего входа.059",
+    "point": [
+     -152.26730346679688,
+     102.66454315185547,
+     2.7208704948425293
+    ],
+    "support": "D01 / 00 Land / Q_terrain",
+    "matrix": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   }
+  ],
+  "plants_placed": 242,
   "sea_cells": 148260
  },
  "trees": {
-  "D01": 203,
-  "D02": 162,
+  "D01": 198,
+  "D02": 167,
   "D03": 5
  },
  "market_lamp_xyz": [
@@ -18055,7 +21888,7 @@
   "street_valve": [
    21.25621223449707,
    5.606493949890137,
-   8.202920913696289
+   8.0531005859375
   ],
   "capstan": [
    12.466137886047363,
@@ -18075,6 +21908,94 @@
    ]
   ]
  },
+ "coastal_relief": {
+  "sheds_xyz": [
+   [
+    152.0,
+    -244.834,
+    4.038
+   ],
+   [
+    102.208,
+    -227.538,
+    2.701
+   ],
+   [
+    85.799,
+    -179.547,
+    5.674
+   ],
+   [
+    55.279,
+    -185.14,
+    2.783
+   ],
+   [
+    49.415,
+    -144.671,
+    5.617
+   ],
+   [
+    3.779,
+    -120.553,
+    2.784
+   ],
+   [
+    -4.421,
+    -64.56,
+    4.883
+   ],
+   [
+    -37.156,
+    -60.122,
+    2.795
+   ],
+   [
+    -40.383,
+    -23.988,
+    4.918
+   ],
+   [
+    -88.516,
+    18.327,
+    2.786
+   ],
+   [
+    -94.606,
+    78.142,
+    5.685
+   ],
+   [
+    -127.852,
+    86.515,
+    2.591
+   ],
+   [
+    -146.405,
+    136.51,
+    6.411
+   ],
+   [
+    -192.997,
+    145.441,
+    2.676
+   ],
+   [
+    -210.985,
+    194.322,
+    5.323
+   ],
+   [
+    -242.011,
+    188.958,
+    3.801
+   ]
+  ],
+  "trees": 3520,
+  "shrubs": 665,
+  "outcrops": 60,
+  "pines": 9790
+ },
  "materials": {
   "brass": "brass",
   "brick": "brick",
@@ -18086,6 +22007,9 @@
   "lamp_opal": "lamp_opal",
   "limestone": "limestone",
   "linen": "linen",
+  "needles_green": "морская хвоя",
+  "needles_shade": "морская хвоя",
+  "needles_wind": "морская хвоя",
   "painted_timber": "painted_timber",
   "patina": "patina",
   "plaster": "plaster",
@@ -18098,21 +22022,27 @@
   "Q_endgrain": "timber",
   "Q_iron": "iron",
   "Q_mortar": "mortar",
+  "Q_painted_roof": "painted_roof",
   "Q_plaza": "cobble",
   "Q_quay": "quay",
   "Q_quay_dark": "quay",
   "Q_reed": "foliage",
+  "Q_roof_tin": "roof_tin",
+  "Q_shopglass": "glass",
   "Q_steps": "steps",
   "Q_tarnish": "brass",
-  "Q_terrain": "terrain",
+  "Q_terrain": "coastal strata",
   "Q_water": "water",
   "Q_wood": "timber",
+  "Q_yard_gravel": "yard_gravel",
+  "Q_yard_rut": "yard_rut",
   "rope": "rope",
   "slate": "slate",
   "stone": "stone",
   "terra": "terra",
   "timber": "timber",
-  "windowlight": "windowlight"
+  "windowlight": "windowlight",
+  "Настил / торцы и волокна": "weathered_planks / продольный раскрой"
  },
  "practical_lamps_xyz": [
   [
@@ -18128,5 +22058,6 @@
  ],
  "renderer": [
   "NVIDIA GeForce RTX 4060 Laptop GPU"
- ]
+ ],
+ "deck_boards_with_grain": 3546
 }
