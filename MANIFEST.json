@@ -11302,6 +11302,201 @@
    "sha256": "2532d7aa3eae5c7b9220d62d6a476a40d0818440cca326787ad5d3f20d8b9322"
   },
   {
+   "path": "district_visual/before-01.jpg",
+   "bytes": 294664,
+   "sha256": "45820b2af0b6ca33953b6b26b1986607072e7db988ff4bd154a7079c53b94ef2"
+  },
+  {
+   "path": "district_visual/before-02.jpg",
+   "bytes": 294609,
+   "sha256": "8aa7f9b79d92fb1c46cca8f131e90c1ca671a9d6ba8b83e3f613547aad099d39"
+  },
+  {
+   "path": "district_visual/before.py",
+   "bytes": 1271,
+   "sha256": "fd3ed5f71cc61e0b388cc879031096f2081eb8bdeb6d3417ecf3c0fbea168f99"
+  },
+  {
+   "path": "district_visual/build.py",
+   "bytes": 11511,
+   "sha256": "beef2eeb7ed03e93aacf53b9e5c3f97fafc473ac348738f640410533e58a9996"
+  },
+  {
+   "path": "district_visual/check.py",
+   "bytes": 4796,
+   "sha256": "35d1a35d21ba317231d13ec4db661ee8c45a96c0aad389411146c3b0db22f395"
+  },
+  {
+   "path": "district_visual/contact.jpg",
+   "bytes": 756486,
+   "sha256": "f008cf8cf48487d44d9e5eef261630cadd6eb5682da18ca215f52de18e9a8266"
+  },
+  {
+   "path": "district_visual/D01.blend",
+   "bytes": 50386759,
+   "sha256": "344d95dd00997c4fccac703e772f840f7915eb28735f52d7c9a3405e5d42b12c"
+  },
+  {
+   "path": "district_visual/district.json",
+   "bytes": 274834,
+   "sha256": "1af91e78edc3ddfe3f18dc041ad7c8b0c7caee10453f7755f35662a5075cc2d5"
+  },
+  {
+   "path": "district_visual/dressing.py",
+   "bytes": 8902,
+   "sha256": "577fdb98ca8e4e18abbc78351d5b0f730db2daf1cbee5a609427a4ad4611c7ec"
+  },
+  {
+   "path": "district_visual/facades.py",
+   "bytes": 36061,
+   "sha256": "2aff86dc5014d3e07613c9914d23a796814f91120138453c10c64433682f7e95"
+  },
+  {
+   "path": "district_visual/groves.py",
+   "bytes": 5597,
+   "sha256": "7fb43707b51717d089d94a970ee6563b698d8520baa9f401b811558cae64888d"
+  },
+  {
+   "path": "district_visual/hero-compare.jpg",
+   "bytes": 740778,
+   "sha256": "78f29089d24a90cf8e1511568c8dc8870fa396acfaedba3660a7eb250d9ca1a5"
+  },
+  {
+   "path": "district_visual/index.html",
+   "bytes": 9010,
+   "sha256": "0cec7132b262c6b21c381d9c107ea1121065f6c34bf8967d219457e085206843"
+  },
+  {
+   "path": "district_visual/materials.py",
+   "bytes": 8998,
+   "sha256": "70ab1e80229e8bcaafe84cd204f69cdceb1a4b064d693d5ab999bcaab890ad89"
+  },
+  {
+   "path": "district_visual/quarter.py",
+   "bytes": 47045,
+   "sha256": "7b3aa4f37bbad9cce94e77d3cf6113900fbdde05d9aaa671ecef0ea9acc33ddd"
+  },
+  {
+   "path": "district_visual/README.md",
+   "bytes": 7746,
+   "sha256": "674f1a7836e1f8c86effb1572c4cf5812eceb3a4fed7bd5c75c48da6dc2255ba"
+  },
+  {
+   "path": "district_visual/render-times.json",
+   "bytes": 127,
+   "sha256": "9a9dc79c0d038ef254d8213168a300af4b4d13de3ce4b90c89a768ab89ff4157"
+  },
+  {
+   "path": "district_visual/review.py",
+   "bytes": 5689,
+   "sha256": "1d87469b660fd4648de74ac3c2579c0a910e3ebe0bdb95aa6726ebd9550ddf64"
+  },
+  {
+   "path": "district_visual/sources/blue_plaster_weathered/color.jpg",
+   "bytes": 2736265,
+   "sha256": "eed0bd3b1484730adb8e79ee767ba9119beeb14ea80d348e4f4ac35e0c530ed9"
+  },
+  {
+   "path": "district_visual/sources/blue_plaster_weathered/height.jpg",
+   "bytes": 1118994,
+   "sha256": "089dd72d84745a6375e965c32d4ddf34e80718e828b601663f7524e65aef77bc"
+  },
+  {
+   "path": "district_visual/sources/blue_plaster_weathered/rough.jpg",
+   "bytes": 1083651,
+   "sha256": "7a126bd5b8edb2d8ef3f053cbb184bc924c9f2b208a2e6dd31d9faa4870c65f2"
+  },
+  {
+   "path": "district_visual/sources/catalog.json",
+   "bytes": 1964,
+   "sha256": "aefa2b5a541e23279827195b6f76424b75f9940043a61751d01e0a9887752242"
+  },
+  {
+   "path": "district_visual/sources/roof_slates_02/color.jpg",
+   "bytes": 1838933,
+   "sha256": "5be7e739997e9f5560b07ee42f335d7ad70213359d48cbffc9c04ad129e9a2c4"
+  },
+  {
+   "path": "district_visual/sources/roof_slates_02/height.jpg",
+   "bytes": 510235,
+   "sha256": "d52ed3632a3336fe18c6b55807bc7fbecb4472ff9afeff98f9f1a4a37eb5fe17"
+  },
+  {
+   "path": "district_visual/sources/roof_slates_02/rough.jpg",
+   "bytes": 1126001,
+   "sha256": "641b51370745e7e990c93542716bf46219e7415808a4cea999bb3f0683ec01bf"
+  },
+  {
+   "path": "district_visual/sources/rusty_painted_metal/color.jpg",
+   "bytes": 1930544,
+   "sha256": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f"
+  },
+  {
+   "path": "district_visual/sources/rusty_painted_metal/height.jpg",
+   "bytes": 649694,
+   "sha256": "350df3c04eeb9a8eee0c4164d5887c79b4d17a21006b8ee77dec928b15fadd66"
+  },
+  {
+   "path": "district_visual/sources/rusty_painted_metal/rough.jpg",
+   "bytes": 1342923,
+   "sha256": "17e6a4cab6d42576ce0bffecc53ba364d18a40b5d941471273b947e6f347a3b5"
+  },
+  {
+   "path": "district_visual/sources/worn_cracked_plaster/color.jpg",
+   "bytes": 3773492,
+   "sha256": "26b3771611b553d87b8411d5dd20c64aec79e295b87f4f5f1b94dcb04157988a"
+  },
+  {
+   "path": "district_visual/sources/worn_cracked_plaster/height.jpg",
+   "bytes": 1425656,
+   "sha256": "d6288f5cb84022adba67a4f94a262ac2d05cb7117a6a0c20ab9a26b4e6342b3e"
+  },
+  {
+   "path": "district_visual/sources/worn_cracked_plaster/rough.jpg",
+   "bytes": 1996497,
+   "sha256": "c1f0fb3b0b9ec37f5ff630b72ccb2fcdafbdbc9142a730cd98ec460da3caae2d"
+  },
+  {
+   "path": "district_visual/STYLE.md",
+   "bytes": 4711,
+   "sha256": "cb69fb16f5b62b28cf8756ba4b605d7ff3a7d271bfc393c28439f53ce7ef763d"
+  },
+  {
+   "path": "district_visual/verification.json",
+   "bytes": 3141,
+   "sha256": "b4c7224eccfa15d7f26e3cbbe9bf3dee475829df9a79dee2cd8d05d9492984cc"
+  },
+  {
+   "path": "district_visual/view-01.jpg",
+   "bytes": 303473,
+   "sha256": "ebaf6438248eac2982d6585aaab6f69e16d1c28d07a1def090374613acd9e041"
+  },
+  {
+   "path": "district_visual/view-02.jpg",
+   "bytes": 344705,
+   "sha256": "6cb2e9fee364ff90f9ea6bb94d4f5d877c922accdbe96b5f889ec8ef40a32c9b"
+  },
+  {
+   "path": "district_visual/view-03.jpg",
+   "bytes": 240668,
+   "sha256": "fdafc3797e4dacb48ff25087d81670a93aa8c5a94cb642d51bb844cfccbfae21"
+  },
+  {
+   "path": "district_visual/view-04.jpg",
+   "bytes": 235919,
+   "sha256": "f0821840b65fde5a5e9ecbcdf4e97362a5ec07d254c8ec6bca95f0d9635b4236"
+  },
+  {
+   "path": "district_visual/view-05.jpg",
+   "bytes": 323294,
+   "sha256": "1c73aebb08f8a77dd2bc4dd11747cfd099297578328d509b2f6f289c2549569d"
+  },
+  {
+   "path": "district_visual/working_gear.py",
+   "bytes": 9223,
+   "sha256": "d31f8a2ed68f94ee4f71099460a4d0ac26834d389fad92bd13fd3dd1342499e1"
+  },
+  {
    "path": "images/city.png",
    "bytes": 967233,
    "sha256": "bad3f96772785a3ba1fa9b13a0067b97a3d7631d886ef34143d4807bb13f7597"
@@ -11353,8 +11548,8 @@
   },
   {
    "path": "index.html",
-   "bytes": 5225,
-   "sha256": "4612519db9d18753f3a4de1d1ae2c9006bf7264b3f0d8d550c095c76b893e36e"
+   "bytes": 5280,
+   "sha256": "47a58936001691e4f49d4ef1550d4b435db345da066145933a886c8b87e9aff2"
   },
   {
    "path": "Meridian.blend",
@@ -13003,8 +13198,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 8195,
-   "sha256": "121d6490b5c390730ab7ab7edf7fd5b10f8ce328e2742bccc26b0bdb2c5c312d"
+   "bytes": 8397,
+   "sha256": "d4607e0ac08eb024888b5356e376625484862183b48c29ac8580fcae7c7358af"
   },
   {
    "path": "shader_study/01.png",
@@ -13403,8 +13598,8 @@
   },
   {
    "path": "tools/delivery.py",
-   "bytes": 5446,
-   "sha256": "07c287f1db57220af0ead47744eb774d4befdaeae91c34f7398d5053f4fa6d91"
+   "bytes": 5954,
+   "sha256": "41dbe27089d995428936cf28831c54c63368409043790054bb9306e69b24c2ea"
   },
   {
    "path": "tools/districts.py",

@@ -50,6 +50,15 @@ def validate():
     assert len(read(ROOT/'validation/looks_native.json'))==3
     assert len(read(ROOT/'visual_trials/looks/verification.json')['streets'])==3
     assert read(ROOT/'validation/browser.json')['passed'] is True
+    district=ROOT/'district_visual'
+    evidence=read(district/'verification.json')
+    assert evidence['verified_cadastral_ids']==150
+    assert evidence['blend_sha256']==checksum(district/'D01.blend')
+    assert len(evidence['camera_checks'])==5
+    for view in evidence['camera_checks']:
+        assert view['sha256']==checksum(district/view['image'])
+    for required in ('before-01.jpg','before-02.jpg','contact.jpg','hero-compare.jpg','STYLE.md'):
+        assert (district/required).is_file(),required
 
 def manifest():
     rows=[dict(path=p.relative_to(ROOT).as_posix(),bytes=p.stat().st_size,sha256=checksum(p)) for p in files()]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "worn_cracked_plaster",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "size_cm": [
+      1799.9999523162842,
+      1799.9999523162842
+    ],
+    "sha256": {
+      "color": "26b3771611b553d87b8411d5dd20c64aec79e295b87f4f5f1b94dcb04157988a",
+      "rough": "c1f0fb3b0b9ec37f5ff630b72ccb2fcdafbdbc9142a730cd98ec460da3caae2d",
+      "height": "d6288f5cb84022adba67a4f94a262ac2d05cb7117a6a0c20ab9a26b4e6342b3e"
+    }
+  },
+  {
+    "id": "blue_plaster_weathered",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "size_cm": [
+      2000,
+      2000
+    ],
+    "sha256": {
+      "color": "eed0bd3b1484730adb8e79ee767ba9119beeb14ea80d348e4f4ac35e0c530ed9",
+      "rough": "7a126bd5b8edb2d8ef3f053cbb184bc924c9f2b208a2e6dd31d9faa4870c65f2",
+      "height": "089dd72d84745a6375e965c32d4ddf34e80718e828b601663f7524e65aef77bc"
+    }
+  },
+  {
+    "id": "roof_slates_02",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "size_cm": [
+      3000,
+      3000
+    ],
+    "sha256": {
+      "color": "5be7e739997e9f5560b07ee42f335d7ad70213359d48cbffc9c04ad129e9a2c4",
+      "rough": "641b51370745e7e990c93542716bf46219e7415808a4cea999bb3f0683ec01bf",
+      "height": "d52ed3632a3336fe18c6b55807bc7fbecb4472ff9afeff98f9f1a4a37eb5fe17"
+    }
+  },
+  {
+    "id": "rusty_painted_metal",
+    "license": "CC0-1.0",
+    "publisher": "Poly Haven",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "size_cm": [
+      2200.000047683716,
+      2200.000047683716
+    ],
+    "sha256": {
+      "color": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f",
+      "rough": "17e6a4cab6d42576ce0bffecc53ba364d18a40b5d941471273b947e6f347a3b5",
+      "height": "350df3c04eeb9a8eee0c4164d5887c79b4d17a21006b8ee77dec928b15fadd66"
+    }
+  }
+]

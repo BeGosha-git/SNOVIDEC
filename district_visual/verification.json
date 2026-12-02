@@ -1,0 +1,118 @@
+{
+  "blender": "5.3.0",
+  "device": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "blend_sha256": "344d95dd00997c4fccac703e772f840f7915eb28735f52d7c9a3405e5d42b12c",
+  "packed_images": 0,
+  "local_images": 35,
+  "verified_cadastral_ids": 150,
+  "materials_mapped": {
+    "brass": "brass",
+    "brick": "brick",
+    "enamel": "enamel",
+    "foliage": "foliage",
+    "glass": "glass",
+    "interior": "interior",
+    "iron": "iron",
+    "lamp_opal": "lamp_opal",
+    "limestone": "limestone",
+    "linen": "linen",
+    "painted_timber": "painted_timber",
+    "patina": "patina",
+    "plaster": "plaster",
+    "plaster_ochre": "plaster_ochre",
+    "plaster_sage": "plaster_sage",
+    "Q_cobble": "cobble",
+    "Q_cobble_dark": "sett_dark",
+    "Q_cobble_light": "sett_light",
+    "Q_curb": "steps",
+    "Q_endgrain": "timber",
+    "Q_iron": "iron",
+    "Q_mortar": "mortar",
+    "Q_plaza": "cobble",
+    "Q_quay": "quay",
+    "Q_quay_dark": "quay",
+    "Q_reed": "foliage",
+    "Q_steps": "steps",
+    "Q_tarnish": "brass",
+    "Q_terrain": "terrain",
+    "Q_water": "water",
+    "Q_wood": "timber",
+    "rope": "rope",
+    "slate": "slate",
+    "stone": "stone",
+    "terra": "terra",
+    "timber": "timber",
+    "windowlight": "windowlight"
+  },
+  "camera_checks": [
+    {
+      "name": "street",
+      "image": "view-01.jpg",
+      "sha256": "ebaf6438248eac2982d6585aaab6f69e16d1c28d07a1def090374613acd9e041",
+      "eye_to_surface_m": 1.65,
+      "rgb_white_fraction": 0.0,
+      "rgb_black_fraction": 0.00032
+    },
+    {
+      "name": "overview",
+      "image": "view-02.jpg",
+      "sha256": "6cb2e9fee364ff90f9ea6bb94d4f5d877c922accdbe96b5f889ec8ef40a32c9b",
+      "eye_to_surface_m": 63.804,
+      "rgb_white_fraction": 0.0,
+      "rgb_black_fraction": 0.0
+    },
+    {
+      "name": "quay",
+      "image": "view-03.jpg",
+      "sha256": "fdafc3797e4dacb48ff25087d81670a93aa8c5a94cb642d51bb844cfccbfae21",
+      "eye_to_surface_m": 1.65,
+      "rgb_white_fraction": 0.0,
+      "rgb_black_fraction": 0.0
+    },
+    {
+      "name": "market",
+      "image": "view-04.jpg",
+      "sha256": "f0821840b65fde5a5e9ecbcdf4e97362a5ec07d254c8ec6bca95f0d9635b4236",
+      "eye_to_surface_m": 1.65,
+      "rgb_white_fraction": 0.0,
+      "rgb_black_fraction": 0.0028
+    },
+    {
+      "name": "promenade",
+      "image": "view-05.jpg",
+      "sha256": "1c73aebb08f8a77dd2bc4dd11747cfd099297578328d509b2f6f289c2549569d",
+      "eye_to_surface_m": 1.65,
+      "rgb_white_fraction": 0.0,
+      "rgb_black_fraction": 0.0
+    }
+  ],
+  "benchmark": {
+    "resolution": [
+      576,
+      360
+    ],
+    "warmup_samples": 3,
+    "metric": "wall clock per complete offline render in seconds",
+    "runs": [
+      {
+        "samples": 12,
+        "seconds": 4.751
+      },
+      {
+        "samples": 36,
+        "seconds": 4.756
+      },
+      {
+        "samples": 12,
+        "seconds": 4.544
+      },
+      {
+        "samples": 36,
+        "seconds": 4.679
+      }
+    ],
+    "mean_absolute_display_decoded_linear_rgb": 0.00795
+  }
+}
